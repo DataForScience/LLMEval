@@ -1,0 +1,51 @@
+item,score_a,score_b
+"Per the SLA, P1 incidents require acknowledgment within 15 minutes and RCA delivery within five business days.",9,9
+The deployment was rolled back after the canary cohort exhibited rising p99 latency and a spike in 5xx responses.,9,9
+Refactoring the monolith into bounded-context services reduced coupling but introduced cross-service transactional overhead.,9,9
+The API enforces idempotency keys on POST requests to guarantee exactly-once semantics under client retries.,7,8
+Horizontal pod autoscaling triggers on CPU load exceeding 70 percent averaged over a five-minute window.,9,7
+Our OKRs for Q3 prioritize reducing churn among mid-market accounts through proactive CSM engagement.,9,9
+The board approved a 10b5-1 plan permitting scheduled insider sales irrespective of material nonpublic information.,9,9
+EBITDA margins compressed 240 basis points year over year on higher customer acquisition costs.,9,9
+The fund's mandate restricts exposure to sub-investment-grade paper to 15 percent of net asset value.,9,9
+Accounts receivable aging beyond 90 days will be provisioned at 50 percent per the revised allowance policy.,9,9
+The patient presented with acute dyspnea and bilateral crackles consistent with decompensated heart failure.,9,9
+"Administer 500 mg amoxicillin orally every eight hours for ten days, discontinuing on hypersensitivity reaction.",9,9
+The trial met its primary endpoint with a hazard ratio of 0.72 for progression-free survival.,9,9
+Patients with an eGFR below 30 require dose adjustment given the drug's renal clearance profile.,7,8
+MRI revealed a 4 mm herniation at L4-L5 with mild impingement of the right nerve root.,9,9
+The lessee shall indemnify the lessor against all claims arising from the lessee's use of the premises.,9,9
+This agreement shall be governed by the laws of Delaware without regard to its conflict-of-law provisions.,9,9
+"The court granted summary judgment, finding no genuine dispute of material fact on the negligence claim.",4,4
+Either party can terminate for cause upon thirty days' written notice and failure to cure the breach.,9,9
+The non-compete covenant is unenforceable to the extent it exceeds a reasonable geographic scope.,9,9
+"Employees accrue PTO at 1.25 days per month, prorated for partial months of service.",9,7
+The compensation committee approved an RSU grant vesting quarterly over four years with a one-year cliff.,9,7
+"Benefits enrollment closes November 15, after which changes require a qualifying life event.",9,9
+Performance calibration sessions align manager ratings across departments before merit increases are finalized.,9,9
+The 401(k) employer match is 50 percent of contributions up to 6 percent of eligible compensation.,9,9
+"The model overfits the training distribution, as evidenced by a widening gap between train and validation loss.",7,8
+We apply gradient clipping at a norm of 1.0 to mitigate exploding gradients in the recurrent layers.,7,7
+Retrieval-augmented generation grounds the model's output in documents fetched at inference time.,9,9
+"The A/B test's minimum detectable effect exceeded the observed lift, leaving the experiment underpowered.",7,4
+Feature drift in the upstream pipeline degraded precision on the minority class by 12 points.,9,9
+The mortgage carries a 5/1 ARM structure with a 2 percent annual cap and a 5 percent lifetime cap.,9,9
+Escrow disbursements for property tax and hazard insurance are reconciled annually against actual bills.,9,9
+The tenant's security deposit is held in an interest-bearing account per state statute.,9,9
+Capital gains on assets held over twelve months are taxed at the long-term preferential rate.,9,9
+The estate passes by intestate succession absent a valid will executed with two witnesses.,9,9
+Stellar spectroscopy identified a 0.3 nanometer absorption line consistent with ionized calcium in the photosphere.,9,9
+Enzyme kinetics follow Michaelis-Menten behavior with a Km of 2.3 micromolar for the substrate.,9,9
+"The sample exhibited a 3.2 sigma excess over background, short of the discovery threshold.",9,7
+Coral bleaching occurs when thermal stress causes expulsion of symbiotic zooxanthellae.,9,9
+Seismic tomography resolved a low-velocity anomaly consistent with a mantle plume beneath the hotspot.,9,9
+Our SaaS pricing shifts from seat-based to consumption-based billing effective with the next contract renewal.,9,9
+"The vendor's SOC 2 Type II report covers the trust principles of security, availability, and confidentiality.",9,7
+Data residency requirements mandate that EU customer records remain within EU-region storage buckets.,7,9
+The procurement RFP weights total cost of ownership at 40 percent and technical fit at 35 percent.,9,7
+Multi-factor authentication is mandatory for all privileged accounts effective the first of next month.,7,9
+The airline's codeshare agreement lets partners sell seats on each other's flights under their own flight numbers.,9,7
+Freight consolidation at the cross-dock reduces less-than-truckload shipments and per-unit transport cost.,9,9
+The warranty excludes consequential damages and limits remedies to repair or replacement of the defective unit.,9,9
+Net promoter score fell nine points after the onboarding redesign shifted key steps behind a paywall.,9,9
+The building's HVAC retrofit targets a 30 percent reduction in energy use intensity by 2028.,7,9

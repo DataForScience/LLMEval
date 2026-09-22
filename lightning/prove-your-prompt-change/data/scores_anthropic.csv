@@ -1,0 +1,403 @@
+item,output_a,score_a,output_b,score_b
+"Per the SLA, P1 incidents require acknowledgment within 15 minutes and RCA delivery within five business days.","According to the service agreement, the most serious problems must be acknowledged within 15 minutes and a report explaining what caused the problem must be delivered within five business days.",9,The contract says the most urgent problems must be confirmed within 15 minutes and explained within five business days.,9
+The deployment was rolled back after the canary cohort exhibited rising p99 latency and a spike in 5xx responses.,"# Plain English Version
+
+**The update was undone after the test group of users experienced slower loading times and more error messages.**
+
+---
+
+**Breaking it down:**
+- **Deployment** = software update
+- **Rolled back** = undone/reversed
+- **Canary cohort** = small test group of users (used to detect problems early, like a ""canary in a coal mine"")
+- **p99 latency** = how slow the system was for the slowest 1% of requests
+- **5xx responses** = server error messages (when something goes wrong on the website/app)",9,The rollout was reversed after the test group showed slower response times and a jump in server errors.,9
+Refactoring the monolith into bounded-context services reduced coupling but introduced cross-service transactional overhead.,"# Plain English Version
+
+Breaking up the large, single application into smaller, separate services made the parts less dependent on each other, but created new problems when those services need to work together to complete a task.
+
+## Or even simpler:
+
+We split our big program into smaller pieces. This made them more independent, but now it's harder to get them to coordinate with each other.",9,Breaking the large program into separate smaller programs made them more independent but created extra work coordinating between them.,9
+The API enforces idempotency keys on POST requests to guarantee exactly-once semantics under client retries.,"# Plain English Version
+
+When you send a POST request, the API uses special keys to make sure the same action doesn't happen twice, even if you accidentally send the request multiple times.
+
+---
+
+**In simpler terms:** The system prevents duplicate actions by tracking each request with a unique identifier, so retrying a failed request won't create duplicate records or charges.",7,The system uses special codes on data submissions to ensure actions happen only once even when clients try again.,8
+Horizontal pod autoscaling triggers on CPU load exceeding 70 percent averaged over a five-minute window.,"# Plain English Version
+
+The system automatically creates more copies of your application when the computer processor usage stays above 70% for 5 minutes.
+
+---
+
+**Key simplifications:**
+- ""Horizontal pod autoscaling"" → automatically creates more copies of your application
+- ""Triggers on"" → when
+- ""CPU load"" → computer processor usage
+- ""Averaged over a five-minute window"" → stays above [threshold] for 5 minutes",9,The system automatically adds more resources when computer processor use stays above 70 percent for five minutes.,7
+Our OKRs for Q3 prioritize reducing churn among mid-market accounts through proactive CSM engagement.,"# Plain English Version
+
+In the third quarter of this year, our main goals focus on keeping more medium-sized business customers by having our customer success managers reach out to them before problems arise.
+
+---
+
+**What the jargon means:**
+- **OKRs** = Goals and targets
+- **Q3** = Third quarter (July-September)
+- **Churn** = Customers leaving/canceling
+- **Mid-market accounts** = Medium-sized business customers
+- **Proactive** = Acting before problems happen
+- **CSM** = Customer Success Manager",9,Our goals for the third quarter focus on keeping medium-sized customers by having success managers reach out first.,9
+The board approved a 10b5-1 plan permitting scheduled insider sales irrespective of material nonpublic information.,"# Plain English Version:
+
+The board approved a plan that allows company insiders (like executives) to sell their stock on a preset schedule, even if they know important information about the company that hasn't been made public yet.
+
+# Simpler Version:
+
+The board approved a plan letting executives sell their company stock automatically on scheduled dates, regardless of what confidential company information they might know at the time.",9,The board approved a plan letting insiders sell shares on a schedule regardless of secret company information.,9
+EBITDA margins compressed 240 basis points year over year on higher customer acquisition costs.,"# Plain English Version
+
+The company's profit margins (before accounting for interest, taxes, depreciation, and amortization) decreased by 2.4 percentage points compared to last year because it spent more money to attract new customers.
+
+## Even Simpler
+
+The company kept less of each dollar it earned compared to last year, mainly because it cost more to bring in new customers.",9,The profit percentage dropped 2.4 points compared to last year because it cost more to gain new customers.,9
+The fund's mandate restricts exposure to sub-investment-grade paper to 15 percent of net asset value.,"# Plain English Version
+
+The fund is only allowed to invest up to 15% of its total value in lower-quality, riskier bonds (often called ""junk bonds"").
+
+---
+
+**Key terms simplified:**
+- **Mandate** = the fund's rules
+- **Exposure** = investment in
+- **Sub-investment-grade paper** = bonds with poor credit ratings (below BBB-/Baa3)
+- **Net asset value** = the fund's total value",9,The fund's rules limit investments in low-quality bonds to 15 percent of its total value.,9
+Accounts receivable aging beyond 90 days will be provisioned at 50 percent per the revised allowance policy.,"# Plain English Version:
+
+**If customers haven't paid their bills for more than 90 days, we'll set aside 50% of that money as potentially uncollectable, according to our updated policy.**
+
+Or more simply:
+
+**Overdue payments older than 90 days will be counted as half-lost under our new rules.**",9,Money owed for over 90 days will be written down by half under the new policy.,9
+The patient presented with acute dyspnea and bilateral crackles consistent with decompensated heart failure.,"# Plain English Version:
+
+The patient came in with sudden difficulty breathing and crackling sounds heard in both lungs, which are signs that their heart failure had gotten worse.
+
+---
+
+**Key translations:**
+- ""Presented with"" → came in with
+- ""Acute dyspnea"" → sudden difficulty breathing
+- ""Bilateral crackles"" → crackling sounds heard in both lungs
+- ""Consistent with"" → signs of
+- ""Decompensated heart failure"" → heart failure that had gotten worse (the heart is no longer able to keep up with the body's needs)",9,The patient had sudden trouble breathing and lung sounds in both sides matching worsening heart failure.,9
+"Administer 500 mg amoxicillin orally every eight hours for ten days, discontinuing on hypersensitivity reaction.","# Plain English Version
+
+Give 500 mg of amoxicillin by mouth every 8 hours for 10 days. Stop the medication if an allergic reaction occurs.",9,"Give 500 mg amoxicillin by mouth every eight hours for ten days, stopping if an allergic reaction occurs.",9
+The trial met its primary endpoint with a hazard ratio of 0.72 for progression-free survival.,"# Plain English Version:
+
+The study was successful. Patients who received the treatment were 28% less likely to have their disease get worse or die during the study period, compared to those who didn't receive the treatment.
+
+---
+
+**What the original terms mean:**
+- **""Met its primary endpoint""** = The study achieved its main goal
+- **""Hazard ratio of 0.72""** = 0.72 means 28% reduction in risk (since 1.00 - 0.72 = 0.28 or 28%)
+- **""Progression-free survival""** = The length of time patients lived without their disease getting worse",9,The trial succeeded by showing the treatment reduced the risk of disease worsening by 28 percent.,9
+Patients with an eGFR below 30 require dose adjustment given the drug's renal clearance profile.,"# Plain English Version
+
+Patients whose kidneys are working at less than 30% of normal need a lower dose of this drug because it leaves the body through the kidneys.
+
+---
+
+**Key changes made:**
+- ""eGFR below 30"" → ""kidneys are working at less than 30% of normal""
+- ""require dose adjustment"" → ""need a lower dose""
+- ""renal clearance profile"" → ""leaves the body through the kidneys""",7,Patients whose kidneys work below level 30 need a different dose because the kidneys remove this drug.,8
+MRI revealed a 4 mm herniation at L4-L5 with mild impingement of the right nerve root.,"# Plain English Translation:
+
+An MRI scan showed that a disc in the lower back (between the 4th and 5th lumbar vertebrae) is bulging out about 4 millimeters and is slightly pressing on a nerve on the right side.
+
+**In simpler terms:** A back scan found a small bulging disc that's putting a bit of pressure on a nerve on the right side of the lower spine.",9,A scan showed a 4 mm bulge in the lower spine pressing slightly on the right nerve.,9
+The lessee shall indemnify the lessor against all claims arising from the lessee's use of the premises.,"# Plain English Version:
+
+**The renter must protect the landlord from any legal claims or costs that result from how the renter uses the property.**
+
+In simpler terms: If someone sues or makes a claim because of something the renter did while using the property, the renter has to cover those costs and protect the landlord from being held responsible.",9,The renter must protect the owner from all complaints that come from the renter's use of the property.,9
+This agreement shall be governed by the laws of Delaware without regard to its conflict-of-law provisions.,"# Plain English Version
+
+This agreement will follow Delaware's laws, and Delaware's rules about which state's laws apply in legal disputes won't be used.
+
+**Or more simply:**
+
+This agreement is controlled by Delaware law, ignoring any Delaware rules that might point to another state's laws.
+
+**In everyday terms:**
+
+Delaware law applies to this agreement, period—even if Delaware has rules that would normally say to use another state's laws instead.",9,"Delaware law will control this agreement, ignoring rules about which state's law applies.",9
+"The court granted summary judgment, finding no genuine dispute of material fact on the negligence claim.","# Plain English Version
+
+The court decided the case without a trial because both sides agreed on the key facts, and those facts clearly showed negligence occurred (or didn't occur).
+
+---
+
+**Even simpler:** The judge ended the case early because the important facts weren't being argued about, making the negligence question clear enough to decide without a trial.",4,"The court dismissed the case, finding no real disagreement about the important facts regarding whether someone was careless.",4
+Either party can terminate for cause upon thirty days' written notice and failure to cure the breach.,"# Plain English Version
+
+Either party can end the agreement if the other party does something wrong, by following these steps:
+1. Send a written notice explaining the problem
+2. Wait 30 days to give the other party a chance to fix it
+3. If they don't fix the problem, the agreement can be terminated",9,Either side can end the agreement by giving thirty days' written notice if the other breaks it and doesn't fix the problem.,9
+The non-compete covenant is unenforceable to the extent it exceeds a reasonable geographic scope.,"# Plain English Version
+
+**The non-compete agreement won't hold up in court if it tries to cover too large of an area.**
+
+In simpler terms: If your non-compete clause tries to stop you from working in a geographic region that's bigger than what's fair or necessary, a judge won't enforce that part of the agreement.",9,The agreement not to compete cannot be enforced if it covers too large an area.,9
+"Employees accrue PTO at 1.25 days per month, prorated for partial months of service.","# Plain English Version
+
+**Employees earn 1.25 days of paid time off each month. If you work only part of a month, you'll earn a portion of those days based on how long you worked.**
+
+## Alternative simpler version:
+You earn 1.25 vacation days per month. If you don't work the full month, you get a smaller amount based on the days you actually worked.",9,"Workers earn 1.25 vacation days each month, adjusted proportionally if they work only part of a month.",7
+The compensation committee approved an RSU grant vesting quarterly over four years with a one-year cliff.,"# Plain English Version
+
+The compensation committee approved a stock award that the employee will receive in portions every three months over four years, but they won't get any of it until they've worked for at least one year.
+
+# Key Terms Explained
+
+- **RSU grant** = A promise to give company stock to an employee
+- **Vesting quarterly** = The stock becomes officially yours in chunks every 3 months
+- **Over four years** = The total process takes 4 years to complete
+- **One-year cliff** = You must stay with the company for one full year before receiving any stock; if you leave before then, you get nothing",9,"The pay committee approved stock awards that employees earn bit by bit over four years, starting after one year.",7
+"Benefits enrollment closes November 15, after which changes require a qualifying life event.","# Plain English Version
+
+You must sign up for benefits by November 15. After that date, you can only make changes if you have a major life event (like getting married or having a baby).",9,"You must sign up for benefits by November 15, unless a major life change lets you sign up later.",9
+Performance calibration sessions align manager ratings across departments before merit increases are finalized.,"# Plain English Version
+
+Managers from different departments meet to compare their employee ratings and make sure they're using the same standards before deciding on pay raises.
+
+---
+
+**What changed:**
+- ""Performance calibration sessions"" → ""Managers meet to compare employee ratings""
+- ""align manager ratings across departments"" → ""make sure they're using the same standards""
+- ""merit increases are finalized"" → ""deciding on pay raises""",9,Meetings help make sure managers in different departments rate workers the same way before raises are decided.,9
+The 401(k) employer match is 50 percent of contributions up to 6 percent of eligible compensation.,"# Plain English Version
+
+**If you contribute to your 401(k), your employer will add extra money — they'll give you 50 cents for every dollar you put in, up to 6% of your salary.**
+
+## Example
+If you earn $50,000 per year and contribute 6% ($3,000), your employer will add $1,500 (which is 50% of your $3,000).",9,"The company adds 50 cents for every dollar you save, up to 6 percent of your pay.",9
+"The model overfits the training distribution, as evidenced by a widening gap between train and validation loss.","# Plain English Version
+
+The model memorizes the training data too well instead of learning general patterns. You can tell this is happening because it performs much better on the training data than on the validation data, and this difference keeps getting bigger.",7,"The model memorizes the practice data too closely, shown by growing differences between practice and test scores.",8
+We apply gradient clipping at a norm of 1.0 to mitigate exploding gradients in the recurrent layers.,"# Plain English Version
+
+We limit how much the model's parameters can change during each training step to prevent the calculations from becoming unstable in the parts of the network that process sequences.
+
+## Alternative simpler version
+
+We cap how much the model can adjust itself at once to keep the training process stable, especially in the layers that handle sequential data.",7,We limit how much the system adjusts itself to prevent errors from growing too large in the repeating layers.,7
+Retrieval-augmented generation grounds the model's output in documents fetched at inference time.,"Here's the sentence in plain English:
+
+**The system looks up relevant documents while it's generating an answer, and uses those documents to make sure its response is based on real information.**
+
+Or even simpler:
+
+**The AI searches for related documents in real-time and uses them to give more accurate, fact-based answers.**",9,The system bases its answers on documents it looks up when someone asks it a question.,9
+"The A/B test's minimum detectable effect exceeded the observed lift, leaving the experiment underpowered.","# Plain English Version
+
+The experiment couldn't detect a difference small enough to capture the actual change we saw, so the test didn't have enough participants or data to give us reliable results.
+
+## Or more simply:
+
+The test wasn't sensitive enough to reliably detect the small improvement we observed, meaning we didn't collect enough data.
+
+## Breaking it down:
+
+- **""Minimum detectable effect""** = the smallest change the test can reliably spot
+- **""Observed lift""** = the actual improvement we saw
+- **""Underpowered""** = not enough data/participants to trust the results
+
+In other words: The actual difference was smaller than what our test was designed to catch, so we can't be confident in the findings.",7,"The experiment couldn't spot small changes, so it was too weak to detect the actual improvement seen.",4
+Feature drift in the upstream pipeline degraded precision on the minority class by 12 points.,"# Plain English Version
+
+Changes to the data processing system caused the model to become 12% worse at correctly identifying the less common category.
+
+---
+
+**Breaking it down:**
+- **Feature drift in the upstream pipeline** = Changes or shifts in the data as it moves through the processing system
+- **Degraded precision** = Made the accuracy worse
+- **Minority class** = The less common or rare category in the data
+- **12 points** = 12 percentage points (e.g., from 85% to 73%)",9,Changes in the earlier data system made the tool 12 points worse at identifying the smaller group.,9
+The mortgage carries a 5/1 ARM structure with a 2 percent annual cap and a 5 percent lifetime cap.,"# Plain English Version
+
+The home loan has an adjustable interest rate that stays fixed for the first 5 years, then changes once per year after that. The rate can't go up more than 2 percent in any single year, and it can't increase more than 5 percent total over the entire life of the loan.",9,"The home loan has a rate that stays fixed for five years, then changes yearly by at most 2 or 5 percent total.",9
+Escrow disbursements for property tax and hazard insurance are reconciled annually against actual bills.,"# Plain English Version
+
+Once a year, we check that the money paid out from your escrow account for property taxes and home insurance matches the actual bills you received.
+
+---
+
+**In simpler terms:** Every year, we compare what we paid from your escrow account to what you actually owed for taxes and insurance to make sure the amounts match up.",9,Money held for property tax and home insurance is checked once a year against the real bills.,9
+The tenant's security deposit is held in an interest-bearing account per state statute.,"# Plain English Version
+
+The landlord keeps the tenant's security deposit in a bank account that earns interest, as required by state law.
+
+---
+
+**Key changes made:**
+- ""held"" → ""keeps"" (simpler verb)
+- ""interest-bearing account"" → ""bank account that earns interest"" (clearer explanation)
+- ""per state statute"" → ""as required by state law"" (more conversational)",9,"The tenant's security deposit is kept in an account that earns interest, as required by state law.",9
+Capital gains on assets held over twelve months are taxed at the long-term preferential rate.,"# Plain English Version:
+
+If you sell an asset (like stocks or property) that you've owned for more than a year, you'll pay a lower tax rate on your profit.",9,Profits from selling assets owned over twelve months are taxed at a lower special rate.,9
+The estate passes by intestate succession absent a valid will executed with two witnesses.,"# Plain English Version
+
+The estate will be divided according to state law if there is no valid will signed by two witnesses.
+
+## Alternative versions:
+- If there's no valid will with two witness signatures, the property will be distributed according to state inheritance laws.
+- Without a properly witnessed will (requiring two witnesses), the estate goes to relatives according to legal rules.",9,The property goes to relatives according to state law if there is no valid will signed with two witnesses.,9
+Stellar spectroscopy identified a 0.3 nanometer absorption line consistent with ionized calcium in the photosphere.,"Here's the sentence in plain English:
+
+Scientists studied the light from a star and found a specific dark line in the spectrum. This line indicates the presence of calcium atoms that have lost electrons, located in the star's outer glowing layer.
+
+Or more simply:
+
+By analyzing starlight, scientists detected calcium (missing some electrons) in the star's surface.",9,Studying starlight found a tiny dark line matching charged calcium in the star's glowing surface layer.,9
+Enzyme kinetics follow Michaelis-Menten behavior with a Km of 2.3 micromolar for the substrate.,"# Plain English Version:
+
+The enzyme's activity speeds up as you add more substrate, but eventually reaches a maximum rate. The enzyme works at half its maximum speed when the substrate concentration is 2.3 micromolar.
+
+---
+
+**Explanation of terms:**
+- **Enzyme kinetics** = how fast an enzyme works
+- **Michaelis-Menten behavior** = a predictable pattern where the reaction rate increases with substrate concentration until it plateaus
+- **Km (Michaelis constant)** = the substrate concentration at which the enzyme works at half its maximum speed
+- **Micromolar** = a unit of concentration (millionths of a mole per liter)",9,The enzyme's reaction speed follows a pattern where it works at half speed when the target chemical is at 2.3 micromolar.,9
+"The sample exhibited a 3.2 sigma excess over background, short of the discovery threshold.","# Plain English Version
+
+The sample showed slightly more signal than expected from random noise, but not enough to confirm a real discovery.
+
+---
+
+**Explanation of terms:**
+- **""3.2 sigma excess""** = The signal was 3.2 standard deviations above background noise (statistically interesting but not conclusive)
+- **""over background""** = compared to normal random fluctuations
+- **""short of the discovery threshold""** = Scientists typically require 5 sigma (99.99994% confidence) to claim a discovery; 3.2 sigma falls short of this standard",9,"The sample showed a result 3.2 sigma above normal, which falls short of the level needed for discovery.",7
+Coral bleaching occurs when thermal stress causes expulsion of symbiotic zooxanthellae.,"# Plain English Version
+
+Coral bleaching happens when warm water temperatures stress the coral, causing it to push out the tiny algae that normally live inside it.
+
+---
+
+**Key simplifications made:**
+- ""Thermal stress"" → ""warm water temperatures stress the coral""
+- ""Expulsion of"" → ""push out""
+- ""Symbiotic zooxanthellae"" → ""tiny algae that normally live inside it""",9,Corals turn white when heat stress makes them push out the tiny algae living inside them.,9
+Seismic tomography resolved a low-velocity anomaly consistent with a mantle plume beneath the hotspot.,"# Plain English Version
+
+Seismic tomography (a type of imaging that uses earthquake waves) detected an area where waves travel more slowly than usual beneath the hotspot, which suggests there's a mantle plume (a column of hot rock rising from deep in the Earth) there.
+
+Or more simply:
+
+Scientists used earthquake imaging to find a column of hot rock rising beneath the hotspot.",9,Imaging of earthquake waves found a slow-moving region underground matching a rising column of hot rock beneath the hotspot.,9
+Our SaaS pricing shifts from seat-based to consumption-based billing effective with the next contract renewal.,"# Plain English Version
+
+Starting with your next contract renewal, we'll charge you based on how much you use our software instead of charging per user.
+
+---
+
+**Key changes made:**
+- ""SaaS"" → ""our software"" (removed jargon)
+- ""shifts from seat-based to consumption-based billing"" → ""charge you based on how much you use instead of charging per user"" (explained the concept clearly)
+- ""effective with"" → ""starting with"" (simpler language)
+- Restructured for a more conversational tone",9,Our software pricing changes from per-person fees to pay-for-what-you-use starting at the next contract renewal.,9
+"The vendor's SOC 2 Type II report covers the trust principles of security, availability, and confidentiality.","# Plain English Version
+
+The vendor has a security report that shows they properly protect data, keep their systems running reliably, and maintain privacy.
+
+---
+
+**What changed:**
+- ""SOC 2 Type II report"" → ""security report"" (SOC 2 Type II is an industry audit standard)
+- ""covers the trust principles"" → ""shows they properly""
+- Listed what the three principles actually mean in everyday terms:
+  - Security = protect data
+  - Availability = keep systems running reliably
+  - Confidentiality = maintain privacy",9,"The vendor's security audit report covers how well they protect data, keep systems running, and maintain privacy.",7
+Data residency requirements mandate that EU customer records remain within EU-region storage buckets.,"# Plain English Version
+
+Companies must keep information about their EU customers stored on computer servers located in the EU.
+
+---
+
+**What changed:**
+- ""Data residency requirements mandate"" → ""Companies must keep""
+- ""EU customer records"" → ""information about their EU customers""
+- ""remain within EU-region storage buckets"" → ""stored on computer servers located in the EU""
+
+This removes technical jargon like ""data residency,"" ""mandate,"" and ""storage buckets"" while keeping the same meaning.",7,Rules require that information about European Union customers must stay stored in European Union locations.,9
+The procurement RFP weights total cost of ownership at 40 percent and technical fit at 35 percent.,"# Plain English Version
+
+The request for proposals values overall cost at 40% and how well the technology meets our needs at 35%.
+
+---
+
+**Or even simpler:**
+
+When choosing a vendor, we'll score bids mostly on total cost (40%) and whether the technology works for us (35%).",9,The buying request values overall cost at 40 percent and how well it works at 35 percent.,7
+Multi-factor authentication is mandatory for all privileged accounts effective the first of next month.,"# Plain English Version
+
+Starting next month, anyone with special access to important accounts must use more than one way to prove who they are when logging in.
+
+---
+
+**Alternative shorter version:**
+All users with special account privileges must use multi-factor authentication starting on the 1st of next month.",7,"Starting next month, all high-level accounts must use multiple steps to prove who you are when logging in.",9
+The airline's codeshare agreement lets partners sell seats on each other's flights under their own flight numbers.,"# Plain English Version
+
+The airline has a deal with partner airlines where they can sell tickets for each other's flights, but each airline uses its own flight number when selling those tickets.
+
+# Simpler Version
+
+Two or more airlines agree to sell seats on the same plane, but each airline labels it with their own flight number.
+
+# Everyday Language
+
+Airlines team up so they can sell tickets on each other's planes. When you buy a ticket, it shows your airline's flight number even though another airline might actually be flying the plane.",9,The airline's partnership lets partners sell seats on each other's flights using their own flight numbers.,7
+Freight consolidation at the cross-dock reduces less-than-truckload shipments and per-unit transport cost.,"# Plain English Version:
+
+**Combining shipments at a central warehouse helps fill up trucks completely, which lowers the cost of shipping each item.**
+
+## What this means:
+- **Cross-dock** = A warehouse where goods are transferred between trucks
+- **Freight consolidation** = Combining smaller shipments together
+- **Less-than-truckload shipments** = Trucks that aren't full
+- **Per-unit transport cost** = How much it costs to ship each individual item
+
+By grouping items together at one location before shipping them out, companies can fill entire trucks instead of sending out partially empty ones, making delivery cheaper for each product.",9,Combining shipments at the transfer station reduces partly filled trucks and the cost to transport each item.,9
+The warranty excludes consequential damages and limits remedies to repair or replacement of the defective unit.,"# Plain English Version
+
+If something goes wrong with your product, the warranty will only cover fixing it or giving you a new one. It won't cover any other problems or costs that happen because the product was broken.
+
+**Example:** If a defective refrigerator ruins your food, the warranty covers replacing the refrigerator, but not the cost of the spoiled groceries.",9,The warranty does not cover related losses and only offers fixing or replacing the broken item.,9
+Net promoter score fell nine points after the onboarding redesign shifted key steps behind a paywall.,The number of customers willing to recommend the product dropped significantly after the company made people pay to access important features that used to be free during setup.,9,Customer willingness to recommend dropped nine points after the sign-up changes put key steps behind a payment requirement.,9
+The building's HVAC retrofit targets a 30 percent reduction in energy use intensity by 2028.,"# Plain English Version
+
+The building's heating and cooling system upgrade aims to cut energy use by 30 percent by 2028.
+
+---
+
+**Changes made:**
+- ""HVAC"" → ""heating and cooling system"" (simpler, more widely understood term)
+- ""retrofit"" → ""upgrade"" (more common word)
+- ""targets"" → ""aims to"" (more conversational)
+- ""reduction in energy use intensity"" → ""cut energy use"" (clearer and more direct)",7,The building's heating and cooling upgrade aims to cut energy use per square foot by 30 percent by 2028.,9
