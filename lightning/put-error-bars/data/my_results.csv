@@ -1,0 +1,51 @@
+item,passed,score,cost,latency
+"Per the SLA, P1 incidents require acknowledgment within 15 minutes and RCA delivery within five business days.",True,9,0.000891,2.067070041986881
+The deployment was rolled back after the canary cohort exhibited rising p99 latency and a spike in 5xx responses.,True,9,0.000834,2.067469458008418
+Refactoring the monolith into bounded-context services reduced coupling but introduced cross-service transactional overhead.,True,9,0.000828,2.126420791988494
+The API enforces idempotency keys on POST requests to guarantee exactly-once semantics under client retries.,True,8,0.000855,2.1794895410130266
+Horizontal pod autoscaling triggers on CPU load exceeding 70 percent averaged over a five-minute window.,True,9,0.00084,1.956318457989255
+Our OKRs for Q3 prioritize reducing churn among mid-market accounts through proactive CSM engagement.,True,9,0.000876,1.9497471660142764
+The board approved a 10b5-1 plan permitting scheduled insider sales irrespective of material nonpublic information.,True,9,0.000867,1.876168124988908
+EBITDA margins compressed 240 basis points year over year on higher customer acquisition costs.,True,9,0.000933,1.842869249987416
+The fund's mandate restricts exposure to sub-investment-grade paper to 15 percent of net asset value.,True,9,0.000825,1.4947875420039054
+Accounts receivable aging beyond 90 days will be provisioned at 50 percent per the revised allowance policy.,True,9,0.000876,1.6766587919846645
+The patient presented with acute dyspnea and bilateral crackles consistent with decompensated heart failure.,True,9,0.000882,2.1905416670197155
+"Administer 500 mg amoxicillin orally every eight hours for ten days, discontinuing on hypersensitivity reaction.",True,9,0.000981,1.7153548340138514
+The trial met its primary endpoint with a hazard ratio of 0.72 for progression-free survival.,True,9,0.000867,2.055116250005085
+Patients with an eGFR below 30 require dose adjustment given the drug's renal clearance profile.,True,9,0.000918,1.9216484580247195
+MRI revealed a 4 mm herniation at L4-L5 with mild impingement of the right nerve root.,True,9,0.000882,1.6633704169944394
+The lessee shall indemnify the lessor against all claims arising from the lessee's use of the premises.,False,7,0.0009,1.6004539580026176
+This agreement shall be governed by the laws of Delaware without regard to its conflict-of-law provisions.,True,9,0.000801,1.6147997500083875
+"The court granted summary judgment, finding no genuine dispute of material fact on the negligence claim.",True,9,0.0009,1.792070583003806
+Either party can terminate for cause upon thirty days' written notice and failure to cure the breach.,False,7,0.00087,1.6962075419723988
+The non-compete covenant is unenforceable to the extent it exceeds a reasonable geographic scope.,True,9,0.000816,1.611451417003991
+"Employees accrue PTO at 1.25 days per month, prorated for partial months of service.",True,9,0.0009,1.7657555420009885
+The compensation committee approved an RSU grant vesting quarterly over four years with a one-year cliff.,False,7,0.000861,1.849665667017689
+"Benefits enrollment closes November 15, after which changes require a qualifying life event.",False,7,0.000846,1.8051953339891045
+Performance calibration sessions align manager ratings across departments before merit increases are finalized.,True,9,0.000786,1.7664745410147589
+The 401(k) employer match is 50 percent of contributions up to 6 percent of eligible compensation.,True,9,0.000903,1.5738443339942023
+"The model overfits the training distribution, as evidenced by a widening gap between train and validation loss.",True,9,0.000867,1.8428468750207685
+We apply gradient clipping at a norm of 1.0 to mitigate exploding gradients in the recurrent layers.,False,7,0.000957,1.8298838329792488
+Retrieval-augmented generation grounds the model's output in documents fetched at inference time.,True,9,0.000783,1.8393302500189748
+"The A/B test's minimum detectable effect exceeded the observed lift, leaving the experiment underpowered.",False,7,0.000852,2.0000439999857917
+Feature drift in the upstream pipeline degraded precision on the minority class by 12 points.,True,9,0.00087,1.932849124976201
+The mortgage carries a 5/1 ARM structure with a 2 percent annual cap and a 5 percent lifetime cap.,True,9,0.001002,2.0780256250000093
+Escrow disbursements for property tax and hazard insurance are reconciled annually against actual bills.,True,9,0.000801,1.6559600420005154
+The tenant's security deposit is held in an interest-bearing account per state statute.,True,9,0.000864,1.5727384579950012
+Capital gains on assets held over twelve months are taxed at the long-term preferential rate.,True,9,0.000813,1.5689089999941643
+The estate passes by intestate succession absent a valid will executed with two witnesses.,True,9,0.000816,1.9043535829987377
+Stellar spectroscopy identified a 0.3 nanometer absorption line consistent with ionized calcium in the photosphere.,True,9,0.000876,1.9414168749935925
+Enzyme kinetics follow Michaelis-Menten behavior with a Km of 2.3 micromolar for the substrate.,True,9,0.001011,2.194925290998071
+"The sample exhibited a 3.2 sigma excess over background, short of the discovery threshold.",False,7,0.000903,1.8207060839922633
+Coral bleaching occurs when thermal stress causes expulsion of symbiotic zooxanthellae.,True,9,0.000846,1.839381666999543
+Seismic tomography resolved a low-velocity anomaly consistent with a mantle plume beneath the hotspot.,True,9,0.000933,1.4850487500079907
+Our SaaS pricing shifts from seat-based to consumption-based billing effective with the next contract renewal.,True,9,0.000849,1.8363119999994524
+"The vendor's SOC 2 Type II report covers the trust principles of security, availability, and confidentiality.",False,7,0.000858,1.9483293749799488
+Data residency requirements mandate that EU customer records remain within EU-region storage buckets.,True,9,0.000777,1.951160208991496
+The procurement RFP weights total cost of ownership at 40 percent and technical fit at 35 percent.,False,7,0.0009,1.8579886670049743
+Multi-factor authentication is mandatory for all privileged accounts effective the first of next month.,True,9,0.000807,1.6868293330189772
+The airline's codeshare agreement lets partners sell seats on each other's flights under their own flight numbers.,False,7,0.000834,1.1197303750086576
+Freight consolidation at the cross-dock reduces less-than-truckload shipments and per-unit transport cost.,True,9,0.000861,1.8669169999775477
+The warranty excludes consequential damages and limits remedies to repair or replacement of the defective unit.,True,9,0.000816,1.9250505830277689
+Net promoter score fell nine points after the onboarding redesign shifted key steps behind a paywall.,True,9,0.000879,1.9186270420032088
+The building's HVAC retrofit targets a 30 percent reduction in energy use intensity by 2028.,True,9,0.000942,1.7867051670036744
