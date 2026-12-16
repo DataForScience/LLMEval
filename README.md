@@ -102,9 +102,9 @@ evalharness/
 harness.json      the system under test: the model and its output token limit
 thresholds.json   the gate thresholds
 prompts/          prompt files, one per version, and two judge prompts
-data/             the frozen splits and the hand labels for the judge
+data/             the frozen splits, the hand labels for the judge, and in data/baselines/
+                  the per-item results of the production prompt, read by the gate
 runs/             recorded runs: the raw replies behind every number
-baselines/        per-item results of the production prompt, read by the gate
 tests/            offline tests for the harness itself
 .github/workflows/eval-gate.yml    the CI gate
 ```
@@ -141,8 +141,6 @@ When the harness calls a model, Inspect AI also writes a full log to `logs/`. Br
 |---|---|
 | `starter` | The labs are stubs marked `TODO Lab N`. Work here during the session |
 | `solution` | Every lab filled in, and every notebook executed |
-
-`tools/make_starter.py` produces the starter tree from the solution tree. `tools/build_notebooks.py` generates the notebooks.
 
 ## Lightning lessons
 
