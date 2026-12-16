@@ -33,19 +33,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
-      - run: pip install -r requirements.txt
+      - name: Install uv and the versions pinned in uv.lock
+        run: |
+          pip install uv
+          uv sync --frozen
 
       - name: Unit tests for the harness
-        run: python -m pytest -q
+        run: uv run --frozen python -m pytest -q
 
       - name: Load the baseline from the target branch
         run: git show origin/${{ github.base_ref }}:data/baselines/mmlu_regression.csv > baseline_main.csv
 
       - name: Run the eval gate
         run: >
-          python -m evalharness gate
+          uv run --frozen python -m evalharness gate
           --prompt prompts/mmlu.txt
           --baseline baseline_main.csv
           --report eval_report.md

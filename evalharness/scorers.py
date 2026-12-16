@@ -37,14 +37,12 @@ def rubric_checks(response):
     response = response or ""
     reasons = REASON_LINE.findall(response)
     lines = [line for line in response.splitlines() if line.strip()]
-    # LAB 3 START -> return {"has_answer": parse_answer(response) is not None}
     return {
         "has_answer": parse_answer(response) is not None,
         "has_reason": len(reasons) == 1,
         "reason_is_short": len(reasons) == 1 and len(reasons[0].split()) <= MAX_REASON_WORDS,
         "nothing_else": len(lines) == 2,
     }
-    # LAB 3 END
 
 
 def rubric(response):

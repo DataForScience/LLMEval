@@ -6,14 +6,30 @@
 ![GitHub repo size](https://img.shields.io/github/repo-size/DataForScience/LLMEval)
 ![GitHub last commit](https://img.shields.io/github/last-commit/DataForScience/LLMEval)
 
-[![Graphs For Science](https://img.shields.io/badge/Graphs_For_Science-Subscribe-blue)](https://graphs4sci.substack.com/)
-	[![Data Science Briefing](https://img.shields.io/badge/Sunday_Briefing-Subscribe-blue)](https://data4science.ck.page/a63d4cc8d9)
-
+[![Data For Science](https://img.shields.io/badge/Data_For_Science-Subscribe-blue)](https://data4sci.substack.com/)
+[![Data Science Briefing](https://img.shields.io/badge/Data_Science_Briefing-Subscribe-blue)](https://data4sci.com/newsletter)
+[![AI Engineering Cookbook](https://img.shields.io/badge/AI_Engineering_Cookbook-Coming_2027-orange)](https://www.data4sci.com/book/)
+  
 ### Code and notebooks to accompany the live workshop: https://maven.com/bruno-goncalves/eval-harness by Data For Science.
 
 Engineers who measure ship faster. Engineers who guess ship incidents.
 
 In four hours you build a working LLM eval harness on [Inspect AI](https://inspect.aisi.org.uk/): frozen data splits, a three-layer judging pipeline, error bars on every metric, paired statistical tests, and a regression gate that blocks a pull request in GitHub Actions. You leave with this repository and a guide to run it on your own product data.
+
+## Go deeper: the AI Engineering Cookbook
+
+<a href="https://www.data4sci.com/book/"><img src="https://data4sci.com/assets/book/ai-engineering-cookbook-cover.jpg" alt="Cover of AI Engineering Cookbook by Bruno Gonçalves" width="200" align="right"></a>
+
+This workshop grew into a chapter of the [**AI Engineering Cookbook**](https://www.data4sci.com/book/) (Pearson, coming 2027): eighteen end-to-end recipes for building AI systems that hold up in production.
+
+Each chapter takes one real problem and builds a working solution in Python, with real data, code and an evaluation harness. The eight parts go from a single structured LLM call through RAG, pipelines, tool-using agents and multi-agent systems to self-hosting and fine-tuning. The book is framework-agnostic and everything runs on a laptop.
+
+Evaluation gets its own part. If you enjoyed these two hours, start there:
+
+- **Chapter 7: Eval Harness and Statistical Comparison**, the long form of this workshop
+- **Chapter 8: Hallucination Detector for RAG Outputs**
+
+[**Get notified at launch**](https://www.data4sci.com/book/). Pre-order links go out through the [Data Science Briefing](https://data4sci.com/newsletter) newsletter.
 
 ## Schedule
 
@@ -27,13 +43,9 @@ In four hours you build a working LLM eval harness on [Inspect AI](https://inspe
 | 6 | [A CLI Regression Suite in CI](<6. A CLI Regression Suite in CI.ipynb>) | Thresholds on the regression split, and a failing eval that blocks a merge |
 | 7 | [Run the Harness on Your Own Product](<7. Run the Harness on Your Own Product.ipynb>) | The harness on a dataset that is not MMLU |
 
-Every block follows the same pattern. I do: a live demo. We do: we run it together. You do: a lab.
-
 ## Slides
 
-The deck that goes with the notebooks is in [slides/](slides): `Build a Production-Grade LLM Eval Harness` as `.pptx`, `.key` and `.pdf`. It follows the notebooks section by section, and every text box, table and chart in it is editable.
-
-`slides/build_deck.py` rebuilds the `.pptx` from the recorded runs, so the numbers on the slides are the numbers in the notebooks.
+The slides for the session are in [slides/](slides) as a PDF: [Build a Production-Grade LLM Eval Harness](<slides/Build a Production-Grade LLM Eval Harness.pdf>).
 
 ## Before the workshop
 
@@ -64,12 +76,7 @@ uv sync
 uv run jupyter notebook
 ```
 
-If you prefer pip, the same pinned versions are in `requirements.txt`:
-
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-```
+`uv sync` installs the versions pinned in `uv.lock`.
 
 Check the install. Both commands run without an API key:
 
@@ -134,13 +141,6 @@ Scores are never recorded. They are recomputed from the replies every time, so a
 `--fresh` calls the model again and replaces the recording. `git checkout runs/` brings the original recordings back.
 
 When the harness calls a model, Inspect AI also writes a full log to `logs/`. Browse them with `inspect view`.
-
-## Branches
-
-| Branch | Contents |
-|---|---|
-| `starter` | The labs are stubs marked `TODO Lab N`. Work here during the session |
-| `solution` | Every lab filled in, and every notebook executed |
 
 ## Lightning lessons
 

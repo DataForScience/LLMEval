@@ -17,14 +17,12 @@ def bootstrap_ci(scores, level=0.95, n_boot=N_BOOT, seed=SEED):
     Returns (mean, low, high).
     """
     scores = np.asarray(scores, dtype=float)
-    # LAB 4 START -> return float(scores.mean()), float("nan"), float("nan")
     rng = np.random.default_rng(seed)
     index = rng.integers(0, len(scores), size=(n_boot, len(scores)))
     means = scores[index].mean(axis=1)
     alpha = (1 - level) / 2
     low, high = np.quantile(means, [alpha, 1 - alpha])
     return float(scores.mean()), float(low), float(high)
-    # LAB 4 END
 
 
 def paired_bootstrap(a, b, level=0.95, n_boot=N_BOOT, seed=SEED):
@@ -47,13 +45,11 @@ def mcnemar_exact(a, b):
     Returns (b_wins, a_wins, p_value).
     """
     a, b = np.asarray(a).astype(bool), np.asarray(b).astype(bool)
-    # LAB 5 START -> return 0, 0, float("nan")
     b_wins = int((b & ~a).sum())
     a_wins = int((a & ~b).sum())
     if b_wins + a_wins == 0:
         return b_wins, a_wins, 1.0
     return b_wins, a_wins, float(binomtest(b_wins, b_wins + a_wins, 0.5).pvalue)
-    # LAB 5 END
 
 
 def compare(a, b, level=0.95, n_boot=N_BOOT, seed=SEED):

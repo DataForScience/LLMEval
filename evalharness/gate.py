@@ -38,7 +38,6 @@ def check(candidate, baseline, thresholds):
         {"name": "accuracy_floor",
          "passed": accuracy >= thresholds["accuracy_floor"],
          "detail": f"accuracy {accuracy:.1%} [{acc_low:.1%}, {acc_high:.1%}], floor {thresholds['accuracy_floor']:.0%}"},
-        # LAB 6 START -> # Lab 6: add the rubric_floor and no_regression checks here.
         {"name": "rubric_floor",
          "passed": rubric_mean >= thresholds["rubric_floor"],
          "detail": f"rubric {rubric_mean:.1%}, floor {thresholds['rubric_floor']:.0%}"},
@@ -46,7 +45,6 @@ def check(candidate, baseline, thresholds):
          "passed": paired["high"] >= 0,
          "detail": (f"change vs baseline {paired['diff']:+.1%} [{paired['low']:+.1%}, {paired['high']:+.1%}], "
                     f"{paired['b_wins']} fixed, {paired['a_wins']} broken, p = {paired['p_value']:.3f}")},
-        # LAB 6 END
     ]
     return {
         "passed": all(c["passed"] for c in checks),
