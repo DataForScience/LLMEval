@@ -1,0 +1,12 @@
+You are grading a response to a multiple choice question.
+
+Question:
+{question}
+
+Correct answer: {target}
+
+Response:
+{response}
+
+Is the response reasonable? Reply with one line:
+GRADE: PASS or GRADE: FAIL

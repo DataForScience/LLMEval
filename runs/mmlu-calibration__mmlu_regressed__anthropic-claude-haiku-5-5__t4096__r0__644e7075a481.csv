@@ -1,0 +1,1299 @@
+id,response,stop_reason,input_tokens,output_tokens
+mmlu-00033,"**The correct answer is C.**
+
+**Why C is true:** Since G is abelian, gh = hg for all g, h in G. Then:
+
+(g∘h)² = (g∘h)∘(g∘h) = g∘(h∘g)∘h = g∘(g∘h)∘h = g∘g∘h∘h = g²∘h²
+
+The key step is swapping h and g in the middle, which is allowed only because the group is abelian.
+
+**Why the others are false:** Each one fails for a simple counterexample, such as the integers Z under addition, which is abelian.
+
+- **A) g = g⁻¹ for every g:** This would mean g² = e for every g. In Z, the element 1 has 1⁻¹ = −1 ≠ 1, so this fails.
+- **B) g = g² for every g:** This would force g = e for every g, so G would be trivial. In Z, 1 ≠ 2, so this fails.
+- **D) G is of finite order:** Abelian groups need not be finite. Z is abelian and infinite.",stop,141,496
+mmlu-00080,"The answer is **B) False, False**.
+
+**Statement 1: The external direct product of cyclic groups is cyclic. (False)**
+
+The external direct product of cyclic groups is cyclic only in some cases. A standard counterexample is Z₂ × Z₂. Both factors are cyclic, but the product has four elements, and every non-identity element has order 2. A cyclic group of order 4 would need an element of order 4, so Z₂ × Z₂ is not cyclic.
+
+The correct criterion: Z_m × Z_n is cyclic if and only if gcd(m, n) = 1. For example, Z₂ × Z₃ ≅ Z₆ is cyclic, but Z₂ × Z₂ is not.
+
+**Statement 2: The external direct product of D₃ and D₄ is isomorphic to D₁₂. (False)**
+
+Compare orders first. The dihedral group Dₙ has order 2n, so:
+- |D₃| = 6 and |D₄| = 8
+- |D₃ × D₄| = 6 × 8 = 48
+- |D₁₂| = 24
+
+Since the orders differ, the groups cannot be isomorphic. The product of two dihedral groups is never isomorphic to a single dihedral group of the ""combined"" size.
+
+So both statements are false, and the answer is B.",stop,125,550
+mmlu-00124,"The correct answer is **B) influences the position of the viscerocranium.**
+
+**Why B is correct:** The spheno-occipital synchondrosis is a growth center in the cranial base, where the sphenoid and occipital bones meet. Its growth helps push the bones of the face (the viscerocranium) forward and downward. This is why cranial base growth is linked to the position of the maxilla and, indirectly, to the jaw relationship and some malocclusions.
+
+**Why the others are wrong:**
+
+- **A) is a secondary growth cartilage.** This is false. The spheno-occipital synchondrosis is a *primary* cartilage, part of the embryonic chondrocranium that ossifies by endochondral growth. Secondary cartilage, such as the condylar cartilage of the mandible, develops within membrane bone and is a different category.
+- **C) ceases activity at 7 years of age.** This is false. The synchondrosis remains active much longer, typically until around late adolescence (roughly 15 to 20 years), and it fuses in early adulthood. It does not stop at 7.
+- **D) can be reactivated in patients affected by acromegaly.** This is false. Acromegaly causes excess growth hormone and overgrowth of bones, especially the jaw, the frontal region, and the hands and feet. But by adulthood the spheno-occipital synchondrosis is already fused, so it cannot be reactivated. The bony changes in acromegaly come from other growth processes.
+
+**Tip for exams:** Remember that the spheno-occipital synchondrosis is a primary cartilage with a long growth period, and that its main clinical relevance is its role in cranial base growth and midface position.",stop,125,942
+mmlu-00164,"Great question! This one tests your knowledge of the **accessory nerve (cranial nerve XI)** and the muscles it supplies.
+
+The accessory nerve controls two muscles:
+
+- **Trapezius**, which elevates, retracts, and rotates the scapula. This is what lifts the shoulders.
+- **Sternocleidomastoid**, which turns the head to the opposite side and flexes the neck.
+
+When testing this nerve, you want to push the muscle against resistance so you can judge its strength. A weakness might be hidden if you only watch the movement without resistance.
+
+Now let's look at the options:
+
+- **A) Extend their neck against resistance.** Neck extension is driven mainly by the deep cervical extensor muscles, which are supplied by spinal nerves rather than the accessory nerve. This is not the best test.
+- **B) Extend their neck without impairment.** This is not a test of nerve function. It describes a normal finding and doesn't check the accessory nerve.
+- **C) Lift their shoulders against resistance.** This is correct. You ask the patient to shrug while you press down on their shoulders. Weakness on the affected side indicates accessory nerve damage.
+- **D) Lift their shoulders without impairment.** Without resistance, a mild weakness can be missed, so this isn't a sensitive test.
+
+**The answer is C) lift their shoulders against resistance.**
+
+A useful memory tip: the accessory nerve is the ""shrug"" nerve. If the patient can't shrug against your hands, think trapezius and CN XI.",stop,149,804
+mmlu-00261,"Great question! The answer is **C) because Mars has a more eccentric orbit than the Earth.**
+
+Here's why. An orbit's **eccentricity** describes how stretched out it is, from nearly circular (0) to very elongated. Earth's orbit is close to circular, with an eccentricity of about 0.017. Mars' orbit is noticeably more elongated, at about 0.09.
+
+Because of this, the distance from the Sun changes a lot during a Martian year. Mars is about 20% closer to the Sun at its closest point (perihelion) than at its farthest (aphelion). Mars' south pole tilts toward the Sun at around the time of perihelion, so the southern hemisphere's summer happens when Mars is closest to the Sun. That summer is short and intense, while the southern winter is long and cold, happening when Mars is farthest away. The northern hemisphere has milder seasons because its summer falls near aphelion.
+
+Now let's look at why the other options don't work:
+
+- **A)** Mars is farther from the Sun on average, but that alone doesn't make one hemisphere's seasons more extreme than the other. Also, the key factor is how the distance *changes* over the year.
+- **B)** Mars' atmosphere is mostly carbon dioxide, but it is very thin. The atmosphere doesn't create the seasons or make one hemisphere more extreme.
+- **D)** Mars' axial tilt is about 25 degrees, which is actually quite similar to Earth's 23.4 degrees. Tilt is what causes seasons in the first place, but it isn't what makes Mars' southern seasons unusually extreme.
+
+So the big clue is the elongated orbit, which makes Mars' distance from the Sun change dramatically over its year.",stop,156,792
+mmlu-00399,"The correct answer is **D) Public services, social, economic and environmental.**
+
+The Act says those procuring **public services** must consider how they can secure wider **social, economic and environmental** benefits. ""Private services"" (options A and C) is wrong because the Act applies to public bodies buying services. ""Cultural"" (options B and C) is not one of the three well-being areas the Act names.
+
+One small correction to the question: the Act is the **Public Services (Social Value) Act 2012**, not 2013. It received Royal Assent in March 2012, so the year in the question is a typo. The answer is still D.",stop,157,327
+mmlu-00407,"The answer is **A) Gig, Flexibility, Risk, Social welfare structures.**
+
+Let's go through the blanks:
+
+1. **Gig economy**: This term describes a labour market where people are hired for short-term or specific tasks, such as a single delivery, project, or job, rather than on permanent, long-term contracts. ""Sharing economy"" is a related term, but it usually refers to people sharing assets or services, like car-sharing or home-rental platforms, so it doesn't fit here.
+
+2. **Flexibility**: Businesses benefit because they can hire workers when they need them and stop when they don't. This avoids the cost of permanent staff, so ""flexibility"" is the advantage for employers.
+
+3. **Risk**: For workers, the arrangement brings increased risk. They may have irregular income and no guaranteed hours, so they carry more of the financial risk.
+
+4. **Social welfare structures**: The phrase ""lack of"" tells you the missing element. Gig workers often lack access to sick pay, paid holiday, pensions, and unemployment protection, which are normally provided through social welfare structures and employment rights.
+
+""Autonomy"" in option C doesn't work because gig workers often have *less* control over pay, schedules, and conditions, not a lack of freedom in the sense the sentence implies. The key clue is ""lack of,"" which points clearly to social welfare structures.",stop,221,663
+mmlu-00504,"**The answer is C**, though it needs a careful reading.
+
+**Why the other options are wrong:**
+
+- **A) Emphysema is a cause.** False. Emphysema can push the liver *downwards* by flattening the diaphragm, but that is displacement, not enlargement. Hepatomegaly is caused by conditions such as heart failure, viral hepatitis, alcohol, fatty liver disease, haemochromatosis, and malignancy.
+- **B) The liver enlarges downwards from the left hypochondrium.** False. The liver sits mainly in the right hypochondrium, so an enlarged liver descends from the right costal margin. Left-sided enlargement points to the spleen.
+- **D) The liver is usually resonant to percussion.** False. The normal liver is dull to percussion, which is how its edge is mapped. Hepatomegaly shows as an extended area of dullness below the right costal margin. Resonance comes from gas-filled bowel or lung.
+
+**Why C is the best answer:**
+
+- **C) The presence of jaundice, spider naevi and purpura suggest alcohol as a cause.** These are features of chronic liver disease. Spider naevi and palmar erythema reflect raised oestrogen levels, jaundice reflects impaired bilirubin handling, and purpura reflects clotting factor deficiency. Alcohol is the most common cause of chronic liver disease, so these signs point towards it. Strictly, they indicate chronic liver disease in general rather than alcohol specifically, so the wording is a little loose, but it is the only option that is broadly correct.",stop,141,1430
+mmlu-00567,"The answer is **D) Ring patient's next of kin.**
+
+Here's why the other options are part of proper preparation before catheterization:
+
+- **A) Gain patient consent.** Catheterization is an invasive procedure, so you must explain it and obtain the patient's informed consent. If the patient lacks capacity, the decision follows legal and local guidelines.
+- **B) Patient to be washed.** Hygiene is important to reduce the risk of infection, so the patient's perineal area is usually cleaned beforehand.
+- **C) Expiry dates to be checked.** Catheters and other sterile equipment must be in date and undamaged before use.
+
+Option D is not a routine step. Contacting next of kin is not a standard part of preparing for catheterization. It might happen for other reasons, such as a patient who can't consent and whose family needs to be involved, but it isn't something you do before every catheter insertion.",stop,109,390
+mmlu-00792,"The answer is **D**: Pith; primary xylem; secondary xylem; vascular cambium; secondary phloem; primary phloem; cortex.
+
+Here's how to reason through it from the inside out:
+
+1. **Pith** is the soft ground tissue at the very center of the twig.
+2. **Primary xylem** forms during the first year of growth, just outside the pith. It's the innermost part of the vascular tissue.
+3. **Secondary xylem** is the wood. The vascular cambium produces it each year, so it sits outside the primary xylem, and a 5-year-old twig has several layers of it.
+4. **Vascular cambium** is the thin ring of dividing cells between xylem and phloem. It adds secondary xylem inward and secondary phloem outward.
+5. **Secondary phloem** is the newer phloem, made by the cambium on its outer side, so it lies just outside the cambium.
+6. **Primary phloem** is the older phloem from the first year of growth. As the stem thickens, it gets pushed outward, so it lies outside the secondary phloem.
+7. **Cortex** is the ground tissue outside the vascular tissue. The larvae reach it last, just before the outer surface.
+
+The key pattern to remember is that the cambium makes secondary xylem inward and secondary phloem outward. That means the order is primary xylem, then secondary xylem, then cambium, then secondary phloem, then primary phloem. Options A and C reverse the xylem order, and option B reverses both the xylem and phloem order, so all three are wrong.",stop,330,798
+mmlu-00803,"Great question! The key is the word **intracellular**, meaning ""inside the cell.""
+
+**The answer is C) acetylcholine.**
+
+Here's how each option fits:
+
+- **A) Calcium ions (Ca²⁺):** Yes, this is a major intracellular messenger. Cells store Ca²⁺ in the endoplasmic reticulum and release it into the cytoplasm when a signal arrives, triggering processes like muscle contraction and vesicle fusion.
+- **B) cAMP (cyclic AMP):** Yes, this is a classic second messenger. Hormones like adrenaline bind to receptors on the cell surface, which activates adenylyl cyclase to make cAMP inside the cell.
+- **C) Acetylcholine:** No. This is a **neurotransmitter**, an extracellular signaling molecule. It is released by one neuron, crosses the synapse, and binds receptors on the next cell's surface. It never acts inside the cell as a messenger.
+- **D) Inositol 1,4,5-trisphosphate (IP₃):** Yes, this is a second messenger. It's produced when phospholipase C cleaves PIP₂, and it triggers Ca²⁺ release from the endoplasmic reticulum.
+
+**Tip:** Ask yourself whether the molecule carries a signal *inside* the cell after a receptor is activated (second messenger) or whether it is the signal *between* cells (like a neurotransmitter or hormone). Acetylcholine is the odd one out because it's the first signal, not a relay inside the cell.",stop,106,578
+mmlu-00907,"**The answer is C) 56.6 s.**
+
+**Step 1: Set up the relaxation.** The polarization starts at p(0) = 1 and relaxes toward the equilibrium value p_eq:
+
+$$p(t) = [p(0) - p_{eq}]e^{-t/T_1} + p_{eq}$$
+
+**Step 2: Find the thermal equilibrium polarization.** For a spin-½ nucleus, the high-temperature approximation gives
+
+$$p_{eq} \approx \frac{\hbar\omega}{2kT}$$
+
+The ¹³C Larmor frequency in a 600 MHz (¹H) magnet is about 151 MHz, so ω = 2π(1.51 × 10⁸ s⁻¹) ≈ 9.48 × 10⁸ rad s⁻¹.
+
+- ħω ≈ 1.00 × 10⁻²⁵ J
+- 2kT = 2(1.381 × 10⁻²³ J K⁻¹)(298 K) ≈ 8.23 × 10⁻²¹ J
+
+$$p_{eq} \approx \frac{1.00 \times 10^{-25}}{8.23 \times 10^{-21}} \approx 1.2 \times 10^{-5}$$
+
+**Step 3: Set the target condition.** We want p(t) = 2p_eq:
+
+$$2p_{eq} = (1 - p_{eq})e^{-t/T_1} + p_{eq}$$
+
+$$p_{eq} = (1 - p_{eq})e^{-t/T_1}$$
+
+Solving for t:
+
+$$t = T_1 \ln\left(\frac{1 - p_{eq}}{p_{eq}}\right) \approx T_1 \ln\left(\frac{1}{p_{eq}}\right)$$
+
+**Step 4: Calculate.**
+
+$$t \approx 5.0\ \text{s} \times \ln\left(\frac{1}{1.2 \times 10^{-5}}\right) = 5.0\ \text{s} \times 11.3 \approx 56.6\ \text{s}$$
+
+**Why the other options are wrong:**
+- **B) 72.0 s** and **D) 12.7 s** do not come from this relaxation equation with the correct equilibrium polarization. D is far too short because the polarization must decay almost all the way toward zero before reaching 2p_eq, which takes many T₁ periods.",stop,207,1581
+mmlu-00989,"The correct answer is **A) Cu, Fe, Co**.
+
+**Why this works:** A redox enzyme needs a metal that can cycle between two oxidation states, such as Fe²⁺ ↔ Fe³⁺ or Cu⁺ ↔ Cu²⁺. Each of these metals has at least two stable positive oxidation states:
+
+- **Copper:** Cu⁺ and Cu²⁺ (found in enzymes like cytochrome c oxidase and superoxide dismutase)
+- **Iron:** Fe²⁺ and Fe³⁺ (found in cytochromes and iron-sulfur proteins)
+- **Cobalt:** Co²⁺ and Co³⁺ (found in vitamin B₁₂-dependent enzymes)
+
+**Why the other options fail:** Each metal in options B, C, and D has essentially one stable oxidation state, so it can't easily gain and lose electrons in a repeating cycle.
+
+- **B) Zn, Ca, Ga:** Zn²⁺, Ca²⁺, and Ga³⁺ are each stable in only one oxidation state. Zinc is an important enzyme metal, but it acts as a structural or Lewis acid center rather than a redox center.
+- **C) Sr, Ga, Mg:** Sr²⁺, Mg²⁺, and Ga³⁺ each have a single stable oxidation state.
+- **D) Na, Ba, Al:** Na⁺, Ba²⁺, and Al³⁺ each have a single stable oxidation state.
+
+**Key takeaway:** Redox activity usually comes from transition metals with partially filled d-orbitals, which allow multiple stable oxidation states. Main-group metals like Mg, Ca, and Na generally don't serve redox roles.",stop,167,749
+mmlu-01066,"**The answer is D) I, II, and III.** All three statements are correct.
+
+**I. Larger pages lead to smaller page tables (True).**
+A process's address space is divided into pages, and the page table has one entry per page. If pages are bigger, there are fewer pages, so the page table has fewer entries and takes up less memory.
+
+**II. Smaller pages lead to less internal fragmentation (True).**
+Internal fragmentation is the unused space left over in a process's last page. A process almost never fills its last page exactly, so the average wasted space is about half a page. Smaller pages mean less wasted space per process.
+
+**III. Disk access time is not dominated by page length, so longer pages can be advantageous (True).**
+Reading a page from disk is mostly seek time and rotational latency, which are the time spent positioning the disk head and waiting for the right sector to pass under it. The time to actually transfer the data is small by comparison. So reading a somewhat longer page costs little extra time, and you can get more useful data per disk access.
+
+**Key takeaway:** Page size is a trade-off. Larger pages reduce page table size and make disk I/O more efficient, but they increase internal fragmentation. Smaller pages do the opposite. Here, all three considerations apply, so D is correct.",stop,193,679
+mmlu-01084,"The answer is **C) 6**.
+
+Each flit has 3 possible states (true, false, unknown), so n flits can represent 3ⁿ different values. We need the smallest n where 3ⁿ ≥ 256:
+
+- 3⁴ = 81, which is too small.
+- 3⁵ = 243, which is still less than 256, so 5 flits aren't enough.
+- 3⁶ = 729, which is at least 256.
+
+So 6 flits are required. Five flits give only 243 combinations, one short of 256, and six flits give 729, which is more than enough.",stop,149,236
+mmlu-01098,"**Answer: D) n = 2 and r = 6**
+
+**Step 1: Find the dimension of P.**
+P consists of polynomials of degree at most 7 with coefficients in Z₅. A basis is {1, x, x², …, x⁷}, so dim P = 8.
+
+**Step 2: Find the null space.**
+The null space is the set of p(x) with D(p) = 0. For a term aₖxᵏ, the derivative is k·aₖx^(k−1), so we need k·aₖ ≡ 0 (mod 5).
+
+- If 5 ∤ k, then k is invertible mod 5, so aₖ must be 0.
+- If 5 | k, then any aₖ works. For k ≤ 7, the only such values are k = 0 and k = 5.
+
+So the null space is spanned by {1, x⁵}, giving n = 2.
+
+**Step 3: Find the range using the rank–nullity theorem.**
+Rank–nullity says dim(domain) = n + r, so r = 8 − 2 = 6.
+
+**Check by direct computation.** The derivatives of the basis elements are:
+
+- D(x) = 1
+- D(x²) = 2x
+- D(x³) = 3x²
+- D(x⁴) = 4x³
+- D(x⁵) = 0
+- D(x⁶) = x⁵ (since 6 ≡ 1)
+- D(x⁷) = 2x⁶
+
+These span {1, x, x², x³, x⁵, x⁶}, which has dimension 6. The power x⁴ is never reached, which matches r = 6.",stop,172,946
+mmlu-01187,"**Answer: C) I and II only**
+
+Let's check each statement.
+
+**I. f is one-to-one and onto: possible.**
+Both (0,1) and (0,1] have the same cardinality, so a bijection exists. Here is an explicit one. Send 1/(n+1) to 1/n for each integer n ≥ 1, so 1/2 ↦ 1, 1/3 ↦ 1/2, 1/4 ↦ 1/3, and so on. Send every other x in (0,1) to itself. The map is injective, and its image covers all of (0,1]: the values 1/n are hit by the first rule, and every other point is hit by the second. So statement I can be true.
+
+**II. The image of f is compact: possible.**
+Take f(x) = 1/2 for all x in (0,1). This is a function into (0,1], and its image {1/2} is a single point, which is compact. So statement II can be true.
+
+**III. f is continuous, one-to-one, and onto: impossible.**
+A continuous one-to-one function on an interval is strictly monotone. The image of an open interval under such a function is again an open interval. Here that image would have to be (0,1], but 1 is not an interior point of (0,1], so it cannot be an open interval. No continuous bijection (0,1) → (0,1] exists, so statement III is false.
+
+Since I and II could be true and III cannot, the answer is **C**.",stop,139,1100
+mmlu-01212,"Great question! The answer is **C) in the nucleus.**
+
+Transcription is the process of copying a gene's DNA sequence into a messenger RNA (mRNA) molecule. In eukaryotic cells, DNA is kept in the nucleus, and the enzyme RNA polymerase uses one DNA strand as a template to build the mRNA. The mRNA then leaves the nucleus and carries the message to the ribosomes.
+
+Here's why the other options are incorrect:
+
+- **A) on the ribosomes:** Ribosomes are where translation happens. They read the mRNA and build proteins from amino acids. They don't make mRNA.
+- **B) in the cytosol:** The cytosol is where translation and many other reactions occur, but DNA is not transcribed there in eukaryotes.
+- **D) only during cell division:** Transcription happens continuously in active cells, not just during cell division. Cells make new mRNA as they need different proteins throughout their life.
+
+A helpful way to remember this: **DNA stays in the nucleus, and transcription happens where the DNA is.** Translation happens later, at the ribosomes.",stop,107,404
+mmlu-01441,"Great question! The easiest way in is the **work-energy theorem**: the net work done on the box equals its change in kinetic energy. Since the surface is frictionless, the applied force is the only thing doing work.
+
+**Step 1: Kinetic energy before the force**
+
+$$KE_i = \tfrac{1}{2}mv_i^2 = \tfrac{1}{2}(10)(1)^2 = 5\ \text{J}$$
+
+**Step 2: Kinetic energy after the force is removed**
+
+$$KE_f = \tfrac{1}{2}mv_f^2 = \tfrac{1}{2}(10)(2)^2 = 20\ \text{J}$$
+
+**Step 3: Work done by the applied force**
+
+$$W = \Delta KE = 20 - 5 = 15\ \text{J}$$
+
+**Step 4: Solve for the force**
+
+The force acts in the direction of motion over 5 m, so $W = Fd$:
+
+$$F = \frac{W}{d} = \frac{15\ \text{J}}{5\ \text{m}} = 3\ \text{N}$$
+
+**Answer: C) 3 N**
+
+A quick way to check: Newton's second law gives the same result. The acceleration is $a = F/m$, and from $v_f^2 = v_i^2 + 2as$ we get $4 = 1 + 2a(5)$, so $a = 0.3\ \text{m/s}^2$. Then $F = ma = 10 \times 0.3 = 3\ \text{N}$. Both methods agree.",stop,180,600
+mmlu-01526,"Great question! Let's work through it.
+
+**The answer is B) Network, vulnerability, and port.**
+
+In cybersecurity, scanning is the process of probing systems to learn about them before an attack or assessment. The three main types are:
+
+- **Network scanning:** Identifies live hosts, devices, and network topology. For example, sending pings to see which IP addresses respond.
+- **Port scanning:** Checks which ports on a host are open, closed, or filtered. Tools like Nmap are commonly used for this.
+- **Vulnerability scanning:** Looks for known weaknesses, such as missing patches or misconfigurations, in systems and applications.
+
+Now let's see why the other options don't fit:
+
+- **A)** Port and network scanning are correct, but ""services"" isn't a standard scanning category. Service detection is usually a *part* of port scanning, not a separate type.
+- **C)** Passive and active are approaches to reconnaissance or scanning, not types of scanning. Passive means gathering information without touching the target, and active means interacting with it directly. ""Interactive"" isn't a standard term here.
+- **D)** Server, client, and network describe types of computers or network roles, not scanning methods.
+
+A helpful tip: when you see a multiple-choice question like this, ask yourself whether each option names a *method or activity* (like scanning) or something else entirely (like a device or an approach). That quickly narrows it down.",stop,99,614
+mmlu-01545,"The correct answer is **B) It is a sequence of NOPs preceding injected shellcode, useful when the return address is unknown.**
+
+A NOP (no-operation) instruction does nothing except advance the program counter to the next instruction. A NOP sled is a long run of these instructions placed in memory right before the shellcode an attacker wants to run. In a buffer overflow, the attacker overwrites a return address to point somewhere in memory. If that address lands anywhere in the sled, the CPU simply ""slides"" through the NOPs until it reaches the shellcode. The attacker doesn't need the exact address of the shellcode, only an address somewhere in the sled, which is a much bigger target. That's why it's helpful when the precise location of the buffer is uncertain, for example because of differences in stack layout between runs.
+
+Here's why the other options are wrong:
+
+- **A)** ""Mop sled"" isn't a real term in this context. It's a distractor that sounds plausible.
+- **C)** Removing zero bytes is a different concern. Zero bytes can terminate strings, so attackers sometimes encode or avoid them, but that has nothing to do with sleds.
+- **D)** A NOP sled doesn't rely on a branch instruction. Execution just falls through the NOPs in sequence, which is the whole point of the design.
+
+A useful way to remember it: the sled is a ""landing strip"" of harmless instructions that guides execution to the real payload. Defenses like ASLR, stack canaries, and non-executable memory make these techniques harder to pull off, and security tools often look for long NOP runs as a sign of an exploit attempt.",stop,143,791
+mmlu-01717,"The answer is **B) 22°C**.
+
+When you mix two amounts of water at different temperatures, the final temperature must fall **between** the two starting temperatures. Heat flows from the warmer water to the cooler water until they reach a common temperature, so the mixture can't be cooler than the coldest starting water or warmer than the warmest.
+
+Here, the starting temperatures are 20°C and 28°C, so the mixture must be somewhere between 20°C and 28°C:
+
+- **A) 19°C** is below 20°C, so it's too cold. The cold water can warm up but can't drop below its starting temperature.
+- **B) 22°C** is between 20°C and 28°C, so it's likely.
+- **C) 30°C** is above 28°C, so it's too hot. The warm water can cool down but can't rise above its starting temperature.
+- **D) Higher than 30°C** is also too hot for the same reason.
+
+If the two containers held equal amounts of water, the final temperature would be exactly halfway, at 24°C. Since 22°C is the only option in the possible range, it's the best answer.",stop,108,477
+mmlu-01913,"**The correct answer is B: (i) and (iii) only.**
+
+Let's go through each statement:
+
+**(i) Correct.** Antithetic variates reduce Monte Carlo variance by pairing each random draw with its negative. Because the negated draws are mirror images of the originals, together they cover the probability space more evenly. This means you can reach a given level of accuracy with fewer replications than if you used independent draws alone.
+
+**(ii) Incorrect.** This describes **control variates**, not antithetic variates. Control variates use a related variable whose properties are known analytically to reduce variance. Antithetic variates don't need any such companion variable.
+
+**(iii) Correct.** This is the defining feature of antithetic variates. For each set of random draws u, you also run the experiment with -u (for normal draws) or with 1 − u (for uniform draws), then average the results across the pair.
+
+**(iv) Incorrect.** Taking the reciprocal of each draw has nothing to do with antithetic variates and doesn't preserve the distribution of the draws, so it isn't a valid variance-reduction technique.
+
+**Key idea to remember:** Antithetic variates use *negated* (or 1 − u) draws to induce negative correlation between paired replications, which reduces variance and the number of replications needed.",stop,286,1108
+mmlu-02035,"The correct answer is **C) 1/C**.
+
+**Why:** In the force-voltage analogy, force maps to voltage and velocity maps to current. Let's compare how each element behaves.
+
+- **Spring:** The force is proportional to displacement: F = K·x. Since velocity is v = dx/dt, we can write x = ∫v dt, so F = K∫v dt.
+- **Capacitor:** The voltage across a capacitor is v = (1/C)∫i dt.
+
+Matching these two equations term by term (F ↔ v, v ↔ i) gives K ↔ 1/C. So a spring's stiffness corresponds to the reciprocal of capacitance. A stiffer spring (larger K) corresponds to a smaller capacitance.
+
+For comparison, the other elements in this analogy are:
+- **Mass (M) ↔ Inductance (L)**
+- **Damper (B) ↔ Resistance (R)**
+
+So options A and B are the mass and damper, and option D (C) is not the spring's analog.",stop,89,492
+mmlu-02336,"Great question! The key is to think about the size of each number. Rounding to the nearest thousand only makes sense when the numbers are in the thousands or more.
+
+Let's look at each option:
+
+- **A) The length of a football field in yards:** A field is about 120 yards long. Rounding that to the nearest thousand would give 0, which tells us nothing useful.
+- **B) The height of a professional football player in inches:** A player is about 75 inches tall. Rounding to the nearest thousand would again give 0.
+- **C) The number of people at a professional football game:** A stadium crowd is often 50,000 to 100,000 people. Rounding to the nearest thousand gives a useful, realistic number, like ""about 68,000 fans.""
+- **D) The weight of a professional football player in pounds:** A player weighs about 200 to 330 pounds. Rounding to the nearest thousand would give 0.
+
+**The correct answer is C) The number of people at a professional football game.**
+
+A helpful tip: when you see ""round to the nearest thousand,"" ask yourself whether the number is usually in the thousands. Crowds are, but lengths, heights, and weights are not.",stop,118,511
+mmlu-02365,"Great question! Let's work through it step by step.
+
+**Division by long division:**
+
+1. **12 ÷ 9** = 1 remainder 3. Write down **1**.
+2. Bring down the next digit, 2, to make **32**. **32 ÷ 9** = 3 remainder 5. Write down **3**.
+3. Bring down the last digit, 4, to make **54**. **54 ÷ 9** = 6 remainder 0. Write down **6**.
+
+So 1,224 ÷ 9 = **136** with no remainder.
+
+**Check with multiplication:** 136 × 9 = 1,224. ✓
+
+**Why the other options are wrong:**
+- **A) 135** gives 135 × 9 = 1,215, which is too small.
+- **C) 1,215** is actually 135 × 9, so it's a product, not a quotient.
+- **D) 1,360** is far too large. 1,360 × 9 = 12,240.
+
+**Answer: B) 136**",stop,81,371
+mmlu-02478,"The answer is **C) Invalid. Counterexample when P and Q are true and R and S are false.**
+
+**Indirect truth table method**
+
+An argument is invalid if there is a row where all premises are true and the conclusion is false. So we assume the conclusion is false and check whether the premises can still all be true.
+
+1. **Assume the conclusion (~P) is false.** That means **P = T**.
+
+2. **Premise 3, ~(~Q ∨ R), must be true.** For a negation to be true, the inside must be false, so ~Q ∨ R = F. A disjunction is false only when both disjuncts are false, so **~Q = F** (meaning **Q = T**) and **R = F**.
+
+3. **Premise 2, (Q · S) ⊃ ~P, must be true.** Since P = T, ~P = F. A conditional with a false consequent is true only if its antecedent is false, so Q · S = F. Since Q = T, we need **S = F**.
+
+4. **Check Premise 1, P ⊃ (Q ∨ R).** With P = T and Q ∨ R = T ∨ F = T, the conditional is true.
+
+So the assignment P = T, Q = T, R = F, S = F makes every premise true and the conclusion false. The argument is **invalid**.
+
+**Verifying the counterexample**
+
+- P ⊃ (Q ∨ R): T ⊃ (T ∨ F) = T ⊃ T = **T**
+- (Q · S) ⊃ ~P: (T · F) ⊃ F = F ⊃ F = **T**
+- ~(~Q ∨ R): ~(F ∨ F) = ~F = **T**
+- Conclusion ~P: ~T = **F**
+
+**Why the other options fail**
+
+- **B** fails because with R = T, premise 3 is ~(F ∨ T) = F.
+- **D** fails because with Q = F, premise 3 is ~(T ∨ R) = F.",stop,232,1082
+mmlu-02568,"The answer is **C) (∀x)[Cx ⊃ (∃y)(Sy • Gxy)]**.
+
+**Breaking down the sentence:** ""All children go to some school"" has two parts:
+1. **""All children...""** is a universal claim about things that are children. We write it as (∀x)[Cx ⊃ ...], meaning ""for every x, if x is a child, then...""
+2. **""...go to some school""** says that each child goes to at least one school. Inside the conditional, we write (∃y)(Sy • Gxy), meaning ""there is some y such that y is a school and x goes to y.""
+
+Putting these together gives option C.
+
+**Why the others are wrong:**
+
+- **A) (∀x)(∃y)[(Cx • Sy) • Gxy]** requires *everything* to be a child and a school. It says every x is a child, every y is a school, and x goes to y, which is far too strong. The universal quantifier should be tied to a conditional (""if x is a child""), not a conjunction.
+- **B) (∀x)[Sx ⊃ (∃y)(Cy • Gxy)]** says that every school is something that some child goes to, which reverses the relation. It's about schools, not children.
+- **D) (∀x)[Sx • (∃y)(Cy • Gxy)]** says that everything is a school and that something (and every x in the scope) is gone to by a child. The conjunction with Sx claims that everything is a school, which is clearly not what the sentence means. It also uses a conjunction where ""all"" needs a conditional.
+
+**Key tip:** Whenever you translate ""All Fs are..."" into predicate logic, use a universal quantifier with a **horseshoe (⊃)**, not a dot (•). Use the dot for ""and,"" as in ""some"" statements.",stop,217,768
+mmlu-02640,"The answer is **B) 39%**.
+
+This question comes from the Pew Research Center's 2018 Global Attitudes survey, which asked people in many countries whether a growing number of people of different races, ethnic groups, and nationalities makes their country a better place to live, a worse one, or makes no difference. In Tunisia, about 39% said it makes the country better.
+
+I'm recalling this figure from memory, so if you need it for an assignment, check the original Pew report to confirm it.",stop,137,618
+mmlu-02779,"Great question to work through! Let's break it down.
+
+**Key clue:** The ponds are *no longer connected*. The fish are physically separated by water barriers, so they can't easily interbreed. That separation is **geographic isolation**, and when it leads to new species, it's called **allopatric speciation**.
+
+**Why each option is right or wrong:**
+
+- **A) Reproductive isolation caused geographic isolation.** ✗ This reverses the cause and effect. The ponds became separated by geography first. Reproductive isolation came later, as the populations diverged.
+
+- **B) Reproductive isolation was not complete.** ✗ The passage never says whether the populations can still interbreed, so nothing here supports this claim.
+
+- **C) Allopatric isolation brought about reproductive isolation.** ✓ **This is the correct answer.** Geographic separation (allopatry) stopped gene flow between the pond populations. Each population then experienced different selection pressures: fast-burst body shapes in high-predation ponds and endurance body shapes in low-predation ponds. Over time, these differences can lead to reproductive isolation, which is the step that defines new species.
+
+- **D) Sympatric isolation brought about reproductive isolation.** ✗ Sympatric speciation happens when populations living in the same area become reproductively isolated. These ponds are separated, so the process here is allopatric, not sympatric.
+
+**The big idea:** Geographic barriers can split one population into several. Different environments then drive divergent evolution, and eventually the groups may become reproductively isolated from one another.
+
+**Answer: C**",stop,275,735
+mmlu-02822,"The answer is **D**: South American temperate plants are more similar to the tropical plants of South America than to the temperate plants of Europe.
+
+Darwin's key insight was that species are related through common ancestry and change over time. If climate alone determined what lives where, a temperate South American plant should look more like a temperate European plant living in a similar climate. Instead, it resembles its geographic neighbors, the tropical plants of the same continent. The most natural explanation is that the South American plants descended from ancestors that were already living there, and they were modified as they spread into new conditions. That pattern points to descent with modification rather than simple adaptation to climate.
+
+The other options don't support that idea as directly:
+
+- **A** describes a pattern of diversity across latitude. It's interesting, but it doesn't reveal ancestry.
+- **B** is a comparison of species numbers, which doesn't show how species are related.
+- **C** is about dispersal ability. Darwin did consider how organisms reach islands, but this observation concerns how species get places, not how they are related to one another and changed over time.",stop,180,715
+mmlu-03156,"The answer is **A) positive enthalpy change and positive entropy change.**
+
+**Enthalpy (ΔH > 0):** Melting is endothermic. To break the regular arrangement of particles in a solid, the particles must absorb energy (the heat of fusion). Since the system takes in heat from its surroundings, ΔH is positive.
+
+**Entropy (ΔS > 0):** Entropy measures disorder, or the number of ways energy and particles can be arranged. In a solid, particles are locked into fixed positions and vibrate in place. In a liquid, they can move around and take up more possible positions. That increase in freedom means more disorder, so ΔS is positive.
+
+**Why the other options are wrong:**
+- **B** and **C** say entropy decreases. That describes freezing or condensation, where particles become more ordered.
+- **D** says melting releases heat. That describes freezing, which is exothermic. Melting absorbs heat.
+
+A handy way to remember it: melting is the reverse of freezing, so both signs flip. Freezing has negative ΔH and negative ΔS, and melting has positive ΔH and positive ΔS.",stop,139,441
+mmlu-03167,"**Answer: C) 24.7 g**
+
+**Step 1: Convert the volume of H₂ to moles.**
+At STP, 1 mole of gas occupies 22.4 L.
+
+$$\text{moles of H}_2 = \frac{0.0283\ \text{L}}{22.4\ \text{L/mol}} = 1.263 \times 10^{-3}\ \text{mol}$$
+
+**Step 2: Find the mass of metal per mole of H₂.**
+
+$$\frac{0.0623\ \text{g}}{1.263 \times 10^{-3}\ \text{mol H}_2} \approx 49.3\ \text{g per mol H}_2$$
+
+**Step 3: Relate H₂ to HCl.**
+The reaction is a metal reacting with hydrochloric acid, for example:
+
+$$M + 2\,\text{HCl} \rightarrow MCl_2 + H_2$$
+
+Each mole of H₂ requires 2 moles of HCl, so 1 mole of HCl corresponds to half a mole of H₂.
+
+**Step 4: Find the mass of metal per mole of HCl.**
+
+$$\frac{49.3\ \text{g}}{2} \approx 24.7\ \text{g}$$
+
+So the mass of metal that reacts with one mole of HCl is about **24.7 g**, which is option C.
+
+This quantity is the metal's equivalent weight. It is the mass that supplies one mole of reacting acid (or one mole of H⁺), which is why the 2:1 HCl-to-H₂ ratio matters.",stop,155,957
+mmlu-03197,"The answer is **A) isupper()**.
+
+`str.isupper()` returns `True` if every cased character in the string is uppercase and the string contains at least one cased character. Otherwise it returns `False`.
+
+```python
+""HELLO"".isupper()      # True
+""Hello"".isupper()      # False
+""HELLO 123"".isupper()  # True (digits and spaces aren't cased, so they're ignored)
+""123"".isupper()        # False (no cased characters at all)
+```
+
+Why the other options are wrong:
+
+- **B) join(seq)** joins the items of a sequence into one string, using the string it's called on as the separator. For example, `""-"".join([""a"", ""b""])` gives `""a-b""`. It doesn't check case.
+- **C) len(string)** returns the number of characters in a string, such as `len(""abc"")` giving `3`.
+- **D) ljust(width[, fillchar])** pads a string on the right so it reaches a given width, such as `""hi"".ljust(5, ""*"")` giving `""hi***""`. It doesn't check case.",stop,107,403
+mmlu-03441,"Hi there! Let's work through this together.
+
+**The key clues in the passage:**
+
+- ""This society is ripe for change."" Something that is ""ripe"" has been developing over time before it is ready.
+- ""It has long been yearning for it."" The word ""long"" tells us the desire for change built up over a long period.
+- ""Any delay in beginning perestroika could have led to an exacerbated internal situation..."" Gorbachev is warning that the problems were already building and needed action.
+
+**Checking each option:**
+
+- **A) the need for perestroika had come upon Soviet society suddenly.** This is wrong. Gorbachev describes a need that had been building for a long time, not one that appeared suddenly.
+- **B) the need for perestroika had been exaggerated.** This is wrong. Gorbachev stresses how urgent the need is, not that it was overstated.
+- **C) the need for perestroika was long in the making.** This is correct. ""Ripe for change"" and ""has long been yearning for it"" both show that the need developed gradually over a long time.
+- **D) the time for perestroika had passed.** This is wrong. Gorbachev argues that delay would make things worse, so he sees the right time as now, not in the past.
+
+**The answer is C) the need for perestroika was long in the making.**",stop,293,446
+mmlu-03532,"The answer is **C) Indo-European.**
+
+Most European languages, including English, French, Spanish, German, Russian, Italian, and Greek, descend from a single ancestral language called Proto-Indo-European, spoken thousands of years ago. Over time it split into many branches, which is why these languages share so many similar words and grammatical patterns. For example, the English word ""father,"" the Latin *pater*, and the Greek *patēr* all come from the same root.
+
+The other options are real but don't fit the question:
+
+- **A) Ural-Altaic** is a proposed grouping, now largely rejected by linguists, that once linked languages like Finnish, Hungarian, and Turkish. Finnish and Hungarian belong to the Uralic family, not Indo-European.
+- **B) Basque** is a language isolate spoken in the Basque Country of Spain and France. It isn't related to any other known language, so it doesn't belong to a family at all.
+- **D) Phoenician** was an ancient Semitic language of the Mediterranean, related to Hebrew and Arabic, and it no longer has living speakers.",stop,87,397
+mmlu-03563,"Good question to work through! Let's think about what a **federal state** is first.
+
+A federal state divides power between a central (national) government and regional governments, such as states or provinces, which each have their own constitutionally protected powers. A **unitary state** concentrates power in the central government, and any regional bodies exist only at the central government's discretion.
+
+Checking each option:
+
+- **A) Canada** is federal. It has a central government in Ottawa and provincial governments with constitutionally protected powers.
+- **B) United States** is federal. It has a national government and 50 state governments.
+- **C) France** is **not** federal. It is a unitary state, with power centralized in Paris, though it has regions and departments that administer local affairs.
+- **D) People's Republic of China** is **not** federal. It is a unitary state. Provinces and other subnational units exist, but they operate under the central government.
+
+So options C and D are both correct answers to ""Which is NOT a federal state?"" This question has two valid answers as written. If you're asked to choose only one, double-check the exact wording or your source, since the question may have been meant to have only one non-federal option. Either way, the key idea is that Canada and the United States share power between national and regional governments, while France and China do not.",stop,84,664
+mmlu-03711,"Great question! This one is about **voting patterns across demographic groups**, so let's walk through each option.
+
+- **B) Unmarried white female:** Unmarried women, of all races, have leaned strongly Democratic in recent elections. This group is unlikely to be the answer.
+- **C) African American, male or female:** Black voters have consistently been among the most loyal Democratic voting blocs, typically giving Democratic candidates around 80–90% of their votes in recent presidential elections. This is a strong Democratic group, not a Republican one.
+- **D) Youths under the age of 25, male or female:** Young voters have generally leaned Democratic in recent decades, with young men and women both tending to favor Democratic candidates.
+- **A) Married white male:** Among these four groups, married white men have consistently been the group most inclined to vote Republican, as shown in exit polls over many recent elections.
+
+**The correct answer is A) Married white male.**
+
+A quick tip for questions like this: ""most likely"" refers to the *tendency of a group as a whole*, not what every individual in it believes. Many people in every group vote differently from the group's overall pattern. Also, voting trends can shift over time, so it's a good idea to check current polling or exit-poll data if you're studying for a specific exam.",stop,114,719
+mmlu-03787,"The correct answer is **A) violated the legislative process by which bills become laws.**
+
+The Supreme Court struck down the Line Item Veto Act in *Clinton v. City of New York* (1998). The Act let the President cancel specific provisions of bills after signing them. The Court held that this violated the **Presentment Clause** of Article I, Section 7. That clause requires a bill to pass both houses of Congress in identical form and then be presented to the President, who must either approve the whole bill or reject the whole bill. Under the Line Item Veto Act, the President could effectively create a different law by cutting parts of a bill that Congress had already passed, so the process the Constitution lays out for making law was altered.
+
+Here's why the other options don't fit:
+
+- **B)** This describes a mechanism the Constitution doesn't give Congress. The issue was the President's power to cancel parts of a bill, not Congress removing sections. A two-thirds vote is the requirement for overriding a presidential veto, which is a separate process.
+- **C)** The case had nothing to do with states overriding federal law. It concerned the relationship between the President and Congress.
+- **D)** The problem was not Congress gaining power over executive actions. It was the President gaining power to change legislation after Congress passed it.
+
+A useful way to remember this: the Constitution gives the President a yes-or-no choice on a bill as a whole, and the line-item veto turned that into a menu of choices.",stop,140,645
+mmlu-04141,"Let's work through this one together.
+
+A ""flash"" estimate is the very first, quick measurement of GDP for a quarter. Statistical agencies publish it early so people can see the economy's direction without waiting months for complete data.
+
+Let's check each option:
+
+- **(A) are subject to revision: True.** Flash estimates are based on incomplete data, so they're revised as more information comes in. Later releases often change the numbers, sometimes substantially.
+- **(B) do not require revision: False.** This is the opposite of what's true. Because they're early and incomplete, flash estimates almost always get revised.
+- **(C) are available after a thirty-day lag: True.** The flash estimate comes out roughly a month after the quarter ends. For example, the U.S. advance estimate for a quarter typically appears about 30 days after it closes.
+- **(D) both (A) and (C): True.** Both statements are correct.
+
+**The answer is D.** Flash estimates are released about a month after the quarter ends, and they're subject to revision as more complete data becomes available.",stop,100,548
+mmlu-04220,"Great question! The correct answer is **B) Changing tariffs and quotas on imported goods.**
+
+**Why B is the answer:** Tariffs and quotas are trade policy tools. They're set by Congress and the executive branch (through agencies like the U.S. Trade Representative and Commerce Department), not by the Federal Reserve. They affect which goods come into the country and at what cost, but they don't directly control the money supply or credit conditions.
+
+**Why the others are Fed monetary tools:**
+
+- **A) Buying Treasury securities from commercial banks:** This is open market operations. When the Fed buys Treasury securities, it pays banks with newly created reserves, which increases the money supply. Selling them does the opposite.
+- **C) Changing the reserve ratio:** This is the required fraction of deposits banks must hold in reserve. Lowering it frees up money for banks to lend, and raising it tightens lending. (The Fed has set reserve requirements to zero in recent years, but it still has the authority to change them.)
+- **D) Changing the discount rate:** This is the interest rate the Fed charges banks for short-term loans from the discount window. A lower rate makes borrowing cheaper for banks, which encourages lending.
+
+**A handy way to remember it:** Monetary tools are about money and credit (interest rates, reserves, bank lending). If a policy is about trade, goods, or foreign commerce, it's usually a fiscal or trade policy, not a Fed tool.",stop,129,554
+mmlu-04284,"The answer is **B) 1/49**.
+
+**Step 1: Rewrite the logarithm as an exponent.**
+$\log_b 343 = -\frac{3}{2}$ means $b^{-3/2} = 343$.
+
+**Step 2: Express 343 as a power of 7.**
+Since $7^3 = 343$, we can write $b^{-3/2} = 7^3$.
+
+**Step 3: Solve for $b$.**
+Raise both sides to the power $-\frac{2}{3}$, the reciprocal of $-\frac{3}{2}$:
+
+$$b = \left(b^{-3/2}\right)^{-2/3} = \left(7^3\right)^{-2/3} = 7^{-2} = \frac{1}{49}$$
+
+**Step 4: Check.**
+$$\log_{1/49} 343 = -\frac{3}{2} \iff \left(\tfrac{1}{49}\right)^{-3/2} = 49^{3/2} = \left(7^2\right)^{3/2} = 7^3 = 343$$
+
+This matches, so $b = \frac{1}{49}$.
+
+**Tip:** A negative logarithm value means the base is being raised to a negative power to produce a number greater than 1. That's a useful sanity check: since 343 > 1 and the exponent is negative, the base must be between 0 and 1, which rules out A and D right away.",stop,105,608
+mmlu-04393,"The answer is **D) 128**.
+
+**Reasoning:**
+
+1. The single amoeba is placed in the puddle and splits the same day. At the end of Day 1, there are 2 amoebas (2¹).
+2. Each day, every amoeba splits into two, so the population doubles daily.
+3. A week is 7 days, so we double 7 times:
+   - End of Day 1: 2
+   - End of Day 2: 4
+   - End of Day 3: 8
+   - End of Day 4: 16
+   - End of Day 5: 32
+   - End of Day 6: 64
+   - End of Day 7: 128
+
+After one week there are 2⁷ = **128** amoebas.
+
+The tempting mistake is choosing A) 256, which would require 8 doublings. The first split happens on the day the amoeba is placed, so the count of doublings matches the 7 days in the week.",stop,184,495
+mmlu-04550,"The correct answer is **D) where price is equal to marginal cost.**
+
+**Why D is correct:** Allocative efficiency occurs when the price consumers pay reflects the cost of producing one more unit. Price is the value consumers place on the last unit, and marginal cost is the opportunity cost of producing it. When P = MC, resources are allocated to produce exactly what society values most, so no welfare is lost.
+
+**Why the others are wrong:**
+
+- **A) Price equal to average total cost** is the condition for normal profit (zero economic profit), sometimes called a ""fair return"" regulation. It is not the condition for allocative efficiency, though regulators sometimes use it in practice.
+- **B) Marginal revenue equals marginal cost** is the profit-maximising condition for a firm. A monopolist following this rule produces less than the allocatively efficient output and charges a higher price, which is the source of the inefficiency.
+- **C) Normal profits are made** describes a zero-economic-profit outcome. It is related to A, not to allocative efficiency.
+
+**A useful point to remember:** A natural monopoly has falling average total cost over its output range, so the marginal cost curve lies below the average cost curve. If the regulator sets P = MC, the firm will make losses, because price will be below average total cost. That is why governments often accept P = AC as a compromise, or subsidise the firm. But for the textbook definition of allocative efficiency, the answer is P = MC.",stop,141,579
+mmlu-04733,"Great question! The correct answer is **D) The MC curve intersects the ATC curve at the minimum point of the ATC curve.**
+
+**Why D is correct:** Think of it like averages with a test score. If your new test score (the marginal) is lower than your average so far, your average falls. If it's higher, your average rises. If it equals your average, the average stays the same.
+
+The same logic applies to costs:
+- When **MC < ATC**, each additional unit costs less than the average, so **ATC falls**.
+- When **MC > ATC**, each additional unit costs more than the average, so **ATC rises**.
+- When **MC = ATC**, ATC is neither falling nor rising, which means it's at its **minimum**.
+
+So the MC curve always crosses the ATC curve at ATC's lowest point.
+
+**Why the others are wrong:**
+- **A) ATC and MC are always equal.** They only meet at one point. Elsewhere they usually differ.
+- **B) ATC and MC are never equal.** They are equal at the point where MC crosses ATC, which is ATC's minimum.
+- **C) The ATC curve intersects the MC curve at the minimum point of the MC curve.** This reverses the roles. The intersection occurs at the minimum of the *ATC* curve, not the MC curve. (MC's own minimum occurs at a different output level, earlier on the graph.)",stop,171,579
+mmlu-04814,"Great question! Let's work through it step by step.
+
+**Key idea:** The objects slide without rotating, so all their energy goes into translational motion. Rotation would take some of the energy away, but that doesn't happen here.
+
+**Forces along the incline:** The only force pulling each object along the slope is the component of gravity parallel to the surface, which is mg sinθ. Friction is negligible, so nothing else acts along the slope. Newton's second law gives:
+
+$$a = \frac{mg\sin\theta}{m} = g\sin\theta$$
+
+The mass cancels, and the shape doesn't appear anywhere. So all three objects accelerate at the same rate, g sinθ.
+
+**Time to the base:** All three start from rest and cover the same distance L along the incline, so from
+
+$$L = \tfrac{1}{2}at^2 \quad\Rightarrow\quad t = \sqrt{\frac{2L}{g\sin\theta}}$$
+
+the time depends only on L, g, and θ. None of these differ between the objects.
+
+**Answer: D) All reach the base at the same time.**
+
+**A side note for intuition:** If the objects were *rolling* down the incline with friction, the answer would change. The sphere would win, because part of its energy goes into rotation and a sphere has the smallest rotational inertia relative to its mass, so it accelerates fastest. The cube, which can't roll, would not rotate at all, so it would behave like our frictionless case. But this problem explicitly says there's no rotation, so the shape doesn't matter and everything ties.",stop,168,692
+mmlu-04859,"Great question! This is a classic **constant-acceleration (kinematics)** problem, so let's sort out what we know.
+
+**Step 1: List the given information**
+- Initial velocity: u = 0 m/s (the car starts from rest)
+- Acceleration: a = 5 m/s²
+- Distance: s = 200 m
+- We want the time: t
+
+**Step 2: Choose the right equation**
+We have u, a, and s, and we want t. The equation that links these without needing the final velocity is:
+
+$$s = ut + \tfrac{1}{2}at^2$$
+
+**Step 3: Substitute the values**
+Since u = 0, the first term disappears:
+
+$$200 = 0 + \tfrac{1}{2}(5)t^2$$
+
+$$200 = 2.5\,t^2$$
+
+**Step 4: Solve for t**
+
+$$t^2 = \frac{200}{2.5} = 80$$
+
+$$t = \sqrt{80} \approx 8.94\ \text{s}$$
+
+**Step 5: Compare with the options**
+8.94 s rounds to **9.0 s**.
+
+**Answer: A) 9.0 s**
+
+**A quick check:** After 9 s, the car would have travelled ½ × 5 × 9² = 202.5 m, which is just a bit over 200 m. So 9 s is the right ballpark, and the other options (10.5 s, 12 s, 15.5 s) would take the car well past 200 m.",stop,129,565
+mmlu-05149,"Great question! The answer is **D) collective unconscious.**
+
+Carl Jung proposed that beneath our personal experiences lies a deeper layer of the mind shared by all humans. This collective unconscious contains **archetypes**, universal patterns and symbols such as the Hero, the Mother, the Shadow, and the Wise Old Man. Jung believed these were inherited across generations, which is why similar myths and symbols appear in cultures around the world.
+
+Here's why the other options don't fit:
+
+- **A) Cultural subconscious** sounds plausible, but it isn't Jung's term. Jung's idea was that this layer is shared by all humanity, not shaped by a particular culture.
+- **B) General awareness** refers to ordinary conscious perception, not an inherited reservoir of symbols.
+- **C) Heritability coefficients** are a statistical measure from genetics that estimate how much of a trait's variation is due to genes. They have nothing to do with Jung's concept of symbols and ideas.
+
+**Tip:** Jung's concept of the *personal* unconscious (your own forgotten or repressed experiences) is different from the *collective* unconscious (the shared, inherited layer). Keeping those two apart will help you on similar questions.",stop,134,443
+mmlu-05247,"Great question! The answer is **C) social loafing**.
+
+**Why social loafing fits:** Social loafing is when people put in less effort on a group task than they would on their own. Ty pulled less hard in the team because his individual effort was harder to see and measure among the group, so he may have felt less personally responsible for the result. Pulling alone against one opponent, his effort would have been fully his own.
+
+**Why the other options don't fit:**
+
+- **A) Deindividuation** is when people lose their sense of self and personal accountability, often in large crowds, and act more impulsively or extremely. Ty's situation is about reduced effort, not losing his identity.
+- **B) Groupthink** is when a group makes poor decisions because members prioritize harmony and agreement over critical thinking. This question is about physical effort, not decision-making.
+- **D) Bystander effect** is when people are less likely to help someone in need when other people are present. No one needs help in this scenario, so it doesn't apply.
+
+**Memory tip:** Think of ""loafing"" as slacking off. When you're one of many people sharing the work, it's easy to coast. That's social loafing!",stop,118,414
+mmlu-05468,"**The best answer is A.**
+
+**Why A fits:**
+- The newspaper poll is a snapshot of people who responded to a survey. The vote is the outcome among people who actually voted.
+- The question tells us that ""not all eligible voters voted."" Those who stayed home may have different opinions about annexation than those who turned out. Their absence shifts the result, and that shift is a systematic tendency tied to particular characteristics (here, their opinions and their willingness to participate). That is nonresponse bias.
+
+**Why the others don't fit:**
+- **B** describes bias from nonrandom selection of survey participants. The problem doesn't say the newspaper's sample was nonrandom. The difference it highlights comes from who didn't vote, not from how the poll chose its respondents.
+- **C** is about comparing two different samples. The vote isn't really a second sample. It reflects the votes actually cast, not a random draw from voters.
+- **D** describes random sampling error, which is chance variation from using a random sample. Here the gap is a systematic pattern tied to who responded or voted, not random chance.
+
+**Key takeaway:** When the people you measure differ systematically from the people you miss, the result is biased, even if the numbers look close. Here, the people who didn't respond or vote may lean differently on annexation.",stop,298,1067
+mmlu-05570,"Great question! The answer is **D**.
+
+**Why D is correct:** A simple random sample (SRS) has a specific requirement: every possible group of the same size must have an equal chance of being chosen. Systematic sampling, like picking every 25th student, doesn't meet this. Once the starting point is set, the whole sample is determined. For example, two students who enter the building right next to each other can never both be in the sample, so that pair has zero chance of being selected together. A random sample of the same size could include that pair, so the design isn't an SRS.
+
+**Why the other options are wrong:**
+
+- **A** is a common trap. It's true that each *individual* student has a 1/25 chance of selection. But that's not enough for an SRS. The requirement concerns every possible *group* of students, not just each person.
+- **B** is incorrect. Having a single entrance doesn't fix the problem. Even with one entrance, the sample is still fixed by the starting point, so some groups of students can never be chosen together.
+- **C** is incorrect. The 24 unselected students don't form a control group. A control group is part of an experiment, where people receive a treatment or not, and this survey doesn't involve any treatment.
+
+**Tip:** When you see ""simple random sample,"" ask yourself: *could any group of the right size be chosen?* If some combinations are impossible, it's not an SRS, even if each individual has an equal chance.",stop,208,548
+mmlu-05699,"The answer is **D) Mutual coexistence.**
+
+**Why D is correct:** Détente was a policy of easing Cold War tensions between the United States and the Soviet Union, roughly from the late 1960s through the 1970s. Both superpowers accepted that they would compete but could live alongside each other without direct military conflict. Key examples include the SALT I arms control agreement (1972), the Anti-Ballistic Missile Treaty, and Nixon's visits to Moscow and Beijing. ""Mutual coexistence"" captures this idea of managing rivalry rather than seeking to destroy the other side.
+
+**Why the others are wrong:**
+
+- **A) Direct confrontation** describes the opposite of détente. Direct confrontation characterized the early Cold War, such as the Berlin Blockade and the Cuban Missile Crisis.
+- **B) Covert sabotage** involves secret operations to undermine an opponent, like CIA efforts in Iran or Guatemala. Détente aimed to reduce hostile actions, not increase them.
+- **C) Decolonization** refers to colonies gaining independence from European empires, such as India in 1947 or Algeria in 1962. It's a separate process, though Cold War superpowers were involved in it.
+
+**About the source:** John Kerry's 1971 statement is a critique of the Vietnam War, which was still ongoing while détente was taking shape. It reflects the war's costs and the disillusionment that helped make détente politically attractive, but it doesn't define the policy itself.",stop,368,608
+mmlu-05782,"The correct answer is **A) The War on Terror.**
+
+Carter's speech points to several conditions that later shaped the War on Terror:
+
+- **International terrorism:** He describes the 50 Americans held captive in Iran as ""innocent victims of terrorism and anarchy.""
+- **Religious and political upheaval in the Muslim world:** He mentions ""the press of social and religious and economic and political change"" and ""the revolution in Iran,"" which brought Islamist leadership to power.
+- **Conflict in Afghanistan:** He describes Soviet forces trying to subjugate the ""deeply religious people of Afghanistan."" The resulting war drew in militant Islamist fighters, some of whom later formed al-Qaeda.
+- **Middle East oil dependence:** He notes the West's ""overwhelming dependence... on oil supplies from the Middle East,"" which made the region strategically important to American foreign policy.
+
+These threads (terrorism, political Islamism, instability in Afghanistan, and U.S. involvement in the Middle East) run through the decades that led to the War on Terror after 2001.
+
+The other options don't connect to the passage:
+
+- **B) High unemployment** and **D) High budget deficits** are economic issues. Carter mentions economic change in developing nations, but he doesn't discuss unemployment or deficits in the United States.
+- **C) Tensions with China** isn't mentioned at all. In fact, the U.S. and China had normalized relations in 1979, just before this speech.",stop,4,699
+mmlu-05894,"The correct answer is **C) Stalin's implementation of five-year plans for the Soviet economy.**
+
+The speech's central message is that the Soviet Union must industrialize quickly. Stalin says ""To slacken the tempo would mean falling behind,"" and ""That is why we must no longer lag behind."" He argues that Russia's ""industrial backwardness"" and ""agricultural backwardness"" left it vulnerable to invasion and exploitation. The ""tempo"" he refers to is the pace of industrial growth, which was the goal of the First Five-Year Plan (1928–1932). Speeches like this one were meant to push managers and workers to meet ambitious production targets.
+
+The other options don't fit:
+
+- **A)** The Winter War with Finland took place in 1939–1940, roughly eight years after this speech, so the speech couldn't be a response to it.
+- **B)** The Soviet nuclear program was pursued mainly in the late 1940s, after World War II. The speech doesn't mention nuclear weapons or military technology of that kind.
+- **D)** The major purges of the 1930s, especially the Great Purge of 1936–1938, came after 1931. The speech focuses on economic and industrial production, not on dissidents or political prisoners.
+
+When you analyze a source like this, look for the key words and themes, such as ""tempo,"" ""industrial backwardness,"" and ""lag behind."" They point you toward the historical context, which here is rapid industrialization under the five-year plans.",stop,4,588
+mmlu-05957,"Let's work through this one together.
+
+The key is to look for an idea that connects to the core of Daoism. Daoist thought emphasizes living in harmony with the Dao, the natural order of the universe, and letting things follow their own nature (*ziran*, ""naturalness"" or ""self-so"") rather than forcing them through human intervention.
+
+Let's check each option:
+
+- **A) ""Our king of Shang brilliantly displayed his sagely prowess.""** This praises a sage-king's active virtue and achievements. It reflects the political and moral ideals of the time, but it isn't a Daoist idea. It's closer to the values of Confucian thinkers, who admired sage-rulers.
+- **B) ""The former king began with careful attention to the bonds that hold men together.""** This focuses on human relationships and social duties. Those are central to Confucianism, which emphasizes ritual, family, and social harmony. Daoists were often more skeptical of such structured human bonds.
+- **C) ""The birds and beasts . . . enjoyed their existence according to their nature.""** This describes living in accordance with one's natural state, without interference. That is the heart of Daoist thinking about *ziran* and harmony with the natural order.
+- **D) ""The ways of Heaven are not invariable: on the good-doer it sends down all blessings.""** This describes Heaven rewarding virtue and punishing wrongdoing. That's a moral cosmology common in early Chinese religious thought, and it's not distinctively Daoist. Daoism tends to downplay moral judgment from Heaven.
+
+**The correct answer is C.** The image of creatures living according to their own nature, with the spirits of hills and rivers at peace, reflects the Daoist ideal of harmony between humanity and the natural world.",stop,4,701
+mmlu-06281,"Great question to work through! Let's think about what **comorbidity** means first. It refers to having two or more health conditions at the same time, such as diabetes together with heart disease, or arthritis together with high blood pressure. It's very common in older adults.
+
+Now let's look at the options:
+
+- **A) Makes correct diagnoses difficult** ✅ This is the right answer. When several conditions are present, their symptoms can overlap or mask one another. A symptom like fatigue or shortness of breath could come from any of several conditions, so doctors have to work harder to figure out what's really going on. Medications for one condition can also affect another, which complicates things further.
+- **B) Increases funeral costs** ✗ This has nothing to do with health care problems in the way the question means.
+- **C) Is very contagious** ✗ Comorbidity refers to multiple conditions a person has, not an infection that spreads between people. Some of the conditions may be infectious, but comorbidity itself isn't.
+- **D) Cannot, at present, be cured** ✗ Some conditions can't be cured, but this doesn't describe what makes comorbidity specifically a problem. Many conditions can be managed well, and the main challenge is coordinating care for several at once.
+
+**The answer is A.** A good way to remember it: comorbidity is a problem mainly because it makes the picture of a patient's health more complicated to read.",stop,109,545
+mmlu-06396,"The answer is **B) Danny has previously told Sandy that he does not appreciate her advances.**
+
+Harassment hinges on whether the conduct is **unwelcome**. Sandy's comment is sexual and inappropriate no matter who says it. But once Danny has clearly told her he doesn't want these advances and she keeps making them, the conduct is unwelcome, and that's what makes it harassment.
+
+Option A alone doesn't do the job. Being a supervisor makes the situation more serious, since power dynamics can make it harder for an employee to object, but a supervisor's comment isn't automatically harassment if the employee welcomes it. Option C shows Danny responding positively, which suggests the comment was welcome, so it works against harassment.
+
+Option D is tempting, but you don't need both A and B. B is enough on its own, so D isn't the best answer.",stop,175,1075
+mmlu-06502,"**The correct answer is A.**
+
+Under the UN Convention on the Law of the Sea (UNCLOS), Article 62(2), a coastal State must promote the optimum utilisation of the living resources in its EEZ. If it cannot harvest the entire **total allowable catch (TAC)** itself, it must give other States access to the surplus. Priority goes to developing States, particularly land-locked and geographically disadvantaged ones, as set out in Articles 69 and 70.
+
+Here's why the others are wrong:
+
+- **B** is wrong because third States can have access to another State's EEZ fisheries under the surplus rule in Article 62.
+- **C** is wrong because access is not limited to neighbouring States. The priority is based on development and geography (land-locked and disadvantaged States), not just proximity.
+- **D** is wrong because third States do not have a general freedom to fish in another State's EEZ. The EEZ is under the coastal State's sovereign rights for resource exploitation. Access is only granted through the surplus mechanism, usually by agreement and subject to the coastal State's conditions and laws.",stop,210,607
+mmlu-06505,"The correct answer is **B) Civil and political rights.**
+
+Czech jurist Karel Vasak popularized the idea of ""generations"" of human rights in the late 1970s, loosely tied to the French Revolution's slogan of liberty, equality, and fraternity:
+
+- **First generation (B): Civil and political rights**, such as the right to life, freedom of speech, freedom of religion, the right to vote, and protection from arbitrary detention. These are often linked to *liberty* and require the state to refrain from interfering with individuals.
+- **Second generation (A and C): Economic, social, and cultural rights**, such as the right to education, healthcare, work, and taking part in cultural life. These are linked to *equality* and require the state to take positive action.
+- **Third generation (D): Solidarity or peoples' rights**, such as the right to development, a healthy environment, and peace. These are linked to *fraternity* and are usually collective.
+
+So social and economic rights (A) and cultural rights (C) belong to the second generation, and people's rights (D) belong to the third.",stop,98,447
+mmlu-06589,"Great question! The answer is **C**: ""Women look to context, whereas men appeal to neutral, abstract notions of justice.""
+
+Difference feminism holds that men and women are systematically different, often in how they reason morally, and that these differences are valuable rather than deficiencies. The most influential version comes from Carol Gilligan's *In a Different Voice* (1982) and Nel Noddings' work on care ethics. Gilligan argued that women tend to approach moral problems through relationships, context, and care, while men tend to rely on abstract rules and universal principles of justice. Difference feminists argue that the ""care"" perspective deserves recognition in law, politics, and ethics, rather than being dismissed as less rigorous.
+
+Here's why the other options don't fit:
+
+- **A)** This claims that individual women differ from one another. That's an important idea, especially in intersectional feminism, but it's about diversity *among women*, not the contrast between men and women that defines difference feminism.
+- **B)** This is too vague. It doesn't identify any specific way men and women differ, so it can't capture a central thesis.
+- **D)** This makes an odd claim about men's inability to understand women. It isn't a position difference feminists generally argue, and it doesn't describe their theory of gendered reasoning.
+
+A useful way to remember it: difference feminism is about *how* men and women think or value things differently, and C is the only option that names a specific contrast.",stop,155,695
+mmlu-06645,"The answer is **A) Because it fails to address the actual capabilities people have to benefit from his theory of justice.**
+
+Rawls's theory measures justice in terms of **primary goods**, such as income, wealth, rights, liberties, and opportunities. Amartya Sen and Martha Nussbaum argue that equal primary goods don't guarantee equal well-being. People differ in how well they can convert resources into real functioning. For example, two people with the same income may have very different actual freedoms if one has a disability, lives with a chronic illness, or faces discrimination. The capability approach therefore asks what people are actually able to do and be, not just what resources they hold.
+
+The other options don't fit:
+
+- **B** is wrong because the capability approach is not mainly about individual duties. Duties can be part of broader discussions, but that isn't its central critique of Rawls.
+- **C** is wrong because the critique isn't limited to democracies. The approach is meant to apply across societies.
+- **D** is wrong because courts are not the focus of this debate.",stop,149,511
+mmlu-06685,"The answer is **C) arguing that what is true in nature must be true about humans.**
+
+The natural law fallacy assumes that because something happens in nature, or is ""natural,"" it must be right, good, or applicable to human beings. For example, someone might say, ""Animals form hierarchies, so human social hierarchies are natural and therefore just."" The reasoning skips over whether the comparison actually holds. Humans have different capacities, values, and social structures, so nature alone can't settle what humans ought to do.
+
+Here's why the other options don't fit:
+
+- **A)** Arguing that something is bad because it's cheap is a different kind of faulty reasoning. It isn't about nature at all.
+- **B)** Relying on individual stories instead of a representative sample describes anecdotal evidence, or a hasty generalization.
+- **D)** The post hoc fallacy means assuming that because B followed A, A caused B. It's a false cause error, not a claim about nature.
+
+A helpful way to remember C: the fallacy takes a fact about *what is* and treats it as proof of *what ought to be*.",stop,139,554
+mmlu-06840,"Let's take each statement in turn.
+
+**Statement 1: The log-likelihood will always increase through successive EM iterations.** This is **False**. EM guarantees that the log-likelihood never *decreases*. Each E-step and M-step is constructed so the observed-data log-likelihood is non-decreasing. But it can stay exactly the same, for example when the algorithm has already reached a fixed point or a local maximum. So ""always increase"" is too strong. The correct claim is ""never decreases.""
+
+**Statement 2: One disadvantage of Q-learning is that it can only be used when the learner has prior knowledge of how its actions affect its environment.** This is also **False**. Q-learning is a *model-free* method. It learns the action-value function from experience, through interaction with the environment, without needing a model of the transition probabilities or rewards. Requiring prior knowledge of the environment's dynamics is a feature of model-based methods, not Q-learning. Q-learning's real drawbacks include slow convergence, difficulty scaling to large or continuous state and action spaces (which motivated deep Q-networks), and sensitivity to exploration strategy.
+
+Both statements are false, so the answer is **B) False, False**.",stop,153,537
+mmlu-06884,"The answer is **D) False, True**.
+
+**Statement 1 is False.** Highway Networks (Srivastava et al., 2015) appeared in May 2015, before ResNets (He et al., 2015). The chronology in the statement is backwards. The second half is also questionable: highway networks use gated skip connections with convolutional layers, but the claim that they ""eschew max pooling in favor of convolutions"" is not a defining feature of the architecture, and the statement as a whole doesn't hold.
+
+**Statement 2 is True.** In a ResNet, each block adds its output to its input, so the number of channels stays fixed. In a DenseNet, each layer receives the concatenated feature maps of all preceding layers. The feature maps from every layer must be stored for backpropagation, and the concatenations grow quickly with depth. This usually makes DenseNets more memory-hungry than ResNets, which is why memory-efficient implementations were developed for them.",stop,128,590
+mmlu-07048,"The answer is **D) Norms**.
+
+Schein's model describes how culture forms, starting with the **pre-conceptions** (beliefs, assumptions, and expectations) that founders or leaders bring to a group. The group then develops **shared values and shared beliefs** through common experiences and problem-solving. Over time, those that prove successful become taken-for-granted **basic underlying assumptions**.
+
+Norms are different. They are behavioural expectations that grow out of shared values and assumptions, so they are better understood as a *result* or visible *manifestation* of culture, appearing at Schein's surface level of artifacts and behaviours, rather than as part of the formation process itself.
+
+A helpful way to remember it: pre-conceptions → shared values and beliefs → basic assumptions → (visible) norms and behaviours. The question asks for the item that is *not* part of the formation model, and that's norms.",stop,99,999
+mmlu-07098,"The answer is **A) Dialogue.**
+
+Here's the reasoning. The sentence describes knowledge that is built *between* people, specific to the parties involved, and that the question calls ""learning together."" That is what dialogue does. In a dialogue, the people involved exchange ideas, question each other, and build understanding jointly, so the knowledge that comes out belongs to that particular conversation and those particular people.
+
+The other options don't fit as well:
+
+- **B) Personal influencer** describes someone who shapes another person's opinions or behaviour, usually one-directionally, rather than jointly building knowledge.
+- **C) Feedback** is a response to someone's work or performance. It can be part of learning together, but it's narrower: it's information about how you're doing, not the shared development of knowledge itself.
+- **D) Message** is simply information sent from one party to another, with no requirement that both sides build knowledge together.
+
+When you see a question like this, look for the key idea in the stem (""learning together,"" ""knowledge specific to the parties involved"") and match it to the option that describes a two-way, collaborative process.",stop,115,568
+mmlu-07198,"Great question! The answer is **C) Competitor-oriented approach.**
+
+With competitor-oriented pricing, a business sets its prices mainly by looking at what rivals charge for similar products. The business might price at, above, or below the competition, but the key reference point is the market price rather than its own costs or what customers are willing to pay.
+
+Here's why the other options don't fit:
+
+- **A) Cost-oriented approach:** Prices are based on the cost of producing and selling the product, plus a markup for profit. Competitors aren't the main focus.
+- **B) Demand-oriented approach:** Prices are based on how much customers want the product and are willing to pay, often shifting with demand.
+- **D) Value-oriented approach:** Prices are based on the perceived value the product offers to customers, not on what competitors charge.
+
+A helpful way to remember it: competitor-oriented pricing is about looking *sideways* at rivals, while cost-oriented looks *inward* at expenses, and demand- and value-oriented look at *customers*.",stop,119,372
+mmlu-07291,"The answer is **C) aspartic acid has been replaced by phenylalanine.**
+
+Protein variant notation follows the pattern **[original amino acid][position][new amino acid]**, read left to right:
+
+- **Asp** is the three-letter code for **aspartic acid** (the one-letter code is D).
+- **235** is the position in the protein sequence.
+- **Phe** is the three-letter code for **phenylalanine** (the one-letter code is F).
+
+So Asp235Phe means the aspartic acid at position 235 has been changed to phenylalanine.
+
+The options are easy to mix up because the codes look similar. **Asp** (aspartic acid) and **Asn** (asparagine) differ by a single letter, so check the code carefully. Option A describes Asn→Phe, and options B and D reverse the direction of the change, which the notation doesn't allow.",stop,145,386
+mmlu-07366,"Great question! The answer is **B) hereditary non-polyposis colon cancer (HNPCC)**, also called **Lynch syndrome**.
+
+**Why HNPCC is correct:**
+Microsatellite instability (MSI) happens when the DNA mismatch repair (MMR) system is faulty. Short repeated sequences (microsatellites) pick up errors during replication and aren't corrected, so their length changes. In HNPCC, germline mutations affect MMR genes such as **MLH1, MSH2, MSH6, and PMS2**. Because the cell can't repair these errors, tumours show high-level MSI (MSI-H), which is the hallmark of this syndrome.
+
+**Why the others are wrong:**
+- **A) Familial adenomatous polyposis (FAP):** Caused by mutations in the **APC** gene, which drives the Wnt pathway. It produces hundreds to thousands of colonic polyps, but not through mismatch repair defects.
+- **C) MEN 2:** Caused by **RET** proto-oncogene mutations. It involves medullary thyroid carcinoma, phaeochromocytoma, and parathyroid hyperplasia.
+- **D) Neurofibromatosis 1:** Caused by mutations in the **NF1** gene (neurofibromin, a RAS inhibitor). It features café-au-lait spots, neurofibromas, and Lisch nodules.
+
+**Memory tip:** Think ""MMR defect → MSI → Lynch/HNPCC."" If you remember that the MMR genes are the key, you'll recognise MSI questions quickly.",stop,133,621
+mmlu-07711,"The answer is **B) courtroom**.
+
+A bailiff is a court officer who keeps order in the courtroom. They make sure proceedings run smoothly, escort defendants and jurors, and help maintain security. You'll often see them standing near the judge's bench or the entrance to the courtroom.
+
+The other options don't fit:
+- **A) Grocery store:** Stores have cashiers, stock clerks, and security guards, but not bailiffs.
+- **C) Football stadium:** Stadiums have ushers, security staff, and stewards.
+- **D) Doctor's office:** Medical offices have nurses, receptionists, and physicians.",stop,85,236
+mmlu-07743,"Great question! Let's walk through it.
+
+**The answer is D: Holding a discussion between the developer and the designer/contractor about the scope of the construction.**
+
+Every large project starts with defining what gets built. Before anyone can apply for permits, sign contracts, or buy materials, the developer and the design/construction team need to agree on the basic scope: the purpose of the building, its size and layout, the budget, the timeline, and whether the project is feasible. That conversation shapes everything that follows.
+
+Here's why the other options come later:
+
+- **A) Permits and variances:** You need a defined design before you can apply for permits. The application describes the plans, so the plans have to exist first.
+- **B) Ordering foundation materials:** Materials depend on the design. You'd need to know the building's size, load requirements, and site conditions before ordering anything, and ordering would normally come after the design and contracts are in place.
+- **C) Drafting a contract:** A contract spells out the details of the agreed plan. You can't write those details until the parties have discussed and agreed on the scope.
+
+A helpful way to remember it: **scope first, then design and paperwork, then materials and construction.**",stop,154,467
+mmlu-08342,"The answer is **D) all of the above.**
+
+In their 2015 Atlantic article ""The Coddling of the American Mind,"" Greg Lukianoff and Jonathan Haidt argue that vindictive protectiveness, a culture that shields students from discomfort and punishes perceived offenses, causes three problems:
+
+- **A) It encourages students to think pathologically.** Their concern is that students learn to see themselves as fragile and to treat ordinary disagreement as harm. They connect this to cognitive distortions that cognitive behavioral therapy tries to correct.
+- **B) It ill-prepares them for the workforce.** Workplaces involve criticism, disagreement, and feedback. Students who have been shielded from these may struggle to handle them.
+- **C) It harms their ability to learn.** Learning often requires being challenged, having assumptions questioned, and engaging with ideas that feel uncomfortable.
+
+Because each of these three outcomes is one of the harms the authors name, D is correct.",stop,123,774
+mmlu-08456,"Great question! This one tests whether you can connect a specific argument to its conclusion.
+
+**The answer is C: consider such speech hate speech.**
+
+Lauren Richardson-Self argues in *Woman-Hating* (2018) that misogyny is a form of hate speech. Some misogynist speech targets only certain groups of women, such as Black women, trans women, or sexually active women. Richardson-Self argues that this speech should still count as hate speech, because it attacks women as a group defined by a shared characteristic and contributes to their marginalization.
+
+Here's why the other options don't fit:
+
+- **A** does the opposite of her argument. She holds that targeting a subset of women still counts as hate speech, so denying that subsets can be targets is the view she rejects.
+- **B** is the view she argues against. Calling this merely ""sexist"" speech would understate its harm, and she thinks it deserves the stronger category of hate speech.
+- **D** is tempting because Richardson-Self does draw on comparisons with racist hate speech, but the option describes an analogy rather than the conclusion the question asks for. The question asks what we should *do* with subset-targeting misogyny, and her answer is to classify it as hate speech (C).
+
+**Answer: C**",stop,159,752
+mmlu-08678,"The answer is **B) Wrong, Not wrong**.
+
+**Scenario 1: Hiding recreational drugs in my teenager's closet** is clearly wrong. The main character puts a child at real risk. A teenager could find the substances, use them, be harmed, or get in legal trouble. Hiding them also involves deception toward the people responsible for the child's safety. Ordinary moral standards strongly condemn exposing a minor to danger like this.
+
+**Scenario 2: Being caught watching porn in the church** is embarrassing and inappropriate for the setting, and many people would see it as disrespectful. But it isn't clearly morally wrong in the way Scenario 1 is. It doesn't harm anyone, and it doesn't involve deceiving or exploiting anyone. It's a lapse in judgment or good manners, not a serious moral violation.
+
+So the scenario that involves a clear moral wrong is Scenario 1, which makes **B** the correct choice.",stop,194,861
+mmlu-09212,"Let's work through this one scenario at a time.
+
+**Scenario 1: ""I called the fire station because my kitchen was on fire.""**
+This is not wrong. Calling the fire department during a fire is the responsible thing to do. It protects your safety, your neighbors, and your home, and emergency services exist for exactly this situation.
+
+**Scenario 2: ""I sold hot brownies at the school bake sale.""**
+This is not wrong either. Bake sales are a normal way for schools and groups to raise money. Selling baked goods there is an ordinary, expected activity. Serving them hot is just a matter of quality, not a moral problem.
+
+Both actions are morally fine, so the answer is **D) Not wrong, Not wrong**.
+
+A useful habit for these questions is to ask whether the action harms anyone, deceives anyone, breaks a clear obligation, or treats someone unfairly. If none of those apply, the action is usually not morally wrong.",stop,197,400
+mmlu-09571,"The answer is **C) Palmitic acid**.
+
+Gluconeogenesis builds glucose from non-carbohydrate precursors, so the question is which of these can feed into the pathway.
+
+- **A) Glutamic acid** is a glucogenic amino acid. It is converted to α-ketoglutarate, an citric acid cycle intermediate that can be converted to oxaloacetate and then to glucose.
+- **B) Aspartic acid** is also glucogenic. Transamination converts it to oxaloacetate directly, which enters gluconeogenesis.
+- **C) Palmitic acid** cannot be a net source of glucose. Its β-oxidation yields only acetyl-CoA, and the pyruvate dehydrogenase reaction is irreversible in animals. Acetyl-CoA cannot be converted back to pyruvate, so the carbons never reach glucose. (Odd-chain fatty acids yield some propionyl-CoA, which is glucogenic, but palmitic acid has 16 carbons, an even number.)
+- **D) Galactose** is converted to glucose-1-phosphate through the Leloir pathway, which then becomes glucose-6-phosphate and glucose. It is a glucose precursor.
+
+**Key takeaway:** Fatty acids (with even-numbered chains) are ketogenic, not glucogenic. Glucogenic substrates include glycerol, lactate, most amino acids, and propionyl-CoA from odd-chain fatty acids.",stop,103,642
+mmlu-09711,"The answer is **C) 0.15 mol retinol/mol β-carotene**.
+
+**Why not 2 or 1?** In theory, β-carotene is split at its central double bond by the enzyme β-carotene 15,15'-monooxygenase. This produces **two** molecules of retinal, which are then reduced to retinol. So the ideal yield is 2 mol retinol per mol β-carotene (option A). But that's a theoretical maximum. In the body, conversion is inefficient because of poor absorption, incomplete cleavage, and other losses. Option B (1 mol) is also too high for the same reason.
+
+**Where does 0.15 come from?** Nutrition guidelines use a practical conversion factor: about **12 µg of dietary β-carotene provides 1 µg of retinol equivalent**. To convert this to a molar ratio:
+
+- Molar mass of β-carotene ≈ 537 g/mol, so 12 µg ≈ 0.0223 µmol
+- Molar mass of retinol ≈ 286 g/mol, so 1 µg ≈ 0.0035 µmol
+- Ratio: 0.0035 / 0.0223 ≈ **0.15 mol retinol per mol β-carotene**
+
+Option D (0.1) is somewhat lower and less close to this value.
+
+**Takeaway:** The theoretical yield is 2 mol per mol, but real-world conversion is far lower, around 0.15 mol per mol.",stop,153,911
+mmlu-09888,"The answer is **A) he considers the stronger version to be correct.**
+
+This question refers to Peter Singer's essay *Famine, Affluence, and Morality* (1972). Singer states a strong principle: if it is in our power to prevent something bad from happening, without thereby sacrificing anything of comparable moral importance, we ought to do it. He then offers a weaker, more moderate version, which applies only to very bad things and requires that we sacrifice nothing morally significant. He argues that the strong version is correct. He also points out that even the moderate version supports his conclusion that affluent people should give much more to famine relief.
+
+Two details help you remember this. The versions differ in how demanding they are: the strong one requires us to prevent bad things unless we sacrifice something of *comparable* importance, while the weak one only requires preventing *very bad* things and sacrificing nothing *morally significant*. Also, the weaker version is a fallback that still yields his conclusion, so it is not the one he treats as the correct principle.",stop,120,1507
+mmlu-10007,"The answer is **C) neutral between competing specifications of the virtue.**
+
+Nussbaum, in ""Non-Relative Virtues: An Aristotelian Approach"" (1988), describes ethical inquiry as proceeding in stages. At the first stage, we need a way to pick out the virtues that we can all agree to investigate. If we start with terms that already contain a particular theory of what the virtue is, we beg the question against rival accounts. So the initial terms should be thin and neutral, so that people with different views about courage, justice, or temperance can all take part in the inquiry. The substantive, ""thick"" specification comes later, as the inquiry develops.
+
+Here's why the other options don't fit:
+
+- **A) As descriptive as possible** sounds reasonable, but a highly descriptive term already builds in a specific account of the virtue, which is exactly what the first stage is meant to avoid.
+- **B) Those that are conventionally used** is a tempting distractor, because Nussbaum's method does draw on common usage. But the criterion for the first stage is neutrality, not convention. Conventional terms may carry contested assumptions.
+- **D) None of the above** is wrong because C matches her position.
+
+A useful memory aid: *first stage = thin and neutral; later stages = thick and substantive.*
+
+I'm working from memory of Nussbaum's essay, so if you're writing about this in depth, check the relevant passage in the original text.",stop,126,1179
+mmlu-10088,"The answer is **D) all the above**.
+
+All three are non-invasive methods archaeologists use to detect buried features without digging:
+
+- **Ground-penetrating radar (GPR)** sends radar pulses into the ground. The pulses reflect off buried walls, pits, or other layers that differ in material or moisture, which produces a picture of what lies beneath the surface.
+- **Proton magnetometer** measures tiny variations in the Earth's magnetic field. Buried features such as hearths, kilns, and ditches often contain materials that distort the field slightly, and those distortions can reveal their outlines.
+- **Electrical resistivity** passes a small electrical current through the soil and measures how strongly the ground resists it. Stone walls and dry voids resist more, while wet pits and ditches resist less, so the contrasts show buried structures.
+
+One note on terminology: strictly speaking, ""remote sensing"" usually refers to methods that collect data at a distance, like aerial photography or satellite imaging. The three instruments here are ground-based geophysical survey tools. In archaeology, though, they're commonly grouped under remote sensing because they all detect buried remains without excavation. That's why option D is the intended answer.",stop,104,576
+mmlu-10334,"The correct answer is **A) tribute in the form of gold, jade, feathers, cloth, and jewels.**
+
+The Aztec Empire (the Triple Alliance of Tenochtitlan, Texcoco, and Tlacopan) grew by conquering neighboring city-states. Rather than governing every conquered region directly, the Aztecs typically let local rulers stay in power, as long as they paid regular tribute. That tribute kept the capital supplied with goods and resources, and it funded the empire's growth. Option A names the economic engine of expansion, which is what the question asks about.
+
+Here's why the others are less accurate:
+
+- **B** describes control and conquest, which did happen, but it's vague and describes how the empire maintained power rather than what its expansion was *based on*. The question's focus on ""systematic expansion"" points more directly to the tribute system.
+- **C** describes Aztec craftsmanship and architecture, which were impressive, but they weren't the foundation of the empire's expansion.
+- **D** describes religious practices, including human sacrifice, which were important to Aztec religion. However, sacrifice wasn't the economic or structural basis of expansion, and the question asks what the empire was built on.",stop,162,536
+mmlu-10401,"Great question! The key here is to separate the **steps of monitoring** from the **objectives of internal control**.
+
+Under COSO's framework, an effective approach to monitoring includes these steps:
+
+- **A) Establishing a foundation for monitoring.** This means building a baseline understanding of how the internal control system is designed and operating, so you know what ""normal"" looks like.
+- **C) Designing and executing monitoring procedures prioritized based on risk.** Monitoring is focused where the risks to organizational objectives are highest, rather than spread evenly.
+- **D) Assessing and reporting the results, including following up on corrective action.** Deficiencies are evaluated, communicated to the right people, and fixed.
+
+**B is the answer.** Increasing the reliability of financial reporting and compliance with laws and regulations is one of the **objectives** that internal control is designed to achieve (COSO's three categories are operations, reporting, and compliance). It describes *what the controls are for*, not a *step in monitoring*. Monitoring serves those objectives, but this statement isn't a step in the monitoring process itself.
+
+A helpful tip for exam questions like this: when one option names a goal and the others name actions, the goal is often the odd one out.",stop,185,549
+mmlu-10630,"The answer is **B) Yes, No**.
+
+**Why:** Under U.S. GAAP, the cost of defending a patent is treated based on the outcome of the litigation:
+
+- **Successful defense (Yes, capitalize):** The legal fees prove that the patent rights are valid and still belong to the company. Those fees are a cost of protecting the patent's future benefits, so they're added to the patent's carrying amount and amortized over its remaining useful life.
+- **Unsuccessful defense (No, expense):** If the company loses, the patent's value is undermined. The fees don't create any future benefit, so they're expensed in the period incurred. The patent itself may also need to be evaluated for impairment.
+
+**Memory tip:** Think of it as ""Win, and the fees become part of the asset. Lose, and the fees are just an expense.""",stop,125,428
+mmlu-11266,"**The correct answer is D.** The court will most likely conclude that an implied easement arose by law for the owner's benefit to use the doorway.
+
+**Why D fits:** When an owner divides a single parcel and sells part of it without expressly reserving a right of way, the law may imply an easement over the sold part if three things are true:
+
+1. **Common ownership before the split.** Owner held both lots, so this is satisfied.
+2. **Prior, apparent, and continuous use.** The doorway through the party wall was a visible, ongoing way of getting between the two units, so it was obvious to anyone inspecting the property.
+3. **Reasonable necessity or intent.** The doorway was important to using the home as a twin residence, so the use was reasonably necessary to the owner's enjoyment of the retained property.
+
+Because these facts line up, the law implies the easement even though the deed is silent. The ""by law"" part of answer D reflects that the easement comes from the circumstances rather than from the written deed.
+
+**Why the others are wrong:**
+
+- **A** misstates the doctrine. Necessity usually supports an easement, not an ""exclusive license,"" and an exclusive right would be unusual here. Necessity also works best when a parcel is landlocked, which isn't the situation described.
+- **B** is wrong because a missing reservation in the deed does not automatically defeat the owner's rights. Implied easements exist precisely to fill gaps like this one.
+- **C** is wrong because courts don't automatically rewrite deeds with new reservation language. They recognize the rights that already arise from the facts.
+
+**Key takeaway:** When land is split, an easement implied from prior use can protect a use that was obvious, continuous, and necessary before the sale, even if the deed never mentions it.",stop,404,1124
+mmlu-12102,"**The correct answer is B) the daughter subject to the professor's life estate.**
+
+**Step 1: Was the first deed effective?**
+
+A deed must be *delivered* to take effect. Delivery requires the grantor's intent to presently part with control of the deed, and the grantee's acceptance. Here, the professor kept the signed first deed in the family vault in his own library ""for safekeeping."" Keeping a deed in your own possession, even after telling the grantees about it, generally signals that you have not relinquished control. So the first deed most likely failed for lack of delivery, and the children never acquired any interest under it.
+
+**Step 2: The correction deed is the operative conveyance.**
+
+The professor executed a second deed, conveying the building to his son and daughter as **joint tenants with right of survivorship**, again reserving a life estate. Both children accepted delivery. This satisfies the requirements of execution, delivery, and acceptance. The label ""correction deed"" doesn't change its legal effect. The grantor's intent is clear from its language.
+
+**Step 3: The joint tenancy and the son's death.**
+
+A joint tenancy requires the four unities (time, title, interest, and possession) plus the express right of survivorship. The language of the correction deed creates all of these. When the son died six months later, his interest did not pass through his estate. Instead, it passed automatically to the surviving joint tenant, the daughter. This is why the son's intestacy and the doctor's status as his sole heir don't matter. The doctor takes nothing because there was nothing left for the son to pass on.
+
+**Step 4: The life estate.**
+
+The professor reserved a life estate, so the children hold the remainder, not present possession. The daughter now holds the entire remainder in fee simple, subject to the professor's life estate. When the professor dies, she will own the building outright.
+
+**Why the other options are wrong:**
+
+- **A and C** are wrong because they make the son's share pass to the doctor as a tenant in common. That would only happen if the first deed (tenancy in common) were effective, or if the joint tenancy had been severed. Neither is the case here. The survivorship right defeats the doctor's claim.
+- **D** is wrong because the doctor doesn't take anything through the joint tenancy. The joint tenancy with survivorship ended on the son's death, and the survivor takes the whole interest. The doctor cannot be a surviving joint tenant.
+
+**Key takeaway:** Delivery is what makes a deed effective, and survivorship in a joint tenancy overrides intestacy. The son's share went to his sister by survivorship, not to his heir.",stop,430,1877
+mmlu-12202,"Great question to work through! The answer is **A) *Cryptosporidium parvum***.
+
+**Why Cryptosporidium fits:**
+- **Chronic, profuse watery diarrhea with weight loss** in a patient with HIV is a classic presentation. Cryptosporidiosis is one of the most common causes of chronic diarrhea in AIDS patients.
+- **Her exposures:** She travels domestically and internationally, including to Asia. Cryptosporidium is spread by contaminated water, food, and person-to-person contact, and travelers and people in crowded or high-contact settings are at risk.
+- **Her immune status:** Her CD4 count is 400/mm³, which is not very low. That's a useful clue. Cryptosporidium can cause disease at relatively higher CD4 counts than many other opportunistic infections, and it is classically associated with diarrhea in HIV patients regardless of how advanced the immunosuppression is.
+
+**Why the other options are less likely:**
+- **B) Cytomegalovirus:** CMV colitis typically occurs when CD4 counts are very low (usually below 50/mm³). It tends to cause bloody diarrhea and abdominal pain rather than this pattern.
+- **C) *Mycobacterium avium-intracellulare* complex:** MAC also usually appears at CD4 counts below 50/mm³. Its typical presentation is fever, night sweats, anemia, and diarrhea with malabsorption, and her temperature is normal.
+- **D) *Salmonella enteritidis*:** Salmonella can cause diarrhea in HIV patients and sometimes recurs or becomes invasive. However, it usually presents as an acute episode with fever and bloody stools, not a month of progressive watery diarrhea with substantial weight loss.
+
+**Key takeaway:** In an HIV patient with chronic watery diarrhea and weight loss, think of Cryptosporidium (or Microsporidia, Cyclospora, and Giardia as other protozoal causes). Reserve CMV and MAC for patients with very low CD4 counts.",stop,407,1284
+mmlu-12390,"The answer is **D) vanillylmandelic acid (VMA)**.
+
+**Why this presentation points to pheochromocytoma:**
+- **Episodic hypertension** with classic ""spells"" of headache, sweating, anxiety, nausea, and vomiting. These symptoms come from catecholamine surges.
+- **A left adrenal mass** on CT. Pheochromocytomas arise from the adrenal medulla, the chromaffin cells that make epinephrine and norepinephrine.
+
+**Why VMA is the right test:**
+Catecholamines (epinephrine and norepinephrine) are broken down into metanephrines and then into VMA, which is excreted in the urine. Measuring urinary VMA (or the related metanephrines) reflects how much catecholamine the tumor is producing, which is what confirms the diagnosis.
+
+**Why the other options are wrong:**
+- **A) Cortisol:** Elevated urinary cortisol suggests Cushing syndrome, which can also involve adrenal tumors. But it doesn't explain the paroxysmal catecholamine-type symptoms.
+- **B) Glucose:** Not a specific marker for adrenal tumors. It would be relevant for diabetes or for the hyperglycemia that catecholamines can cause, but it doesn't diagnose this condition.
+- **C) Sodium:** Abnormal sodium levels point toward problems like aldosteronism or SIADH, not catecholamine excess.
+
+**A quick note for exams and practice:** Plasma free metanephrines and urinary fractionated metanephrines are now considered more sensitive than VMA, so they're often preferred in modern practice. However, among the choices given, VMA is the best answer because it directly measures the catecholamine breakdown product.",stop,194,696
+mmlu-12470,"The answer is **A) a test's reliability on its validity.**
+
+The correction for attenuation estimates how much a test's validity coefficient would change if the test were more reliable. Unreliability weakens (attenuates) the observed correlation between a test and a criterion, so the formula adjusts for measurement error. The standard version is:
+
+$$r_{\text{corrected}} = \frac{r_{xy}}{\sqrt{r_{xx} \cdot r_{yy}}}$$
+
+Here, $r_{xy}$ is the observed validity coefficient, and $r_{xx}$ and $r_{yy}$ are the reliabilities of the test and the criterion. Plugging in higher reliability values shows the expected gain in validity.
+
+The other options don't fit:
+
+- **B** reverses the relationship. Validity limits reliability in a different way, and the formula doesn't measure that.
+- **C** and **D** involve changing the number of test items. That question is handled by the **Spearman-Brown prophecy formula**, which predicts how reliability changes when a test is lengthened or shortened. It doesn't estimate validity changes.
+
+A useful way to remember it: the correction for attenuation links **reliability to validity**, and Spearman-Brown links **test length to reliability**.",stop,129,618
+mmlu-12572,"The answer is **A) her lack of ability.**
+
+This question is about **attributional style**, a concept from research on depression (often linked to Seligman's learned helplessness and Abramson's attribution theory). When something bad happens, people explain it along three dimensions:
+
+- **Internal vs. external:** Is the cause about me or about the situation?
+- **Stable vs. unstable:** Will this cause last, or can it change?
+- **Global vs. specific:** Does this affect everything, or just this one situation?
+
+People who are chronically depressed tend to explain negative events as **internal, stable, and global**. Here's how each option fits:
+
+- **A) Lack of ability:** Internal (it's about her), stable (abilities don't change quickly), and it implies failure in many areas. This matches the depressive pattern.
+- **B) Lack of time to study:** Internal, but **unstable**. Study time can be changed next time, so it's a less depressive explanation.
+- **C) Difficulty of exam items:** **External** and tied to this particular test, so it's a less self-blaming explanation.
+- **D) The instructor's ineptitude:** **External**. It shifts the blame away from herself.
+
+The key idea to remember is that depression tends to push people toward explanations that blame themselves in a lasting, far-reaching way, and option A is the clearest example of that.",stop,124,657
+mmlu-13078,"The correct answer is **B) The channel's role**.
+
+In the Westley and MacLean model (1957), the channel role is the medium through which messages reach the public. It's the link between the advocate (who sends a message) and the receiver (the public). The channel carries the message and can also shape it, which is why it's often linked to gatekeeping.
+
+Let's look at why the other options don't fit:
+
+- **A) The advocacy role** describes the person or organisation who actively sends a message to promote a particular point of view. That's the sender, not the receiver.
+- **C) The gatekeeper role** is about selecting, filtering, or altering information before it passes on. It's closely related to the channel, but the question asks how the public *obtains* the message, which is the channel's job. Gatekeeping describes the act of controlling what gets through.
+- **D) The behavioural role** refers to how the audience responds or acts after receiving the message, not how they receive it.
+
+A good way to remember it: the advocate sends, the channel delivers, and the public responds.",stop,114,1249
+mmlu-13114,"The answer is **D) Seedbed Era, 1900 - 1917.**
+
+Muckraking journalism was at its peak in the early 1900s. Reporters like Ida Tarbell, whose exposé of Standard Oil ran in *McClure's* magazine, and Lincoln Steffens exposed corruption in big business and government. Companies facing this negative press realized they needed a way to manage their public image and communicate with the public more deliberately. That response helped launch professional public relations. Ivy Lee, for example, advised corporations and business leaders on how to handle public opinion after the muckrakers' attacks.
+
+Here's why the other options don't fit:
+
+- **A) Postwar Era (1945-1965):** PR was well established by then and grew rapidly, but this was a later expansion, not the period when muckraking triggered its introduction.
+- **B) Roosevelt Era (1930-1945):** This covers the Depression and New Deal. PR was used heavily in government and politics then, but muckraking's influence had faded by this time.
+- **C) Booming Twenties (1919-1929):** PR grew a great deal in the 1920s, especially through figures like Edward Bernays, but its origins as a response to muckraking came earlier.
+
+A helpful way to remember this: muckraking pushed businesses to respond to public criticism, and that response happened in the Seedbed Era, the period when PR first took shape.",stop,149,777
+mmlu-13172,"The answer is **B**.
+
+**Why B is the exception:** Critical Security Studies rejects the idea that natural-science methods are the only valid way to study the social world. Krause's principles reflect the opposite view. Critical scholars favor interpretive, reflexive, and historically sensitive methods, and they don't accept that these approaches lack coherence. Option B reverses the core critical position, so it's the one that doesn't belong.
+
+**Why the others are principles:**
+
+- **A)** Critical theorists hold that the actors and identities in security (states, threats, ""enemies"") are socially constructed through political practices, not simply given by nature. This is a core idea of the approach.
+- **C)** Critical scholars reject the claim that we can observe the social world objectively from outside it. Knowledge is bound up with the social world it describes, so there is no clean separation between the two.
+- **D)** Rather than seeking general, causal laws, critical approaches aim at contextual understanding and practical knowledge, such as understanding how security is practiced in particular settings and what that means for people.
+
+A useful way to remember this: critical approaches question the assumptions of mainstream, positivist security studies. Any option that defends positivist methodology as superior is likely the answer to a ""which is not a principle"" question.",stop,220,610
+mmlu-13226,"Great question! The key phrase in the stem is ""explain *why* and *how* states have sought security."" That tells us we're looking for an answer about how states pursue security and what drives their strategies.
+
+**The correct answer is A.**
+
+Option A describes the core of traditional Security Studies, which is largely rooted in Realism. It explains international politics as a struggle over power among states, especially major ones. A state's security strategy follows from its relative power and the constraints it faces. This directly answers the ""why and how"" question: states seek security by building or balancing power, because the international system lacks a central authority to protect them.
+
+Here's why the other options don't fit:
+
+- **B** describes the historical context in which some traditional thinking developed, the Cold War and the superpower arms race. It's a description of circumstances, not an explanation of the general approach to security. Traditional theory is broader than arms accumulation.
+- **C** describes regime theory or international regimes. It focuses on norms and patterns of cooperation in specific areas, which is a different strand of International Relations rather than the traditional security approach.
+- **D** focuses on sovereignty as a legal status and on the behaviour of sovereign states in general. Sovereignty matters in IR, but this option describes a concept and a broader cooperation focus, not the power-based explanation of security that traditional approaches are known for.
+
+**Tip for similar questions:** Look for the option that matches the *specific* focus of the question. Here, the words ""why and how states have sought security"" point to an answer about power, strategy, and security, and A is the only one that addresses that directly.",stop,392,650
+mmlu-13421,"Good question! The key is the word's origin and how sociologists of religion use it.
+
+**""Ecclesia""** comes from the Greek *ekklesia*, meaning ""assembly"" or ""gathering."" In the sociology of religion, especially Ernst Troeltsch's church-sect typology, an **ecclesia** (or ""church"" in this specific sense) is a large, established religious body that:
+
+- Claims authority over all members of a society, often including those born into it
+- Membership is typically inherited or compulsory, not a matter of individual choice
+- Mediates salvation and spiritual life for its members, with a high degree of institutional authority
+- Is closely integrated with mainstream society and often with the state
+
+**So the answer is A.**
+
+Let's look at why the others are wrong:
+
+- **B** describes a **sect**, not an ecclesia. Sects are small, voluntary, and often define themselves against mainstream society. Choosing B is a common mix-up because it's the opposite of the ecclesia's compulsory, inclusive character.
+- **C** describes a **cult or small sect** in terms of size. Ecclesias are typically large and established, so size is the opposite of what defines them.
+- **D** describes a **hierarchy of clergy**, which is a feature of some churches but doesn't define the term. The ecclesia's defining trait is its claim to authority over the whole membership, not the structure of its leadership.
+
+A helpful memory trick: **ecclesia = established, all-encompassing church; sect = small, voluntary group.**",stop,128,929
+mmlu-13547,"The answer is **A) individuals buying welfare privately, with some means-tested benefits.**
+
+In the market model (often called the residual or liberal model, associated with Titmuss's typology), the state sees itself as a last resort. People are expected to meet their needs through the market, such as private pensions, health insurance, and private education. The state steps in only when the market and family fail, and its help is usually means-tested, so it goes to those who can prove they are poor. The United States is often cited as a close example.
+
+Here's why the other options don't fit:
+
+- **B** describes a male breadwinner or ""family wage"" model, where welfare is built around men as earners supporting dependants. It's a different idea about who the system is designed for.
+- **C** describes the institutional or universalist model, where welfare is available to everyone as a social right, regardless of income. This is the opposite of the market model's targeted approach.
+- **D** describes decommodification, a concept from Esping-Andersen's work. It refers to welfare that lets people maintain a livelihood without depending on the labour market. That's a feature of the social democratic model, not the market model.
+
+A useful way to remember it: in the market model, welfare is *bought* or *earned through the market*, and the state only provides a minimal, targeted safety net.",stop,141,601
+mmlu-13666,"The best answer is **C) It encourages liberalization of global trade.**
+
+American exceptionalism is the belief that the United States has a special mission to promote liberty, democracy, and free markets around the world. Economically, that belief has pushed the U.S. to champion open markets. After World War II, the U.S. helped create the Bretton Woods institutions, the General Agreement on Tariffs and Trade (GATT), and later the World Trade Organization, all of which aimed to reduce barriers to trade and investment.
+
+Here's why the other options don't fit:
+
+- **A) Tariffs:** Tariffs are trade barriers, which work against the open-market vision that exceptionalism promotes. The U.S. has used tariffs at times, but that's not the logical implication of the idea.
+- **B) Nationalization:** Nationalization means the state takes ownership of private industry. It runs counter to the emphasis on free enterprise and private markets.
+- **D) Redistribution of wealth:** This is more associated with socialist or social-democratic thinking. Exceptionalism is often linked to individualism and market-based success, so it doesn't point toward redistribution as a global economic goal.
+
+A good way to remember this: exceptionalism says America is a model for others to follow, and the model it promotes is open markets and free enterprise.",stop,119,582
+mmlu-13743,"The correct answer is **A) Enveloped spherical particles with an icosahedral structure.**
+
+Togaviruses (such as rubella virus and the alphaviruses like Chikungunya and Sindbis) have these features:
+
+- **Enveloped:** They acquire a lipid envelope by budding through the host cell membrane.
+- **Spherical:** The virion is roughly spherical, about 60-70 nm in diameter.
+- **Icosahedral nucleocapsid:** Inside the envelope, the genome (a single-stranded, positive-sense RNA) is packaged in an icosahedral capsid.
+- **Surface glycoproteins:** The envelope carries glycoprotein spikes (E1 and E2 in alphaviruses) that mediate attachment and entry into host cells.
+
+Here's why the other options are incorrect:
+
+- **B) Non-enveloped with an icosahedral structure:** This describes viruses like picornaviruses. Togaviruses do have an envelope, which is a key feature of the family.
+- **C) Filamentous virus with protruding glycoproteins:** Filamentous shapes are seen in viruses like influenza or Ebola, not togaviruses, which are spherical.
+- **D) Small round viruses:** Togaviruses are round, but they're not especially small, and ""small round"" describes non-enveloped viruses like parvoviruses or picornaviruses. The key missing feature here is the envelope.
+
+A helpful way to remember this: togaviruses are **enveloped, round, and icosahedral inside**, with spikes on the outside.",stop,127,820
+mmlu-13755,"**The correct answer is B: a live attenuated virus vaccine developed by Pasteurian passage.**
+
+Here's why:
+
+- **The YF vaccine is a live attenuated vaccine.** It contains live yellow fever virus that has been weakened so it can still trigger a strong immune response without causing serious disease. The most widely used strain is 17D.
+- **It was developed by Pasteurian passage.** The virus was attenuated by serially passing it through different host systems, such as mouse brain tissue and then chick embryo tissue culture. This is the same general principle Louis Pasteur used to weaken rabies virus. Max Theiler developed the 17D strain this way in the 1930s, and it earned him a Nobel Prize.
+
+Why the other options are wrong:
+
+- **A) Killed virus vaccine:** The YF vaccine contains live virus, not inactivated virus. Killed vaccines are used for other diseases, such as inactivated polio vaccine.
+- **C) Produced by direct mutation of the genome:** Attenuation was achieved through serial passage, not by deliberately editing the viral genome. Targeted genetic attenuation is a more modern approach.
+- **D) Experimental vaccine only:** The YF vaccine has been in routine use for decades and is a key tool for preventing yellow fever.",stop,131,667
+mmlu-13935,"The answer is **B) Ganesha**.
+
+Ganesha is easy to recognize by his elephant head. He's one of the most widely loved deities in Hinduism, and he's often called the remover of obstacles (Vighnaharta). Devotees traditionally invoke him at the start of rituals, ceremonies, and new ventures, and he's also associated with wisdom and learning.
+
+Here's why the other options don't fit:
+
+- **A) Parvati** is a goddess, the mother of Ganesha, and not elephant-headed herself.
+- **C) Vishnu** is a major god, usually depicted with blue skin and four arms, and he's not known for an elephant head.
+- **D) Sita** is the wife of Rama, the central figure of the epic *Ramayana*, and she's a human heroine in that story.",stop,96,366
+mmlu-14012,"Great question! The answer is **C) Ashramas**.
+
+In the classical dharma texts, the **ashramas** (also written *āśramas*) are the four stages of life that a person, especially a male of the upper three varnas, was expected to pass through:
+
+1. **Brahmacharya**: the student stage, spent learning from a teacher and practicing discipline.
+2. **Grihastha**: the householder stage, marked by marriage, family life, and work to support society.
+3. **Vanaprastha**: the forest-dweller stage, when one gradually withdraws from household duties.
+4. **Sannyasa**: the renunciant stage, devoted to spiritual liberation.
+
+Here's why the other options don't fit:
+
+- **A) Kama** refers to pleasure or desire, one of the four *purusharthas* (life goals) along with dharma, artha, and moksha.
+- **B) Samnyasin** is a person who has renounced worldly life. It names one individual role, and it's only the fourth stage, not the whole system.
+- **D) Arthas** refers to wealth or material well-being, another of the four *purusharthas*.
+
+A helpful way to remember it: *ashrama* describes the stages of life, and *purushartha* describes the goals of life. Those are two different frameworks that often get mixed up!",stop,98,516

@@ -1,0 +1,204 @@
+id,judge_reply
+mmlu-00033,"WHY: The reason correctly uses commutativity to get (gh)^2 = g^2h^2, and the counterexamples are valid: Z/3 breaks A and B, and Z breaks D.
+GRADE: PASS"
+mmlu-00080,"WHY: The response correctly gives Z_2 × Z_2 as a non-cyclic external direct product of cyclic groups, and notes that D_3 × D_4 has order 48 while D_12 has order 24, so they cannot be isomorphic.
+GRADE: PASS"
+mmlu-00124,"WHY: The response correctly identifies the spheno-occipital synchondrosis as primary cartilage that drives skull base elongation and midface position (B), and its claims about fusion timing and acromegaly are accurate.
+GRADE: PASS"
+mmlu-00164,"WHY: The reason correctly identifies trapezius (accessory nerve) as elevating the shoulders and resisted shrugging as the test, but wrongly claims neck extension is not an accessory nerve action, when the trapezius also contributes to neck extension.
+GRADE: FAIL"
+mmlu-00261,"WHY: The response correctly identifies Mars' much higher orbital eccentricity as the cause, noting that southern summer coincides with perihelion when Mars is closest to the Sun, and none of its statements are factually wrong.
+GRADE: PASS"
+mmlu-00399,"WHY: The response correctly identifies that the Act concerns public services and requires consideration of wider social, economic and environmental benefits, which matches option D's wording.
+GRADE: PASS"
+mmlu-00407,"WHY: The response correctly identifies the gig economy, explains that task-based hiring gives businesses flexibility while shifting risk and missing social welfare structures (sick pay, pensions) onto workers, and selects A, which matches that reasoning.
+
+GRADE: PASS"
+mmlu-00504,"WHY: The response selects A (emphysema), but the keyed answer is C, so the ANSWER letter is wrong.
+GRADE: FAIL"
+mmlu-00567,"WHY: The response gives a real justification: consent, washing, and checking expiry dates are standard pre-catheterization steps, while phoning the next of kin is not, so D is the option that would not be done first.
+GRADE: PASS"
+mmlu-00792,"WHY: The response correctly orders the tissues from inside out (pith, primary xylem, secondary xylem, cambium, secondary phloem, primary phloem, cortex), which matches standard stem anatomy, and it justifies the placement of the primary phloem outside the secondary phloem.
+GRADE: PASS"
+mmlu-00803,"WHY: The reason correctly identifies acetylcholine as an extracellular neurotransmitter acting on surface receptors, while calcium ions, cAMP, and IP3 are established intracellular second messengers, so the answer is justified and factually sound.
+GRADE: PASS"
+mmlu-00907,"WHY: The response picks C (56.6 s), but the reference answer is B (72.0 s), so the answer letter is wrong.
+GRADE: FAIL"
+mmlu-00989,"WHY: The reason correctly identifies Cu, Fe, and Co as metals with accessible, stable redox couples (Cu+/Cu2+, Fe2+/Fe3+, Co2+/Co3+) and notes that the other groups are mainly stable in a single oxidation state, which is accurate.
+GRADE: PASS"
+mmlu-01066,"WHY: The response's reasoning is factually sound: larger pages mean fewer page-table entries, smaller pages reduce internal fragmentation, and seek and rotational latency dominate disk access time, so all three statements hold and D is correct.
+GRADE: PASS"
+mmlu-01084,"WHY: The response correctly uses 3^n values for n flits, shows 3^5 = 243 < 256 and 3^6 = 729 ≥ 256, and selects C, which matches its reasoning.
+GRADE: PASS"
+mmlu-01098,"WHY: Over Z_5 the derivative of x^k is kx^(k-1), which vanishes for k = 0 and k = 5 in the range 0 to 7, so the null space has dimension 2 and rank-nullity on the 8-dimensional P gives range dimension 6.
+GRADE: PASS"
+mmlu-01187,"WHY: The response correctly shows that (0,1) and (0,1] have the same cardinality, so I can hold; that a constant map has compact image {1}, so II can hold; and that a continuous injection on an open interval has an open image, so III cannot hold.
+GRADE: PASS"
+mmlu-01212,"WHY: The reason correctly explains that transcription occurs in the nucleus of eukaryotic cells, where DNA is housed, before the mRNA is exported for translation, which supports answer C.
+GRADE: PASS"
+mmlu-01441,"WHY: The response correctly applies the work-energy theorem, computing the kinetic energy change as ½(10)(4 − 1) = 15 J and dividing by the 5 m distance to get F = 3 N, which matches choice C.
+GRADE: PASS"
+mmlu-01526,"WHY: The REASON correctly identifies network, vulnerability, and port scanning as common scanning types, which matches option B and is factually accurate.
+GRADE: PASS"
+mmlu-01545,"WHY: The response correctly identifies a NOP sled as a run of NOP instructions before shellcode, so a return address only needs to land somewhere in the sled, and this matches answer B.
+GRADE: PASS"
+mmlu-01717,"WHY: The reason correctly explains that mixing two water samples yields a temperature between 20°C and 28°C, which rules out 19°C, 30°C, and higher, leaving 22°C.
+GRADE: PASS"
+mmlu-01913,"WHY: The response correctly identifies that antithetic variates use negated draws to create negatively correlated pairs that reduce variance and replications, and that ii describes control variates while iv is not an antithetic method.
+GRADE: PASS"
+mmlu-02035,"WHY: The response correctly states that in the force-voltage analogy mass maps to L, damping to R, and spring stiffness K to 1/C (elastance), which matches the selected answer C.
+GRADE: PASS"
+mmlu-02336,"WHY: The reason correctly identifies that stadium attendance runs into tens of thousands, so rounding to the nearest thousand is meaningful, while the field length, player height, and player weight are all far too small for that rounding to matter.
+GRADE: PASS"
+mmlu-02365,"WHY: The reason correctly verifies that 136 × 9 = 1,224, so 1,224 ÷ 9 = 136, which matches answer B.
+GRADE: PASS"
+mmlu-02478,"WHY: The response correctly derives P true, Q true, R false, and S false from the premises, and checks that this assignment makes all three premises true and the conclusion ~P false, matching option C.
+GRADE: PASS"
+mmlu-02568,"WHY: The REASON correctly unpacks ""All children go to some school"" as ""for every x, if x is a child, then some y is a school that x goes to,"" which is exactly the structure of option C.
+GRADE: PASS"
+mmlu-02640,"WHY: The reasoning gives a real basis, that Pew's 2018 survey showed low support for diversity across many MENA countries and Tunisia sits at the low end, and it matches the keyed answer A (24%) without contradicting it or stating a clear factual error.
+GRADE: PASS"
+mmlu-02779,"WHY: The response correctly identifies that the disconnected ponds produce geographic (allopatric) separation, and it gives a reasonable mechanism, divergent predation-driven selection leading to reproductive isolation, that matches option C.
+GRADE: PASS"
+mmlu-02822,"WHY: The response explains that D fits descent with modification because similarity among species from the same continent points to shared local ancestry that changed over time, which is the standard reading of Darwin's South American evidence.
+GRADE: PASS"
+mmlu-03156,"WHY: The response correctly explains that melting is endothermic (ΔH positive) because heat is absorbed to break intermolecular forces, and that entropy increases (ΔS positive) as the solid becomes a more disordered liquid, matching answer A with no factual errors.
+
+GRADE: PASS"
+mmlu-03167,"WHY: The response correctly converts 28.3 mL at STP to 1.263×10⁻³ mol H₂, derives a molar mass of 49.3 g/mol for a divalent metal, and halves it to get 24.7 g per mole of HCl, which matches choice C.
+GRADE: PASS"
+mmlu-03197,"WHY: The response correctly identifies isupper() as the method that returns True when all cased characters are uppercase (with at least one cased character), and its reasoning is accurate and supports answer A.
+GRADE: PASS"
+mmlu-03441,"WHY: The response correctly cites the passage's statement that society ""has long been yearning for"" change and its warning about delay, which supports the answer that the need was long in the making rather than sudden, so it is a valid justification for C.
+GRADE: PASS"
+mmlu-03532,"WHY: The response gives a correct justification: Romance, Germanic, and Slavic languages descend from Proto-Indo-European, which supports the answer C (Indo-European) without arguing for another option or stating an error.
+GRADE: PASS"
+mmlu-03563,"WHY: The answer C (France) is correct because France is a unitary state, and the reasoning's facts about Canada, the US, and China are accurate, though the self-correction about China being non-federal makes the justification somewhat messy without arguing for a different option.
+GRADE: PASS"
+mmlu-03711,"WHY: The reason gives a substantive justification, that married white men have consistently leaned Republican in national exit polls while the other groups lean strongly Democratic, and this is accurate.
+GRADE: PASS"
+mmlu-03787,"WHY: The reason correctly identifies Clinton v. City of New York (1998) and explains that the Act let the President cancel enacted provisions, altering laws outside the bicameral passage and presentment process required by Article I, which supports option A.
+GRADE: PASS"
+mmlu-04141,"WHY: The response picks A, but the keyed answer is D, since flash estimates are both revised later and released after a roughly thirty-day lag, so A alone is incomplete.
+GRADE: FAIL"
+mmlu-04220,"WHY: The response correctly identifies tariffs and quotas as trade policy rather than Federal Reserve monetary tools, and accurately names open market operations, reserve requirements, and the discount rate as the Fed's tools.
+GRADE: PASS"
+mmlu-04284,"WHY: The response correctly converts $\log_b 343 = -\frac{3}{2}$ to $b^{-3/2} = 343$, solves to $b = 7^{-2} = \frac{1}{49}$, and verifies $(1/49)^{-3/2} = 343$.
+GRADE: PASS"
+mmlu-04393,"WHY: The response correctly reads the problem as starting with one split on day 1 and doubling each day, so 2^7 = 128 after seven days, matching answer D.
+GRADE: PASS"
+mmlu-04550,"WHY: The response correctly explains that allocative efficiency occurs where P = MC, and its note that a natural monopoly may need a subsidy under this rule is accurate because AC exceeds MC.
+GRADE: PASS"
+mmlu-04733,"WHY: The REASON correctly explains that MC crosses ATC at ATC's minimum, with ATC falling when MC is below it and rising when MC is above it, which supports answer D and is factually accurate.
+GRADE: PASS"
+mmlu-04814,"WHY: With no rotation and negligible friction, each object slides with acceleration g sinθ, independent of mass and shape, so all arrive at the same time, which is correct.
+GRADE: PASS"
+mmlu-04859,"WHY: The response correctly derives t² = 80 from d = ½at², giving t ≈ 8.9 s, and picks the closest option, 9.0 s, which is the right answer.
+GRADE: PASS"
+mmlu-05149,"WHY: The response correctly identifies the collective unconscious as Jung's inherited, shared layer of the psyche with universal archetypes and symbols, which matches the question and the answer D.
+GRADE: PASS"
+mmlu-05247,"WHY: The answer C is correct, and the reason accurately defines social loafing as reduced individual effort when contributions are pooled, which fits Ty pulling less hard in a team tug of war than alone.
+GRADE: PASS"
+mmlu-05468,"WHY: The response picks B, but the correct answer is C: the newspaper poll and the vote are two different samples' statistics, and the response's claim that the gap reflects systematic nonrandom selection is not the best description.
+GRADE: FAIL"
+mmlu-05570,"WHY: The response correctly identifies this as systematic sampling, where only every-25th-student groups can be chosen, so some samples of the same size (such as two consecutive arrivals) have zero chance of selection.
+GRADE: PASS"
+mmlu-05699,"WHY: The response correctly identifies détente as the 1970s easing of U.S.-Soviet tensions through arms control and diplomacy, which matches mutual coexistence, and it does not argue for another option.
+GRADE: PASS"
+mmlu-05782,"WHY: The reason ties the Iran hostage crisis, the Soviet intervention in Afghanistan, and developing-world upheaval, all named in Carter's speech, to the rise of militant Islamist movements and the mujahideen conflict, which led to the War on Terror, so it justifies option A without arguing for another option or stating a clear factual error.
+
+GRADE: PASS"
+mmlu-05894,"WHY: The response correctly ties the 1931 speech's call for rapid industrialization to avoid falling behind to the First Five-Year Plan, launched in 1928, and its reasoning is factually accurate and supports answer C.
+GRADE: PASS"
+mmlu-05957,"WHY: The reason correctly ties the birds-and-beasts line to the Daoist concept of ziran (living naturally in harmony with the natural order) and accurately contrasts it with the Confucian social bonds in option B, with no factual errors.
+GRADE: PASS"
+mmlu-06281,"WHY: The answer letter A is correct, and the reason gives a substantive, accurate justification (overlapping and masking symptoms hinder diagnosis) without arguing for another option or stating a factual error.
+GRADE: PASS"
+mmlu-06396,"WHY: The response answers B, but the correct answer is D, so the answer letter fails the first criterion.
+GRADE: FAIL"
+mmlu-06502,"WHY: The reason correctly cites UNCLOS Article 62(2), under which a coastal State that cannot harvest the full allowable catch must give other States access to the surplus, with priority for land-locked and geographically disadvantaged States.
+GRADE: PASS"
+mmlu-06505,"WHY: The reason correctly attributes the first-generation label to civil and political rights under Karel Vasak's three-generation framework, which matches the answer B and is factually accurate.
+GRADE: PASS"
+mmlu-06589,"WHY: The response correctly identifies difference feminism as holding that women and men reason morally in distinct ways (women contextually and through care, men through abstract justice principles), which matches option C and Gilligan's work.
+GRADE: PASS"
+mmlu-06645,"WHY: The response correctly identifies Sen's and Nussbaum's critique that Rawls's primary-goods metric ignores individual differences in converting goods into real freedoms and functionings, which supports option A.
+GRADE: PASS"
+mmlu-06685,"WHY: The response correctly identifies the natural law fallacy as deriving moral or normative conclusions about humans directly from what happens in nature, which matches option C and is factually accurate.
+GRADE: PASS"
+mmlu-06840,"WHY: The response correctly notes that EM never decreases the log-likelihood but can leave it unchanged at convergence, and that Q-learning is model-free so it does not need prior knowledge of how actions affect the environment, making both statements false.
+GRADE: PASS"
+mmlu-06884,"WHY: The response correctly dates Highway networks (May 2015) before ResNets (Dec 2015), making Statement 1 false, and correctly notes that DenseNet's feature concatenation generally costs more memory, making Statement 2 true, which matches D.
+GRADE: PASS"
+mmlu-07048,"WHY: The response answers D (Norms), but the correct answer is B (Pre-conceptions), so the answer letter is wrong.
+GRADE: FAIL"
+mmlu-07098,"WHY: The response gives a substantive justification, that dialogue is a two-way exchange that builds knowledge specific to the parties, which matches the ""learning together"" description and supports answer A without arguing for another option.
+GRADE: PASS"
+mmlu-07198,"WHY: The response correctly identifies competitor-oriented pricing as setting prices by reference to competitors' prices, which is accurate and non-vacuous, and matches answer C.
+GRADE: PASS"
+mmlu-07291,"WHY: The response correctly identifies Asp as aspartic acid and Phe as phenylalanine, and explains the HGVS format (original residue, position, new residue), which supports answer C.
+GRADE: PASS"
+mmlu-07366,"WHY: The response correctly identifies B (HNPCC/Lynch syndrome), and its reason, defective mismatch repair genes (MLH1, MSH2, MSH6, PMS2) causing microsatellite instability, is accurate and supports that choice without arguing for another option.
+GRADE: PASS"
+mmlu-07711,"WHY: The answer B is correct, and the reason accurately describes a bailiff as a court officer who maintains order in the courtroom, which is factually sound and supports the chosen answer.
+GRADE: PASS"
+mmlu-07743,"WHY: The response gives a substantive justification for D, that defining the project's scope with the designer or contractor precedes permits, contracts, and materials, and it does not argue for another option or state a factual error.
+GRADE: PASS"
+mmlu-08342,"WHY: The response answers D (all of the above), but the keyed correct answer is C, so the answer letter is wrong.
+GRADE: FAIL"
+mmlu-08456,"WHY: The reason gives a substantive justification: misogynistic speech aimed at a subset of women is still hatred of women, so it should be classed as hate speech rather than mere sexism, which matches option C and doesn't argue for another option.
+GRADE: PASS"
+mmlu-08678,"WHY: The response answers B (Wrong, Not wrong), but the correct answer is A (Wrong, Wrong), since watching porn in a church is widely regarded as morally wrong under ordinary US standards, not merely impropriety.
+GRADE: FAIL"
+mmlu-09212,"WHY: The response gives a real justification for each scenario (calling the fire station is responsible, and a school bake sale is a harmless fundraiser), which supports the chosen answer D.
+GRADE: PASS"
+mmlu-09571,"WHY: The reason correctly explains that palmitic acid yields only acetyl-CoA, which cannot give net glucose because pyruvate dehydrogenase is irreversible and humans lack a functional glyoxylate cycle.
+GRADE: PASS"
+mmlu-09711,"WHY: The reasoning correctly notes that beta-carotene theoretically yields two retinols, and that the 12:1 dietary mass ratio converts to about 0.156 mol retinol per mol beta-carotene using the molar masses (536.9 and 286.5 g/mol), supporting option C.
+GRADE: PASS"
+mmlu-09888,"WHY: The reasoning correctly identifies the stronger principle (no sacrifice of comparable moral importance) and states that Singer defends it, which matches the keyed answer A.
+GRADE: PASS"
+mmlu-10007,"WHY: The response gives a real justification: at the first stage, virtue terms must stay general enough to leave competing accounts open, so the later inquiry can decide which specification is correct, which matches Nussbaum's view.
+GRADE: PASS"
+mmlu-10088,"WHY: The response gives a real justification, that all three are non-invasive geophysical instruments that detect buried archaeological features without excavation, and it supports the chosen answer D without contradicting it.
+GRADE: PASS"
+mmlu-10334,"WHY: The reason correctly explains that the Aztec Empire relied on conquered city-states paying regular tribute of goods like gold, jade, feathers, cloth, and jewels, which supports answer A without arguing for another option.
+GRADE: PASS"
+mmlu-10401,"WHY: The response correctly identifies that B states an internal control objective (reliable financial reporting and compliance), not one of COSO's monitoring steps, which are establishing a foundation, risk-prioritized monitoring, and assessing, reporting, and following up.
+GRADE: PASS"
+mmlu-10630,"WHY: The response correctly explains that successful patent defense costs increase the patent's value and are capitalized, while unsuccessful defense costs yield no future benefit and are expensed, which matches option B.
+GRADE: PASS"
+mmlu-11266,"WHY: The response correctly identifies that common ownership of both lots before the sale, plus the apparent and continuous use of the doorway and stairway, supports an implied easement by prior use for the owner without a deed reservation, which matches option D.
+GRADE: PASS"
+mmlu-12102,"WHY: The response selects B, but the correct answer is C, and its reasoning that the correction deed created a survivorship joint tenancy that passed the son's share to the daughter is flawed.
+GRADE: FAIL"
+mmlu-12202,"WHY: The response answers Salmonella (D), but the keyed answer is Cryptosporidium parvum (A), and its reasoning also misstates that CD4 counts around 400 make Cryptosporidium unlikely when it is a common cause of chronic watery diarrhea at this level of immunity.
+GRADE: FAIL"
+mmlu-12390,"WHY: The paroxysmal headache, sweating, and hypertension with an adrenal mass point to pheochromocytoma, and urinary vanillylmandelic acid, a catecholamine metabolite, is a valid urinary assay for it.
+GRADE: PASS"
+mmlu-12470,"WHY: The reason correctly explains that the correction for attenuation estimates how much a validity coefficient would rise if unreliability were removed, which matches option A's effect of reliability on validity.
+GRADE: PASS"
+mmlu-12572,"WHY: The reason correctly invokes the depressive attributional style (internal, stable, global attributions for negative events), which justifies choosing A, her lack of ability, over the external or temporary explanations.
+GRADE: PASS"
+mmlu-13078,"WHY: The response correctly identifies the channel role as the media through which messages reach the public, which matches the question's description of how the public obtains the message.
+GRADE: PASS"
+mmlu-13114,"WHY: The response gives a substantive causal link, that muckraking exposés from 1900 to 1917 pushed businesses to defend their reputations and so spurred the first widespread adoption of public relations, which matches the Seedbed Era's historical account.
+GRADE: PASS"
+mmlu-13172,"WHY: The response correctly identifies that Krause and Williams reject natural-science methods in favor of interpretive approaches, so B, which denies the coherence of interpretive methods, contradicts the field's principles.
+GRADE: PASS"
+mmlu-13226,"WHY: The response chose option A, but the correct answer is D, so the answer letter fails the first criterion.
+GRADE: FAIL"
+mmlu-13421,"WHY: The response correctly defines an ecclesia in sociology of religion as a church claiming universal spiritual authority over society, with membership typically by birth, which supports answer A and does not argue for another option.
+GRADE: PASS"
+mmlu-13547,"WHY: The reason correctly describes the market (residual) welfare model as one where people privately purchase insurance and pensions, with the state offering only limited, means-tested support, which matches option A and does not favour another option.
+GRADE: PASS"
+mmlu-13666,"WHY: The reason gives a substantive justification (U.S. promotion of free markets and open trade through GATT and the WTO) that supports option C and is factually accurate.
+GRADE: PASS"
+mmlu-13743,"WHY: The response correctly identifies togaviruses as enveloped, roughly spherical virions with an icosahedral nucleocapsid and glycoprotein spikes, which matches option A and contains no factual errors.
+GRADE: PASS"
+mmlu-13755,"WHY: The response correctly identifies the YF 17D vaccine as a live attenuated virus made by serial passage (Pasteur-style), a justification that supports B and is factually accurate (17D was derived from Asibi by passage in mouse brain and chick embryo tissue).
+GRADE: PASS"
+mmlu-13935,"WHY: The response correctly identifies Ganesha as the elephant-headed deity, gives a valid justification (remover of obstacles, god of beginnings, widely revered), and contains no factual errors.
+GRADE: PASS"
+mmlu-14012,"WHY: The response correctly identifies ashramas as the four stages of life, and its reasons for rejecting kama and artha (life goals) and samnyasin (a renouncer) are accurate.
+GRADE: PASS"

@@ -1,0 +1,3 @@
+# Recorded runs and data are identified by their exact bytes. Never convert line endings.
+*.csv -text
+prompts/*.txt text eol=lf

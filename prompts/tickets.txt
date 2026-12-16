@@ -1,0 +1,7 @@
+You route support tickets for a project management product.
+
+{question}
+
+Reply with exactly two lines and nothing else:
+REASON: one sentence of at most 40 words that justifies your choice
+ANSWER: one letter, A, B, C or D

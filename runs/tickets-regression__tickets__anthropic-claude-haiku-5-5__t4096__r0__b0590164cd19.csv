@@ -1,0 +1,65 @@
+id,response,stop_reason,input_tokens,output_tokens
+ticket-000,"REASON: The customer reports being double-charged for their October subscription and requests a refund, which is a payment and invoicing issue.
+ANSWER: A",stop,139,50
+ticket-001,"REASON: The ticket concerns the number of seats being invoiced versus active users, which is a question about charges and subscription billing rather than a technical defect, access problem, or product request.
+ANSWER: A",stop,138,66
+ticket-002,"REASON: The customer is asking to change their subscription from monthly to annual billing and apply a discount, which is a payment and plan matter handled by the billing team.
+ANSWER: A",stop,140,60
+ticket-005,"REASON: The customer reports being charged in September after cancelling in August, which is a payment and subscription billing issue.
+ANSWER: A",stop,132,46
+ticket-006,"REASON: The customer was charged a different amount than the advertised price, which is a discrepancy about payment and invoicing, so it belongs with the billing team.
+ANSWER: A",stop,136,59
+ticket-009,"REASON: The customer is disputing the charge amount after an plan upgrade, which is a question about proration and payment, so it belongs with the billing team.
+ANSWER: A",stop,149,57
+ticket-010,"REASON: The customer needs a W-9 tax form so their accounts payable team can pay an invoice, which is a billing and payments matter rather than a technical or account issue.
+ANSWER: A",stop,141,64
+ticket-011,"REASON: The customer is disputing a charge after their trial converted to a paid subscription and requesting a refund, which is a payment and invoicing matter.
+ANSWER: A",stop,135,58
+ticket-013,"REASON: Dashboard charts showing stale data even after refreshing indicates the product is malfunctioning, not a billing, access, or new-feature issue, so it is a defect.
+ANSWER: B",stop,139,67
+ticket-015,"REASON: Search returning no results for any term containing an apostrophe is unexpected behavior in an existing feature, which indicates a defect rather than a billing, access, or new feature issue.
+ANSWER: B",stop,135,69
+ticket-016,"REASON: Uploads hanging at 99 percent for files over 20 MB indicate a malfunction in the product's file upload functionality, which is a defect rather than a billing, access, or enhancement request.
+ANSWER: B",stop,142,75
+ticket-017,"REASON: Dates in the weekly report being off by one day for Sydney users is incorrect behavior in an existing feature, which is a defect rather than a billing, access, or new-feature request.
+ANSWER: B",stop,138,70
+ticket-018,"REASON: The dark mode setting fails to persist across logins, which is a defect in existing functionality rather than a billing, access, or new feature issue.
+ANSWER: B",stop,134,57
+ticket-020,"REASON: The user reports that pasting from Excel into the table editor drops the last column, which is unexpected behavior in existing functionality, so it is a defect rather than a billing, access, or new feature issue.
+ANSWER: B",stop,137,75
+ticket-021,"REASON: Receiving duplicate email notifications for each comment is unintended behavior in the product, indicating a defect rather than a billing, access, or feature request.
+ANSWER: B",stop,132,61
+ticket-022,"REASON: A 429 error despite being far below the rate limit indicates unexpected API behavior, which is a defect in the product rather than a billing, access, or feature issue.
+ANSWER: B",stop,137,64
+ticket-024,"REASON: The customer cannot log in and the password reset email never arrives, which is an access problem with their account rather than a billing, bug report, or feature request.
+ANSWER: C",stop,132,58
+ticket-027,"REASON: The ticket describes users being unable to log in through Okta SSO, which is an authentication and account access problem rather than a billing, bug report, or feature request.
+ANSWER: C",stop,139,125
+ticket-029,"REASON: The ticket concerns a locked account caused by too many failed login attempts, which is an account access issue rather than billing, a bug, or a feature request.
+ANSWER: C",stop,137,60
+ticket-030,"REASON: The user wants to change the email address used for signing in, which concerns access to their account rather than billing, a defect, or a new feature.
+ANSWER: C",stop,130,53
+ticket-031,"REASON: The teammate accepted the invite but still gets an access denied page, so their permissions or membership are not working, which is an account access issue rather than billing, a bug report, or a feature request.
+ANSWER: C",stop,136,70
+ticket-032,"REASON: Merging two accounts is an account management request that involves access to both profiles, so the account_access queue is the closest fit among the options.
+ANSWER: C",stop,129,123
+ticket-033,"REASON: The user cannot log in because their magic link expires before they can use it, which is a problem with accessing their account rather than billing, a software defect, or a feature request.
+ANSWER: C",stop,135,62
+ticket-034,"REASON: The user is asking how to grant a contractor limited, read-only permissions on a single project, which is an access-control and permissions question.
+ANSWER: C",stop,133,134
+ticket-036,"REASON: The customer is asking for a new capability, scheduled report delivery every Monday at 8 AM, which is not an existing feature being broken or a billing or access issue, so it belongs with feature requests.
+ANSWER: D",stop,139,76
+ticket-037,"REASON: The ticket asks for a new Gantt view on the project board, which is a request for new functionality rather than a defect, billing issue, or access problem.
+ANSWER: D",stop,130,59
+ticket-038,"REASON: The user is asking whether the product can export dashboards to PowerPoint, which is a request for a capability that may not exist yet, so it belongs with feature requests.
+ANSWER: D",stop,135,117
+ticket-040,"REASON: The ticket asks for a new capability, keyboard shortcuts for moving cards between columns, which is a request for new functionality rather than a report of something broken or a billing or access issue.
+ANSWER: D",stop,136,71
+ticket-041,"REASON: The customer is asking whether a capability, custom fields on tasks, is planned, which is a request for new functionality rather than a defect, billing, or access issue.
+ANSWER: D",stop,133,140
+ticket-043,"REASON: The ticket asks for a new capability, an audit log showing who edited each record, which the product does not currently offer, so it is a request for new functionality rather than a defect, billing, or access issue.
+ANSWER: D",stop,131,108
+ticket-044,"REASON: The customer is asking for a new capability, larger page sizes for API results, which is a request for product enhancement rather than a bug, billing, or access issue.
+ANSWER: D",stop,135,107
+ticket-046,"REASON: The ticket asks for a new capability, recurring tasks repeating on the last business day of the month, which is a request for functionality that does not exist yet rather than a defect, billing, or access issue.
+ANSWER: D",stop,138,74

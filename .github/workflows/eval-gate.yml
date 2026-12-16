@@ -1,0 +1,58 @@
+name: eval-gate
+
+# Runs the regression suite on every pull request. A failing gate fails this
+# check. Mark the check as required in the branch protection rules and a
+# failing eval blocks the merge.
+#
+# The gate reads the model and its token limit from harness.json. A run that
+# is already recorded under runs/ is replayed, so the pull requests of the
+# Block 6 lab need no secret. Any other change calls the model. For those,
+# add the API key of your provider as a repository secret.
+
+on:
+  pull_request:
+    branches: [main, master]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  eval-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Unit tests for the harness
+        run: python -m pytest -q
+
+      - name: Load the baseline from the target branch
+        run: git show origin/${{ github.base_ref }}:data/baselines/mmlu_regression.csv > baseline_main.csv
+
+      - name: Run the eval gate
+        run: >
+          python -m evalharness gate
+          --prompt prompts/mmlu.txt
+          --baseline baseline_main.csv
+          --report eval_report.md
+
+      - name: Post the report on the pull request
+        if: always() && hashFiles('eval_report.md') != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.pull_request.number }} --body-file eval_report.md

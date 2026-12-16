@@ -1,0 +1,41 @@
+id,response,stop_reason,input_tokens,output_tokens
+mmlu-00033,"REASON: In an abelian group, gh = hg, so (gh)^2 = g(hg)h = g(gh)h = g^2h^2 for all g, h, while the other options fail for groups like Z/3 or Z.
+ANSWER: C",stop,177,173
+mmlu-00080,"REASON: Z_2 × Z_2 is a product of cyclic groups that is not cyclic, so Statement 1 is false. D_3 × D_4 has order 48 while D_12 has order 24, so Statement 2 is false.
+ANSWER: B",stop,161,170
+mmlu-00124,"REASON: The spheno-occipital synchondrosis is a primary cartilage growth center of the cranial base, and its growth displaces the sphenoid and occipital bones, which influences the forward positioning of the viscerocranium (midface).
+ANSWER: B",stop,161,399
+mmlu-00164,"REASON: The accessory nerve supplies the trapezius, so testing it means having the patient shrug (elevate) the shoulders against resistance and checking for weakness on the injured side.
+ANSWER: C",stop,185,255
+mmlu-00261,"REASON: Mars has a much more eccentric orbit than Earth, so the southern hemisphere's summer falls near perihelion, when Mars is closest to the Sun, making its seasons far more extreme.
+ANSWER: C",stop,192,158
+mmlu-00399,"REASON: The Act requires public bodies procuring public services to consider how to secure social, economic and environmental well-being. The question's ""2013"" date is wrong, as the Act is from 2012.
+ANSWER: D",stop,193,241
+mmlu-00407,"REASON: ""Gig"" describes short-term task-based hiring. Flexibility benefits businesses, while workers face more risk, uncertainty, and a lack of social welfare structures such as pensions and sick pay.
+ANSWER: A",stop,257,267
+mmlu-00504,"REASON: Emphysema can lead to cor pulmonale and right heart failure, causing congestive hepatomegaly. The other options are wrong: the liver enlarges downwards from the right hypochondrium, and an enlarged liver is dull to percussion.
+ANSWER: A",stop,177,588
+mmlu-00567,"REASON: Before catheterization, staff obtain consent, wash the patient, and check equipment expiry dates; phoning the next of kin is not a routine pre-procedure step.
+ANSWER: D",stop,145,106
+mmlu-00792,"REASON: In a woody twig, primary xylem surrounds the pith, secondary xylem lies outside it, the vascular cambium follows, then secondary phloem, then the crushed primary phloem, and finally the cortex.
+ANSWER: D",stop,366,297
+mmlu-00803,"REASON: Acetylcholine is a extracellular neurotransmitter that acts on receptors at the cell surface, whereas calcium ions, cAMP, and IP3 are intracellular second messengers.
+ANSWER: C",stop,142,77
+mmlu-00907,"REASON: Starting from p = 1 and relaxing toward peq ≈ 1.2×10⁻⁵ (13C at 600 MHz, 298 K), reaching p = 2peq requires t = T1·ln(1/peq) ≈ 5.0 × 11.3 ≈ 56.6 s.
+ANSWER: C",stop,243,747
+mmlu-00989,"REASON: Cu, Fe, and Co readily cycle between stable oxidation states (Cu(I)/Cu(II), Fe(II)/Fe(III), Co(II)/Co(III)), enabling electron transfer in redox enzymes, whereas Zn, Ca, Sr, Mg, Na, Ba, Al, and Ga have essentially single stable oxidation states.
+ANSWER: A",stop,203,139
+mmlu-01066,"REASON: Larger pages reduce the number of page table entries, smaller pages reduce internal fragmentation, and disk access time is dominated by seek and rotational latency rather than transfer size, so longer pages can be advantageous.
+ANSWER: D",stop,229,177
+mmlu-01084,"REASON: Five flits give only 3^5 = 243 distinct values, which is fewer than 256, while six flits give 3^6 = 729, which is enough.
+ANSWER: C",stop,185,97
+mmlu-01098,"REASON: Over Z_5, D(x^k) = kx^(k-1) vanishes when k ≡ 0 mod 5, so the kernel is spanned by 1 and x^5 (n = 2). The nonzero images 1, x, x^2, x^3, x^5, x^6 are independent, giving r = 6, and 2 + 6 = 8 = dim P.
+ANSWER: D",stop,208,582
+mmlu-01187,"REASON: (0,1) and (0,1] have the same cardinality, so a bijection exists (I), and a constant map has a compact image (II), but a continuous injection on (0,1) has an open-interval image, so it cannot be onto (0,1] (III).
+ANSWER: C",stop,175,578
+mmlu-01212,"REASON: Transcription copies DNA into mRNA inside the nucleus of eukaryotic cells, where the DNA is located, before the mRNA is exported to the cytoplasm for translation.
+ANSWER: C",stop,143,74
+mmlu-01441,"REASON: By the work-energy theorem, the work done equals the change in kinetic energy, W = ½(10)(2² − 1²) = 15 J. With W = Fd and d = 5 m, F = 15/5 = 3 N.
+ANSWER: C",stop,216,141
+mmlu-01526,"REASON: Scanning in security is commonly categorized by type into network scanning, vulnerability scanning, and port scanning, which are the standard classifications taught in ethical hacking courses.
+ANSWER: B",stop,135,70

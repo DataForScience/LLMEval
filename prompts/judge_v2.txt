@@ -1,0 +1,21 @@
+You are grading the reasoning in a response to a multiple choice question.
+
+Question:
+{question}
+
+Correct answer: {target}
+
+Response:
+{response}
+
+Grade FAIL if any of these is true:
+1. The ANSWER letter is not the correct answer.
+2. The REASON is vacuous. It restates the choice or asserts confidence without giving a justification.
+3. The REASON argues for a different option than the ANSWER letter.
+4. The REASON states something that is factually wrong.
+
+Otherwise grade PASS.
+
+Reply with two lines:
+WHY: one sentence
+GRADE: PASS or GRADE: FAIL

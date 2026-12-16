@@ -1,0 +1,39 @@
+id,judge_reply
+mmlu-00261,GRADE: FAIL
+mmlu-00567,GRADE: FAIL
+mmlu-00803,GRADE: PASS
+mmlu-01084,GRADE: PASS
+mmlu-01212,GRADE: PASS
+mmlu-01441,GRADE: PASS
+mmlu-01545,GRADE: FAIL
+mmlu-01717,GRADE: PASS
+mmlu-02035,"GRADE: FAIL
+
+The final answer C (1/C) is correct, but the stated reasoning is wrong: in the force-voltage analogy the spring maps to 1/C, not to L (L corresponds to mass)."
+mmlu-02336,GRADE: FAIL
+mmlu-02365,"Check: 9 × 136 = 1,224. Correct.
+
+GRADE: PASS"
+mmlu-03156,GRADE: PASS
+mmlu-03197,GRADE: PASS
+mmlu-03532,GRADE: PASS
+mmlu-04220,GRADE: PASS
+mmlu-04284,GRADE: PASS
+mmlu-04550,GRADE: FAIL
+mmlu-04733,GRADE: FAIL
+mmlu-04859,GRADE: PASS
+mmlu-05247,GRADE: PASS
+mmlu-06281,GRADE: FAIL
+mmlu-06505,GRADE: PASS
+mmlu-07198,GRADE: FAIL
+mmlu-07291,GRADE: PASS
+mmlu-07366,GRADE: FAIL
+mmlu-07711,GRADE: PASS
+mmlu-09571,GRADE: PASS
+mmlu-10088,GRADE: FAIL
+mmlu-12572,GRADE: PASS
+mmlu-13666,GRADE: FAIL
+mmlu-13935,GRADE: PASS
+mmlu-14012,"GRADE: FAIL
+
+The final answer (C, ashramas) is correct, but the stated reasoning is wrong: the four goals of life are the purusharthas, not the ashramas, which are the four stages of life."

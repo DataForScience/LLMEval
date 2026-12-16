@@ -1,0 +1,4 @@
+{
+  "model": "anthropic/claude-haiku-5-5",
+  "max_tokens": 4096
+}

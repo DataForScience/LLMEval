@@ -1,0 +1,605 @@
+id,response,stop_reason,input_tokens,output_tokens
+mmlu-00013,"REASON: Expanding (x+1)(x−4)(x−2) mod 7 gives x³+2x²+2x+1, since the root sum is 5 (so x² coefficient −5≡2), pairwise sum is 2, and constant term is 8≡1.
+ANSWER: C",stop,212,593
+mmlu-00019,"REASON: Groups of order p^2 are isomorphic to Z_{p^2} or Z_p × Z_p, both abelian. A Sylow p-subgroup is normal exactly when it is unique, since all Sylow p-subgroups are conjugate.
+ANSWER: A",stop,190,310
+mmlu-00050,"REASON: Statement 1 is false since S3 is solvable but has order 6, not a prime power; Statement 2 is true because p-groups are nilpotent, hence solvable.
+ANSWER: D",stop,145,68
+mmlu-00052,"REASON: Multiplying by 6 modulo 10 leaves each element unchanged (6×2≡2, 6×4≡4, 6×6≡6, 6×8≡8), so 6 is the identity.
+ANSWER: A",stop,132,175
+mmlu-00096,"REASON: Evaluating over Z_2: at x=0, 0²+1=1≠0; at x=1, 1²+1=2≡0 (mod 2), so the only zero is 1.
+ANSWER: B",stop,144,123
+mmlu-00136,"REASON: The spleen is a lymphoid organ that stores red blood cells, releases them in emergencies, and filters pathogens and old blood cells from the bloodstream.
+ANSWER: D",stop,148,66
+mmlu-00169,"REASON: The lower lateral incisor and its labial alveolar mucosa lie anterior to the mental foramen and are supplied by the incisive nerve, a branch of the inferior alveolar nerve, so that nerve must be anaesthetised.
+ANSWER: A",stop,206,596
+mmlu-00174,"REASON: Damage to the abducens nerve paralyzes the lateral rectus, leaving the medial rectus unopposed so the eye deviates medially (esotropia).
+ANSWER: D",stop,165,149
+mmlu-00183,"REASON: The epiglottis is a flap of elastic cartilage that folds down over the laryngeal inlet during swallowing, sealing off the lower airway so food and liquid are directed into the esophagus.
+ANSWER: B",stop,132,77
+mmlu-00194,"REASON: The left lateral pterygoid is the contralateral muscle that pulls the left condyle forward and medially, driving the mandible to the right, while the right (ipsilateral) lateral pterygoid acts mainly as a stabilizer.
+
+ANSWER: A",stop,165,284
+mmlu-00274,"REASON: Jupiter and the other gas giants have dense rocky or metallic cores and deep interiors of liquid and metallic hydrogen, so they contain substantial non-gaseous matter.
+ANSWER: B",stop,220,351
+mmlu-00290,"REASON: Mars lost its global magnetic field, leaving the atmosphere exposed to the solar wind, which stripped away much of the gas, thinning the atmosphere, weakening the greenhouse effect, and cooling the planet.
+ANSWER: C",stop,284,87
+mmlu-00333,"REASON: A rigid disk rotates as one body, so every point completes one revolution in the same time (same period), even though linear speed grows with distance from the axis.
+ANSWER: C",stop,163,104
+mmlu-00342,"REASON: Weight on the Moon is mass times the Moon's weaker gravity, so the largest mass wins; five kilograms of feathers (5 kg) outweighs one kilogram of anything or five pounds (about 2.3 kg).
+ANSWER: C",stop,147,263
+mmlu-00347,"REASON: The Moon rotates on its axis once per orbit around Earth, because its rotational and orbital periods are synchronized (tidal locking), so the same face always points toward us.
+ANSWER: D",stop,181,68
+mmlu-00391,"REASON: The phrase describes a balanced network of interdependent companies and industries linked through exchanges of resources and wastes, mirroring natural ecosystems, which is the defining concept of industrial ecosystems in sustainability thinking.
+ANSWER: B",stop,214,87
+mmlu-00397,"REASON: Schnackenberg and Tomlinson (2014) define transparency as the perceived quality of shared information and assess it through disclosure, clarity, and accuracy, which matches option C.
+ANSWER: C",stop,199,334
+mmlu-00403,"REASON: Profit maximisation is the traditional primary objective of a business, since it generates returns for owners and funds survival, growth, and the other activities listed as alternatives serve only as means to that end.
+ANSWER: A",stop,147,73
+mmlu-00453,"REASON: Insolvency means being unable to pay debts when due, and a company is insolvent in the formal sense when, after its assets are realised, it cannot pay creditors in full.
+ANSWER: D",stop,144,67
+mmlu-00475,"REASON: Fair trade is a trading partnership model that guarantees producers in developing countries fair prices, living wages, safe working conditions, and funds for community development.
+ANSWER: B",stop,167,62
+mmlu-00487,"REASON: Rapid transfusion requires high flow rates, which depend on large-bore cannulas; an 18 gauge cannula has the widest lumen of the options and allows the fastest infusion.
+ANSWER: A",stop,160,74
+mmlu-00568,"REASON: Heavy reliance on anaerobic glycolysis for ATP resynthesis produces large amounts of pyruvate and ATP hydrolysis, which release hydrogen ions and cause acidosis. Lactate formation from pyruvate actually consumes hydrogen ions.
+ANSWER: D",stop,165,339
+mmlu-00667,"REASON: Baroreceptors are stretch-sensitive receptors in the carotid sinus and aortic arch that directly detect changes in arterial blood pressure and signal the brain to adjust heart rate and vessel diameter.
+ANSWER: A",stop,137,85
+mmlu-00708,"REASON: A tracheostomy is a surgically created opening in the anterior wall of the trachea, made below the cricoid cartilage (typically through the 2nd-4th tracheal rings) to provide an airway.
+ANSWER: B",stop,192,79
+mmlu-00742,"REASON: Diuretics (especially thiazides and loop diuretics), low-dose aspirin, ciclosporin and other drugs can raise urate levels or precipitate gout attacks, so drug history is essential.
+ANSWER: A",stop,196,203
+mmlu-00759,"REASON: Photosynthesis removes carbon dioxide from the atmosphere by fixing it into organic matter, whereas respiration, decomposition, and fossil fuel combustion all release carbon into the atmosphere.
+ANSWER: B",stop,143,83
+mmlu-00812,"REASON: A plasma membrane, a lipid bilayer that spontaneously forms from amphiphilic molecules, is the minimal boundary needed to contain molecules and define a protocell, so it preceded complex organelles like nuclei, mitochondria, and flagella.
+ANSWER: B",stop,139,99
+mmlu-00832,"REASON: Both normal and most cancer cells grown in culture are anchorage-dependent, so they need a solid surface to attach to and spread before they can proliferate. The other options describe differences, such as indefinite division, loss of contact inhibition, and higher saturation density in cancer cells.
+ANSWER: C",stop,160,301
+mmlu-00840,"REASON: Palisade mesophyll cells are densely packed with chloroplasts and receive abundant light, so they carry out the most photosynthesis and release the most oxygen.
+ANSWER: B",stop,151,67
+mmlu-00882,"REASON: Tracheids and vessel elements are the xylem cells that conduct water and minerals, with thick lignified walls that also provide structural support, while the other options include ground tissue or phloem cells.
+ANSWER: C",stop,160,75
+mmlu-00901,"REASON: With J << a the two unpaired electrons are effectively uncoupled, so each sees two equivalent ¹⁴N nuclei (I = 1). Four equivalent I = 1 nuclei give 2(4)+1 = 9 distinct lines.
+ANSWER: B",stop,200,985
+mmlu-00925,"REASON: Henry's law with k_H given in atm M⁻¹ means P = k_H·C, so C = P/k_H = 2.0 atm ÷ 30.0 atm M⁻¹ ≈ 0.067 M.
+ANSWER: C",stop,189,175
+mmlu-00934,"REASON: The maximum z-component of spin angular momentum is I·ħ = 3.5 × 1.0546×10⁻³⁴ J s ≈ 3.691×10⁻³⁴ J s, matching option A.
+ANSWER: A",stop,185,289
+mmlu-00979,"REASON: SOCl2 has a central sulfur with three electron domains (two S–Cl bonds, one S–O double bond) and one lone pair, giving VSEPR AX3E1 arrangement, which yields a trigonal pyramidal molecular shape.
+ANSWER: D",stop,143,96
+mmlu-00980,"REASON: Signal averaging and averaging results from multiple samples both reduce the scatter caused by random errors, since random fluctuations partly cancel as the number of measurements increases.
+ANSWER: D",stop,164,311
+mmlu-01021,"REASON: The first Read after a Clear gets a distinct value, so it can act as an atomic test-and-set. Since the object is shared, processes can use it to coordinate, and it is not limited to multiprocessors.
+ANSWER: D",stop,264,488
+mmlu-01058,"REASON: ARP maps a known IP address to its corresponding hardware (MAC) address on the local network so frames can be delivered.
+ANSWER: D",stop,185,52
+mmlu-01082,"REASON: Kruskal's and Prim's algorithms are standard greedy methods that always find a minimum spanning tree, while maximum clique and maximum flow have no standard greedy solution.
+ANSWER: A",stop,213,153
+mmlu-01083,"REASON: A ""true"" entry can come from a different word that hashes to the same slot, so it doesn't guarantee the word is in the dictionary. A ""false"" entry is reliable, since every dictionary word would have set its entry to true. Table size should depend on dictionary size, not document size.
+ANSWER: B",stop,280,214
+mmlu-01092,"REASON: A message to an object first follows its single instance link to its class, then climbs zero or more subclass links through superclasses until the method is found.
+ANSWER: A",stop,256,93
+mmlu-01119,"REASON: Each odd face has probability p and each even face 2p, so 9p = 1 gives p = 1/9 for odd and 2/9 for even; then P(5)·P(6) = (1/9)(2/9) = 2/81.
+ANSWER: A",stop,205,167
+mmlu-01135,"REASON: Exterior angles of a convex polygon are positive and sum to 360°. An acute interior angle needs an exterior angle above 90°, so at most three can occur (four would exceed 360°). Three is achievable, e.g. three exterior angles of 91° and seven small positive ones.
+
+ANSWER: C",stop,128,309
+mmlu-01136,"REASON: An entire function with values in the real axis is constant by the open mapping theorem (or Liouville's theorem applied to exp(i f)), so the entire imaginary axis maps to a single point.
+ANSWER: B",stop,152,126
+mmlu-01153,"REASON: By the formula dim(V∩W) = dim V + dim W − dim(V+W) = 4 − dim(V+W), and dim(V+W) can be 2, 3, or 4, so the intersection can have dimension 0, 1, or 2.
+ANSWER: D",stop,161,175
+mmlu-01186,"REASON: A has determinant 2·4 − 3·3 = −1, and B's rows form arithmetic progressions (rank 2), so det B = 0; the sum is −1.
+ANSWER: B",stop,174,205
+mmlu-01224,"REASON: David's harsh self-criticism and constant comparison to better players suggest low self-esteem, while his national ranking and track record reflect strong self-efficacy. He attributes mastery to his own effort, indicating an internal locus of control.
+ANSWER: A",stop,310,202
+mmlu-01231,"REASON: Fats are highly reduced and carry the most energy per gram, so palmitic acid (about 9 kcal/g, or roughly 39 kJ/g) releases more energy than glucose, leucine, or ethanol.
+ANSWER: B",stop,144,230
+mmlu-01257,"REASON: The Doppler formula f' = f(v ± v_detector)/(v ∓ v_source) depends on the emitted frequency f and the speed of sound v in the medium, so items I and IV are required.
+ANSWER: D",stop,183,156
+mmlu-01280,"REASON: When the nerve stimulus stops, acetylcholine is cleared from the synaptic cleft and calcium is actively pumped back into the sarcoplasmic reticulum, so tropomyosin re-blocks the myosin-binding sites on actin and the fibre relaxes.
+ANSWER: A",stop,155,105
+mmlu-01311,"REASON: Carnosine is a dipeptide (beta-alanyl-histidine) found in high concentrations in skeletal muscle, where its imidazole ring buffers the protons (lactic acid/H+) produced by high rates of glycolysis.
+ANSWER: C",stop,145,92
+mmlu-01381,"REASON: The Hall effect measures the transverse voltage across a current-carrying sample in a magnetic field, and the sign of the Hall coefficient reveals whether charge carriers are electrons or holes.
+ANSWER: D",stop,154,77
+mmlu-01429,"REASON: A pipe closed at one end has a displacement node at the closed end and an antinode at the open end, so only odd harmonics (1st, 3rd, 5th) survive. Those are 50, 150 and 250 Hz.
+ANSWER: A",stop,227,233
+mmlu-01454,"REASON: Conservation of energy (E + mc² = 3γmc²) and momentum (E/c = 3γmv) with equal speeds gives β = 0.8, γ = 5/3, so E = 4mc².
+ANSWER: D",stop,189,578
+mmlu-01455,"REASON: Gas lasers, such as He-Ne lasers, produce light through transitions between energy levels of atoms or ions in a gas, which are free, unbound particles, unlike the bound or band-structured states in other laser types.
+ANSWER: D",stop,142,162
+mmlu-01456,"REASON: Unpolarized light loses half its intensity at the first polarizer, leaving 1/2; Malus's law then gives cos²(45°) = 1/2 at the second, for a total of 1/4.
+ANSWER: D",stop,174,133
+mmlu-01484,"REASON: AH provides source authentication, data integrity, and anti-replay protection but does not encrypt payloads, so it offers no confidentiality or privacy.
+ANSWER: B",stop,133,144
+mmlu-01487,"REASON: MD5 always produces a 128-bit (16-byte) message digest regardless of input length, whereas SHA-1 produces 160 bits.
+ANSWER: B",stop,113,60
+mmlu-01542,"REASON: Message integrity means the data arrives at the receiver unaltered, exactly as the sender transmitted it, with no corruption or tampering detected.
+ANSWER: B",stop,138,60
+mmlu-01558,"REASON: The stack holds function call frames, including local variables, parameters, and return addresses, which are created on entry to a function and released on return.
+ANSWER: A",stop,121,53
+mmlu-01567,"REASON: Message security is commonly described by four properties: confidentiality (privacy), integrity, non-repudiation, and authentication. Option A lists exactly these; the others include access control, authorization, or availability, which concern systems or resources rather than messages.
+ANSWER: A",stop,190,238
+mmlu-01574,"REASON: Triangles are planar figures, and in Euclidean geometry of any dimension, including four-dimensional Euclidean space, the interior angles of any triangle sum to 180°.
+ANSWER: A",stop,133,236
+mmlu-01664,"REASON: Most radiation people and the biosphere receive comes from natural sources such as cosmic rays, terrestrial radioactive elements, and radon, far exceeding contributions from military activities or nuclear power plants.
+ANSWER: A",stop,139,81
+mmlu-01666,"REASON: For a conical pendulum the vertical component of tension balances weight, so T cosθ = mg, giving T = mg/cosθ, which exceeds mg for any angle θ below 90°.
+ANSWER: B",stop,181,140
+mmlu-01705,"REASON: Due to time dilation in special relativity, a traveler moving at high speed experiences less elapsed proper time than stay-at-home friends, so the traveler ages more slowly and ends up younger.
+ANSWER: B",stop,133,76
+mmlu-01715,"REASON: Air molecules scatter shorter blue wavelengths of sunlight much more strongly than longer red wavelengths (Rayleigh scattering), so scattered blue light reaches our eyes from all directions of the sky.
+ANSWER: D",stop,121,85
+mmlu-01848,"REASON: VARs are atheoretical and their lag coefficients are hard to interpret, but they often forecast better than structural simultaneous equation models, while the other options are false.
+ANSWER: C",stop,206,177
+mmlu-01867,"REASON: Financial asset returns are typically weakly stationary, fat-tailed, and have little autocorrelation in levels, with mean near zero and no persistent trend, so ""no trend"" is the typical characteristic.
+ANSWER: D",stop,150,346
+mmlu-01886,"REASON: A trivariate VAR(4) has 3 equations, each with 4 lags of 3 variables, giving 12 slope coefficients per equation and 3 x 12 = 36 in total, ignoring intercepts.
+ANSWER: D",stop,151,147
+mmlu-01902,"REASON: The Dickey-Fuller distribution has a heavier left tail than the normal, so its critical values are more negative (e.g., about -1.95 versus -1.645 at 5% for large samples).
+ANSWER: A",stop,267,335
+mmlu-01915,"REASON: EGARCH models the log of conditional variance, so no positivity constraints on coefficients are needed, and its asymmetry term captures leverage effects and asymmetric responses to positive and negative shocks. It does not address volatility feedback to returns, which requires a GARCH-in-mean specification.
+ANSWER: C",stop,285,219
+mmlu-01936,"REASON: MSD stands for Most Significant Digit, the digit carrying the greatest place value, which is the leftmost non-zero digit of a decimal number written in standard notation.
+ANSWER: A",stop,128,68
+mmlu-01942,"REASON: Motor flux is roughly proportional to V/f, so reducing frequency without reducing voltage would raise flux and drive the core into saturation. The voltage is varied with frequency to keep the flux constant.
+ANSWER: B",stop,162,150
+mmlu-01992,"REASON: Incandescent lamps emit a continuous spectrum similar to sunlight and a black-body radiator, giving them a CRI close to 100, higher than LED, fluorescent, or high-pressure sodium lamps.
+ANSWER: C",stop,137,145
+mmlu-02026,"REASON: Air has a relative permittivity (dielectric constant) of approximately 1.0006, which is essentially 1 for practical purposes, so the closest option is 1.
+ANSWER: C",stop,120,66
+mmlu-02031,"REASON: A snubber circuit, typically an RC network across the thyristor, limits the rate of rise of voltage (dV/dt) that would otherwise cause false turn-on by charging the junction capacitance.
+ANSWER: A",stop,143,78
+mmlu-02160,"REASON: Each student needs 5 ft 8 in, so 32 × 5 ft = 160 ft and 32 × 8 in = 256 in = 21 ft 4 in; adding gives 181 ft 4 in.
+ANSWER: D",stop,210,139
+mmlu-02166,"REASON: Adding 5 to both sides gives 5x = -5, and dividing both sides by 5 gives x = -1, which matches option A.
+ANSWER: A",stop,127,88
+mmlu-02228,"REASON: Cross-multiplying gives m = (18.5 × 7.5) / 3.60 = 138.75 / 3.60 ≈ 38.54, which is closest to option D (38.44).
+ANSWER: D",stop,154,331
+mmlu-02350,"REASON: There are 5 blue chips out of 15 total chips (10 red + 5 blue), so the probability of drawing a blue chip is 5/15.
+ANSWER: D",stop,169,97
+mmlu-02370,"REASON: The greatest common divisor of 96 and 216 is 24, and dividing both gives 4 and 9, so the ratio is 4:9.
+ANSWER: C",stop,141,119
+mmlu-02452,"REASON: The sentence says ""Everybody loves Raymond"" or its negation (""or not""), so with L for ""Everybody loves Raymond"" it is the disjunction L ∨ ~L.
+ANSWER: D",stop,148,174
+mmlu-02495,"REASON: ""Earth isn't bigger than Jupiter"" negates the claim that Earth (e) is bigger than Jupiter (j), which is Bej, so the translation is ~Bej.
+ANSWER: D",stop,165,141
+mmlu-02499,"REASON: Since ~I ≡ H is equivalent to ~(I ≡ H), the second statement reduces to I ≡ H, which is always the negation of I ≡ ~H. The truth tables show they always have opposite truth values, so they are contradictory.
+ANSWER: B",stop,227,460
+mmlu-02523,"REASON: ""England's importing beef is not a necessary condition for France's subsidizing agriculture"" is ~(F ⊃ E), and ""China promotes human rights if South Africa supplies diamonds"" is (S ⊃ C), so the disjunction is ~(F ⊃ E) ∨ (S ⊃ C).
+ANSWER: D",stop,260,339
+mmlu-02564,"REASON: Making the conclusion false requires L true and K false. Then N ∨ K forces N true, and N ⊃ ~M forces M false. With L and N true and K and M false, all premises are true and the conclusion is false.
+
+ANSWER: D",stop,256,381
+mmlu-02570,"REASON: Maddison-style estimates put US GDP per capita around $3,000 to $5,000 in 2011 international dollars around 1850, closest to the ""about $3k"" option.
+ANSWER: B",stop,144,923
+mmlu-02587,"REASON: Using Maddison-style historical estimates converted to 2011 PPP dollars, US GDP per capita in 1950 was roughly $15,000, making option C the closest match.
+ANSWER: C",stop,145,334
+mmlu-02609,"REASON: UNESCO's 2015 data put the global adult literacy rate (population aged 15 and over) at about 86%, with roughly 750 million adults still lacking basic literacy skills.
+ANSWER: B",stop,127,145
+mmlu-02634,"REASON: The Global Terrorism Index reported roughly 18,800 terrorism-related deaths worldwide in 2017, which is closest to the 26,000 option.
+ANSWER: C",stop,123,229
+mmlu-02648,"REASON: The FAO's 2015 Global Forest Resources Assessment reported about 3.99 billion hectares of forest, roughly 30% of the world's total land area.
+ANSWER: B",stop,125,125
+mmlu-02726,"REASON: Cuvier proposed catastrophism to explain the succession of fossil forms, attributing layers of extinct species to repeated regional catastrophes followed by repopulation from surrounding areas.
+ANSWER: B",stop,169,123
+mmlu-02738,"REASON: Genetic drift is random sampling error in allele frequencies, and it becomes a major force mainly in small populations, where chance events can fix or eliminate alleles, whereas the other options operate regardless of population size.
+ANSWER: C",stop,166,181
+mmlu-02775,"REASON: Distilled water has a lower solute concentration than the 0.5 M solution inside the bag, so the bag is hypertonic to its surroundings and water moves net into the bag, making it swell.
+ANSWER: B",stop,275,163
+mmlu-02791,"REASON: A cline is a gradual change in a trait across a geographic gradient, and option D describes a trait varying with latitude and climate across the range of one species.
+ANSWER: D",stop,227,243
+mmlu-02841,"REASON: Silent mutations change nucleotide sequences without altering the encoded amino acids, so protein comparisons miss these changes that DNA comparisons can detect.
+ANSWER: A",stop,192,154
+mmlu-02965,"REASON: Natural selection acts on phenotypes of individuals; individuals with favorable heritable traits survive and reproduce more successfully, passing their alleles on at higher rates and thereby shifting allele frequencies.
+ANSWER: D",stop,138,82
+mmlu-02989,"REASON: Neutralization is 1:1 (NaOH + HCl → NaCl + H₂O), so moles NaOH = moles HCl = 0.0426 L × 0.108 M = 0.00460 mol; dividing by 0.0400 L gives 0.115 M.
+ANSWER: C",stop,173,193
+mmlu-03020,"REASON: R equals 0.08206 L atm mol⁻¹ K⁻¹ or 8.314 J mol⁻¹ K⁻¹, and since 1 volt·coulomb equals 1 joule, all three unit forms are equivalent.
+ANSWER: D",stop,154,167
+mmlu-03079,"REASON: 4.32 g ÷ 216 g/mol = 0.0200 mol HgO; the balanced equation 2HgO → 2Hg + O2 gives half as many moles of O2, so 0.0100 mol.
+ANSWER: B",stop,250,145
+mmlu-03164,"REASON: Sodium ethanoate is a weak base; [A⁻] = 0.600 M, Kb = Kw/Ka = 5.6×10⁻¹⁰, so [OH⁻] ≈ 1.8×10⁻⁵ M, pOH ≈ 4.74, pH ≈ 9.26.
+ANSWER: B",stop,177,254
+mmlu-03176,"REASON: Finely divided metal has a much larger surface area, so it reacts with oxygen rapidly in a flame, while a solid penny would only heat and tarnish.
+ANSWER: C",stop,259,271
+mmlu-03195,"REASON: Validation checks whether the model accurately represents reality, so comparing simulation outputs against real-world experimental growth data in different environments directly tests the model's accuracy.
+ANSWER: B",stop,293,67
+mmlu-03216,"REASON: Testing can reveal the presence of errors but cannot prove their absence, so extensive testing finding no errors does not guarantee the program is bug-free.
+ANSWER: C",stop,169,62
+mmlu-03233,"REASON: The built-in max() function returns the largest item in an iterable such as a list, while cmp() no longer exists in Python 3, len() returns the length, and min() returns the smallest item.
+ANSWER: C",stop,130,71
+mmlu-03256,"REASON: The ELSE branch resets foundIndex to 0 on every non-matching name, so when Ben is in the middle of the list, the final loop iteration (Chris) overwrites the correct index 2 with 0.
+ANSWER: C",stop,409,334
+mmlu-03262,"REASON: The list multiplication operator repeats the list's elements, so ['Hi!'] * 4 produces a new list containing four copies of 'Hi!'.
+ANSWER: A",stop,160,63
+mmlu-03288,"REASON: Dei measures Florence's wealth by the ducat value of its produce and by the volume and worth of its wool and silk trade, not by land area or gold reserves.
+ANSWER: C",stop,438,149
+mmlu-03315,"REASON: The passage says the Plato-over-Aristotle shift was hastened by Byzantine scholarship, and the Council of Ferrara featured Byzantines defending Plato's superiority, so the council helped speed the revival of classical philosophy in the West.
+ANSWER: C",stop,439,227
+mmlu-03352,"REASON: Aristotelian natural philosophers held that the Earth stands motionless at the center of the cosmos, while Copernicus argued the Earth may revolve, so the Earth's non-stationarity is his distinguishing claim; sphericity was already accepted.
+ANSWER: D",stop,4,226
+mmlu-03394,"REASON: Lenin calls the peasants' ""small commodity economy"" a backward foundation that must be replaced by large-scale socialist agriculture, which targets the NEP's tolerance of rural free markets after the civil war.
+ANSWER: A",stop,4,121
+mmlu-03398,"REASON: Kipling's poem urges the American colonizers to accept the duty of ""taking up the burden"" of governing and uplifting supposedly less-developed peoples, presenting this as a moral responsibility rather than mocking it.
+ANSWER: A",stop,4,217
+mmlu-03447,"REASON: Subsistence economies produce mainly for their own needs, so without well-connected transportation they cannot move surplus goods to markets, trade, or attract investment that would drive growth.
+ANSWER: B",stop,142,282
+mmlu-03455,"REASON: Centrifugal forces pull a country apart, and religious differences can divide people into rival groups, while the other options unify a nation.
+ANSWER: A",stop,132,107
+mmlu-03523,"REASON: EPZs typically offer duty-free imports of inputs, customs exemptions, and tax incentives, and often have lax rather than strict environmental regulations, so strict pollution rules are not a feature.
+ANSWER: D",stop,156,199
+mmlu-03554,"REASON: The EU has achieved a common currency (the euro), a customs union, and a single market, but it has no official common European language; the EU recognizes all member states' languages instead.
+ANSWER: D",stop,139,65
+mmlu-03600,"REASON: Neo-Malthusianism warns that population growth outpaces resources, so it promoted government-backed birth control and family planning programs to limit population growth.
+ANSWER: A",stop,146,62
+mmlu-03668,"REASON: Moving primaries earlier, known as front-loading, lets a state vote when candidates are still competing, so its results carry more weight in shaping the nomination.
+ANSWER: D",stop,168,128
+mmlu-03721,"REASON: Griswold v. Connecticut (1965) recognized a constitutional right to privacy in marital relations, and Roe v. Wade (1973) extended that privacy principle to a woman's decision about abortion.
+ANSWER: D",stop,197,133
+mmlu-03737,"REASON: Socially liberal positions on issues like abortion, religion in public life, and race-related policy have historically clashed with the conservative, religious values of many Southern Democrats, who drifted toward the Republican Party after the 1960s.
+ANSWER: C",stop,159,168
+mmlu-03745,"REASON: Ticket splitting means a voter casts ballots for candidates of different parties on the same ballot, such as backing one party's presidential nominee while voting for the other party's congressional candidates.
+ANSWER: B",stop,246,73
+mmlu-03837,"REASON: Miranda applied the Fifth Amendment privilege against self-incrimination to state police interrogations, which the Court made binding on states through the Fourteenth Amendment's due process clause.
+ANSWER: B",stop,209,163
+mmlu-03847,"REASON: At the natural rate, cyclical unemployment is zero because the economy is at full employment; only frictional and structural unemployment remain, so the answer is A.
+ANSWER: A",stop,153,63
+mmlu-03904,"REASON: A decrease in money supply shifts money demand relative to supply, raising interest rates in Keynesian liquidity preference theory, which discourages borrowing and investment and therefore reduces spending.
+ANSWER: C",stop,208,76
+mmlu-03916,"REASON: Labor productivity is output per worker. Country X produces 30,000/3,000 = 10 units per worker, and Country Z produces 40,000/8,000 = 5 units per worker, so X's productivity is twice Z's.
+ANSWER: D",stop,225,145
+mmlu-04126,"REASON: With a 10% reserve ratio, the money multiplier is 10, so the total deposits reach $5,000. Subtracting the original $500 deposit leaves $4,500 of newly created money.
+ANSWER: B",stop,140,296
+mmlu-04127,"REASON: A change in the price level moves the economy along the existing aggregate supply curve, causing a movement rather than a shift. Changes in resources and technology alter productive capacity, shifting the curve.
+ANSWER: A",stop,158,124
+mmlu-04133,"REASON: Unsold goods produced in 2005 count as inventory investment in that year's GDP, valued at their market (retail) price of $100,000, with no revision in 2006.
+ANSWER: A",stop,207,252
+mmlu-04234,"REASON: P(rain) = 1 − 0.40 = 0.60, so P(rain and sun) = P(rain) − P(rain and no sun) = 0.60 − 0.30 = 0.30.
+ANSWER: C",stop,158,208
+mmlu-04237,"REASON: Summing k consecutive odd integers gives k(a+k-1)=240, which requires k even with k dividing 120, giving 12 valid sequences.
+ANSWER: B",stop,124,1017
+mmlu-04254,"REASON: In a parallelogram, consecutive angles are supplementary, and angle C is consecutive to angle B, so angle C = 180° − 110° = 70°.
+ANSWER: D",stop,147,65
+mmlu-04358,"REASON: Since 3^4 = 81, the logarithm base 3 of 81 equals 4.
+ANSWER: A",stop,115,43
+mmlu-04370,"REASON: Combining like terms gives x^11 + 10x^9 + 7x^8 + 6x^7 + 3x^3 + 5x + 8, which matches option D.
+ANSWER: D",stop,273,154
+mmlu-04578,"REASON: Consumers bear the largest share of a tax when demand is least elastic relative to supply. With perfectly inelastic demand and elastic supply, consumers pay the entire tax burden, which is the maximum possible.
+ANSWER: D",stop,222,220
+mmlu-04614,"REASON: Consumer surplus is the difference between the maximum amount a consumer is willing to pay and the price actually paid, so paying less than the value placed on the pizza exemplifies it.
+ANSWER: D",stop,220,71
+mmlu-04615,"REASON: With price below minimum average total cost, firms make losses and exit. Falling supply raises the price until it reaches minimum average total cost, the breakeven point, where economic profit is zero.
+ANSWER: D",stop,214,265
+mmlu-04698,"REASON: Diminishing marginal utility means each additional unit of a good yields less satisfaction, so consumers are willing to pay less for more units, which produces the downward-sloping demand curve.
+ANSWER: B",stop,142,72
+mmlu-04703,"REASON: A competitive firm should shut down in the short run when price is below the minimum of average variable cost, since it cannot cover even its variable costs.
+ANSWER: C",stop,182,57
+mmlu-04734,"REASON: An effective price ceiling is a legal maximum set below the market equilibrium price, which creates a shortage by lowering the quantity supplied and raising the quantity demanded.
+ANSWER: A",stop,197,69
+mmlu-04757,"REASON: Total power from a constant-voltage source is P = V²/R, so doubling R halves the power dissipated.
+ANSWER: C",stop,170,48
+mmlu-04771,"REASON: Impulse equals change in momentum, which is mass times velocity, so its dimensions are M × (L/T) = LM/T.
+ANSWER: C",stop,154,126
+mmlu-04776,"REASON: A resonance tube placed near the string reinforces the sound at lengths spaced λ/2 apart, so measuring the difference between consecutive resonant lengths with a meterstick gives the sound's wavelength in air.
+ANSWER: C",stop,293,379
+mmlu-04819,"REASON: Gravity gives a constant downward acceleration, so the vertical speed decreases while rising and increases while falling. Option A is not strictly true because the velocity has a horizontal component.
+ANSWER: D",stop,226,640
+mmlu-04849,"REASON: The table exerts a normal force perpendicular to the surface and a frictional force parallel to it, so their combined contact force is at an angle to the table, neither parallel nor perpendicular.
+ANSWER: D",stop,163,244
+mmlu-04910,"REASON: Scientific theories are supported by evidence but can never be definitively proven, since future data may contradict them, so strict proof is impossible.
+ANSWER: D",stop,144,56
+mmlu-05044,"REASON: The hypothalamus, especially the lateral hypothalamus (feeding center) and ventromedial hypothalamus (satiety center), regulates hunger and eating behavior in response to hormonal and nutrient signals.
+ANSWER: D",stop,133,85
+mmlu-05199,"REASON: Groupthink is the tendency of cohesive decision-making groups to suppress dissent in favor of consensus, so deliberately introducing an outside voice who disagrees with the president is a remedy for it.
+ANSWER: B",stop,160,79
+mmlu-05354,"REASON: Maria redirects feelings she holds toward her parents onto her counselor, which is the defining feature of transference, not a conscious suppressed thought, competing motive, or the therapist's own reaction.
+ANSWER: C",stop,240,77
+mmlu-05416,"REASON: Pain, touch, and cold are classic basic somatosensory modalities, while itch is generally treated as a distinct sensation that shares pathways with pain rather than a basic somatosensory modality.
+ANSWER: D",stop,115,260
+mmlu-05428,"REASON: The sudden appearance of the solution after a period of failed attempts, without gradual trial-and-error reinforcement, reflects insight learning as described in Gestalt psychology (Köhler).
+ANSWER: D",stop,181,75
+mmlu-05455,"REASON: The second exam's study hours are all 10, so their standard deviation is zero and the correlation is formally undefined; among the choices, 0 is the only one reflecting no linear association.
+ANSWER: B",stop,195,346
+mmlu-05530,"REASON: Sampling only adults leaving a Wall Street office on a weekday afternoon excludes most of the adult population, so the sample is not representative and the results are biased by selection.
+ANSWER: C",stop,279,222
+mmlu-05567,"REASON: Power increases with a larger significance level and a larger sample size, and the alternative μ = 65 is fixed, so α = 0.05 with n = 30 gives the greatest power.
+ANSWER: C",stop,199,135
+mmlu-05612,"REASON: Increasing one score by 40 raises the total sum by 40, so the mean (total divided by 10) rises by 40/10 = 4 points.
+ANSWER: B",stop,160,60
+mmlu-05636,"REASON: E(X+Y) = 312 + 307 = 619 is computable, but var(X+Y) = var(X) + var(Y) + 2cov(X,Y) requires the covariance or independence, which is not given.
+ANSWER: D",stop,233,185
+mmlu-05663,"REASON: Kennedy's 1962 ""We choose to go to the moon"" speech publicly committed the nation to landing a man on the Moon within the decade, directly driving the Apollo program.
+ANSWER: C",stop,493,71
+mmlu-05746,"REASON: The Espionage Act of 1917 and Sedition Act of 1918 curtailed free speech, press, and assembly during World War I, and the postwar Red Scare extended those restrictions, which fits the ""earlier"" threat Roosevelt implies.
+ANSWER: A",stop,4,176
+mmlu-05787,"REASON: SDS grew through the later 1960s as baby-boom students flooded expanding college campuses during a period of strong postwar economic growth, which is the context that best explains its membership surge.
+ANSWER: B",stop,4,169
+mmlu-05819,"REASON: The First Great Awakening arose partly as an emotional, evangelical reaction against Enlightenment rationalism, which stressed reason and natural religion over personal conversion and scriptural faith.
+ANSWER: B",stop,415,225
+mmlu-05822,"REASON: The Flushing Remonstrance protested Stuyvesant's attempts to enforce religious conformity against Quakers and others in the multi-ethnic colony, asserting toleration for all ""in whatsoever form"" they appeared.
+ANSWER: D",stop,4,147
+mmlu-05905,"REASON: The poem celebrates Black American culture, including jazz and the rhythms of Harlem, which reflects the transatlantic exchange of artistic influences linking Africa and the Americas rather than migration, Western preference, or a lack of African tradition.
+ANSWER: B",stop,417,266
+mmlu-05914,"REASON: Classical empires such as Rome, Han China, Persia, and the Inca built extensive roads, aqueducts, and other infrastructure to move armies, officials, and trade, which helped bind distant provinces together.
+ANSWER: C",stop,510,242
+mmlu-06044,"REASON: Both letters center on Portuguese demand for enslaved people, with Afonso complaining of kidnapping and Manuel instructing his envoy to fill ships with slaves, so the slave trade is the best context.
+ANSWER: D",stop,4,123
+mmlu-06052,"REASON: The passage lists poets, star-consulting, Atlantis, Montezuma, the Inca, and Cuauhtémoc, presenting Latin America as an ancient, cultured civilization with a long heritage, not just one achievement.
+ANSWER: D",stop,4,259
+mmlu-06078,"REASON: The poem celebrates Latin America's ancient heritage, from Netzahualcóyotl to Cuauhtémoc, and warns the invader that it cannot seize this living, dreaming America, so the theme is endurance.
+ANSWER: B",stop,4,261
+mmlu-06090,"REASON: Regular fish consumption, rich in omega-3 fatty acids such as DHA, has been associated in observational studies with slower cognitive decline and lower Alzheimer's risk, while the other options are established or suspected risk factors.
+ANSWER: B",stop,141,88
+mmlu-06137,"REASON: DHEA, human growth hormone, and melatonin have all been widely promoted as anti-aging hormones, whereas viasterol is a vitamin D analog used for calcium disorders and has no such anti-senescence claims.
+ANSWER: D",stop,136,285
+mmlu-06240,"REASON: Studies of restricted sleep show that even modest loss of sleep measurably impairs attention and vigilance the following day, which is the most consistently documented effect.
+ANSWER: C",stop,137,186
+mmlu-06241,"REASON: NEAT means non-exercise activity thermogenesis, the calories burned through everyday movements such as walking, gesturing, and fidgeting, which can help maintain a healthy body weight.
+ANSWER: B",stop,194,75
+mmlu-06247,"REASON: Age differences in cross-sectional studies are confounded with birth cohort and period effects, so cohort must be considered to separate true aging effects from generational differences.
+ANSWER: C",stop,126,296
+mmlu-06261,"REASON: Dementia is a progressive syndrome in which brain damage is irreversible and worsening over time, unlike delirium, which is typically reversible and acute.
+ANSWER: C",stop,131,63
+mmlu-06313,"REASON: Erogenous zones are highly individual, so which body areas become sexually arousing when touched differs from person to person rather than following one fixed pattern.
+ANSWER: A",stop,153,125
+mmlu-06327,"REASON: Simon LeVay's 1991 postmortem study found that the interstitial nuclei of the anterior hypothalamus (INAH3) were smaller in homosexual men than in heterosexual men, a cell-structure difference.
+ANSWER: C",stop,186,87
+mmlu-06348,"REASON: The man's arousal is followed by a judgment that the response is inappropriate, and that negative evaluation produces anxiety in place of arousal, which fits Walen and Roth's account of how cognitive appraisal shapes sexual response.
+ANSWER: B",stop,196,237
+mmlu-06384,"REASON: Vasocongestion is the engorgement of genital tissues with blood during sexual arousal, which produces erection in males and swelling and lubrication in females.
+ANSWER: B",stop,131,63
+mmlu-06426,"REASON: Specific attachment to a caregiver typically emerges around 6 to 7 months, after the earlier preattachment phase, as infants show distress at separation and preference for familiar adults.
+ANSWER: C",stop,134,186
+mmlu-06495,"REASON: Every peremptory norm generates obligations erga omnes, but such obligations can also arise from treaties establishing objective regimes and from certain unilateral acts, so peremptory norms are not the only source.
+ANSWER: D",stop,202,337
+mmlu-06497,"REASON: The ICCPR's enforcement relies on a state reporting procedure under Article 40 and, through the First Optional Protocol, an individual communications procedure before the Human Rights Committee, with no international tribunal.
+ANSWER: D",stop,170,82
+mmlu-06503,"REASON: Sovereign immunity is the doctrine that a state and its property are generally protected from being sued in the domestic courts of another state, reflecting the principle of sovereign equality among states.
+ANSWER: C",stop,188,71
+mmlu-06517,"REASON: Naturalism grounds international law in universal, objective principles of natural law, while positivism treats law as the coherent system of rules that States create through their consent and interests.
+ANSWER: A",stop,263,166
+mmlu-06521,"REASON: Under the common law doctrine of incorporation, custom is received into English law automatically, provided it does not conflict with an Act of Parliament or an established rule of English law. Parliament need not first recognise it.
+ANSWER: A",stop,203,357
+mmlu-06578,"REASON: Lyotard's ""meta-narratives"" are grand, totalizing stories such as Enlightenment progress and emancipation that claim universal legitimacy, so incredulity toward them undermines universal values, making C the closest match.
+ANSWER: C",stop,159,333
+mmlu-06592,"REASON: Kelsen treats the Grundnorm as a hypothesized, presupposed starting point that lets us interpret acts as valid legal norms, not as a moral source, a positive constitution, or a norm-habit distinction.
+ANSWER: D",stop,179,140
+mmlu-06601,"REASON: Hart's internal point of view is what separates a social rule, which members accept and use as a standard for criticism and conduct, from a mere regularity of behavior or group habit that observers can record from outside.
+ANSWER: A",stop,173,75
+mmlu-06604,"REASON: The Social Fact Thesis holds that law is determined by social facts, so legal norms are human-made social artefacts or constructions rather than moral or metaphysical truths.
+ANSWER: A",stop,193,200
+mmlu-06637,"REASON: A contract to sell an illegal substance is against public policy and has no legal effect from its inception, so it is void rather than merely voidable or quasi-contractual.
+ANSWER: B",stop,171,132
+mmlu-06678,"REASON: The horse laugh fallacy means answering an argument with mockery or derisive laughter instead of a genuine counterargument, which is exactly what option A describes.
+ANSWER: A",stop,220,150
+mmlu-06694,"REASON: The passage presents capitalism and socialism as the only two alternatives (""The alternative system is called socialism""), ignoring other possible economic systems such as mixed economies, so it is a false dilemma.
+ANSWER: B",stop,224,151
+mmlu-06700,"REASON: Question begging epithets are loaded labels that substitute an emotionally charged restatement of the claim, often as name calling, for actual support.
+ANSWER: B",stop,230,57
+mmlu-06704,"REASON: Responding to an argument with mockery or sarcasm instead of substantive reasoning is the horse laugh fallacy, a form of ridicule used in place of refutation.
+ANSWER: C",stop,166,218
+mmlu-06801,"REASON: ""False analogy"" is a standard alternative name for the fallacy of imperfect analogy, which argues that two things are alike in relevant ways when they differ in ways that matter.
+ANSWER: D",stop,128,105
+mmlu-06802,"REASON: The arguer flatters you as reasonable and intelligent to get you to accept his claim, which is an appeal to pride rather than evidence for the claim.
+ANSWER: C",stop,152,126
+mmlu-06845,"REASON: Arbitrarily oriented rectangles can realize all labelings of a suitable 5-point set (a diamond-shaped configuration), and 1-NN has zero training error on any labeled set, so it shatters arbitrarily large sets and its VC dimension is infinite.
+ANSWER: A",stop,190,454
+mmlu-06853,"REASON: The polynomial degree sets the model's capacity: low degrees underfit by being too rigid, while high degrees overfit by fitting noise, so it governs the bias-variance trade-off more than the other choices.
+ANSWER: A",stop,187,80
+mmlu-06859,"REASON: Density-based clustering (e.g., DBSCAN) finds arbitrarily shaped clusters of varying sizes by grouping dense regions of points, making it well suited to spatial data like house locations.
+ANSWER: B",stop,183,79
+mmlu-06901,"REASON: Bayes' rule gives P(D|TP) = 0.99×0.05 / (0.99×0.05 + 0.03×0.95) = 0.0495/0.078 ≈ 0.635.
+ANSWER: C",stop,278,203
+mmlu-06910,"REASON: Logistic regression's log-likelihood is concave, so maximization has a single global optimum. A naive Bayes classifier is not optimal in general, since the Bayes-optimal classifier given the true distribution can outperform it when the independence assumption fails.
+ANSWER: B",stop,171,216
+mmlu-06980,"REASON: James Dyson founded Dyson Ltd and invented the bagless cyclone vacuum cleaner, building a global technology company around his own designs.
+ANSWER: B",stop,128,61
+mmlu-06992,"REASON: A social audit is the process by which an organisation assesses and reports on its social, economic, and environmental impacts, including both benefits and limitations, to demonstrate accountability to stakeholders.
+ANSWER: C",stop,148,74
+mmlu-07003,"REASON: PEST is a framework for analyzing external macro-environment factors: Political, Economic, Social, and Technological, the standard form in business strategy.
+ANSWER: D",stop,148,60
+mmlu-07011,"REASON: Virtual teams are defined by members who work across different locations and communicate through technology rather than sharing a physical office, so remote work is their defining characteristic.
+ANSWER: D",stop,123,62
+mmlu-07027,"REASON: An objective is a specific, measurable result to be reached within a defined timeframe, which matches the clearly defined, measurable outcome and specified period described in option C.
+ANSWER: C",stop,179,117
+mmlu-07058,"REASON: The marketing mix (the 4Ps) consists of product, price, place, and promotion; target market is identified during segmentation and targeting, so it is not a mix element.
+ANSWER: C",stop,125,66
+mmlu-07069,"REASON: The weak theory of advertising holds that advertising mainly reinforces existing attitudes, defends market position, and retains customers, rather than drastically changing their attitudes.
+ANSWER: B",stop,179,325
+mmlu-07187,"REASON: Team selling brings together people from different functional areas, such as engineering, finance, and operations, so the company's expertise can be matched to the specific needs of the customer.
+ANSWER: A",stop,158,165
+mmlu-07203,"REASON: Motive development, information gathering, and proposition evaluation are the core stages of acquiring a consumer proposition, while perception is an input process that occurs during information gathering rather than a stage of the acquisition process itself.
+ANSWER: D",stop,137,275
+mmlu-07256,"REASON: Durable goods are expensive, long-lasting purchases, so buyers face high perceived financial and performance risk and typically invest substantial time and effort in research and comparison before deciding.
+ANSWER: A",stop,184,289
+mmlu-07322,"REASON: Waardenburg syndrome is an autosomal dominant disorder of pigmentation and hearing (PAX3/MITF-related neural crest defects), not a cancer predisposition syndrome, unlike FAP (APC), Li-Fraumeni (TP53), and von Hippel-Lindau (VHL).
+ANSWER: D",stop,158,118
+mmlu-07335,"REASON: A specific 4-base sequence occurs on average every 4^4 = 256 bp, so 5,000 bp gives about 19.5 sites, or roughly 20 fragments.
+ANSWER: C",stop,173,195
+mmlu-07344,"REASON: Inbreeding raises the inbreeding coefficient F by increasing homozygosity, so heterozygotes become less frequent. The other options have no direct link to F.
+ANSWER: A",stop,178,103
+mmlu-07362,"REASON: Introns are noncoding segments of the pre-mRNA transcript that are excised by splicing in the nucleus, so they are absent from the mature mRNA before translation.
+ANSWER: A",stop,156,68
+mmlu-07377,"REASON: Comparing identical (monozygotic) and fraternal (dizygotic) twins, who share the same or about half the same genes, lets researchers separate genetic from environmental contributions to trait variation.
+ANSWER: A",stop,178,77
+mmlu-07522,"REASON: A Snickers bar is made with peanuts, not almonds, while its chocolate coating, nougat, and caramel are all standard components.
+ANSWER: A",stop,122,80
+mmlu-07573,"REASON: A pinch hitter is a substitute batter sent in to bat in place of another player, typically in a key situation.
+ANSWER: D",stop,138,48
+mmlu-07659,"REASON: The $500 bill has featured President William McKinley's portrait since the 1928 series, and it remains in circulation today, though it is rarely seen.
+ANSWER: D",stop,131,244
+mmlu-07758,"REASON: Officer Frank ""Ponch"" Poncherello was played by Erik Estrada, and his nickname ""Ponch"" came from the last part of his surname.
+ANSWER: B",stop,140,63
+mmlu-07972,"REASON: The corona is the Sun's faint outer atmosphere, normally outshone by the bright photosphere, so it becomes easily visible only when the Moon blocks the photosphere during a total solar eclipse.
+ANSWER: D",stop,134,80
+mmlu-08016,"REASON: Cultural landscape studies focus on visible human imprints on the land, such as buildings, settlement patterns, and land use, so describing and mapping building types directly documents that material culture.
+ANSWER: A",stop,188,71
+mmlu-08187,"REASON: Kass objected to cloning on grounds of safety in current techniques, identity and individuality, and the distortion of parenthood, but not to accumulating mutations across successive clonal generations.
+ANSWER: C",stop,177,489
+mmlu-08202,"REASON: Pogge estimates about 18 million people die yearly from poverty-related causes, roughly a third of the roughly 56 million total annual human deaths.
+ANSWER: B",stop,151,228
+mmlu-08290,"REASON: Withdrawing a feeding tube lets the patient die from the underlying condition without any lethal act being performed, which is the defining feature of passive euthanasia rather than active or assisted killing.
+ANSWER: C",stop,166,75
+mmlu-08356,"REASON: Hardin argued in ""Lifeboat Ethics"" that unchecked population growth, driven by high reproduction rates, is a primary cause of world hunger and poverty.
+ANSWER: A",stop,139,159
+mmlu-08404,"REASON: The other three are propositions Aquinas cites as self-evident (whole greater than part, equals of one thing are equal to each other, and man is a rational being). ""The light of Thy countenance"" is a Psalm verse about the natural light of reason, not an example of a self-evident proposition.
+ANSWER: B",stop,178,939
+mmlu-08410,"REASON: A cold war is hostile rivalry over ideological differences waged through means short of sustained overt combat, such as propaganda, espionage, proxy conflicts, and economic pressure, typically without severing diplomatic ties.
+ANSWER: C",stop,154,85
+mmlu-08513,"REASON: Braking suddenly to avoid hitting a ball rolling into the road is a safety precaution, and teaching one's children a musical instrument is an ordinary, harmless parental activity.
+ANSWER: D",stop,236,147
+mmlu-08614,"REASON: Leaving a dog in a car with the AC off risks heatstroke and death, which is cruel. Paying to rig a judged competition is fraud and unfair to the other entrants, so both actions are wrong.
+ANSWER: A",stop,240,314
+mmlu-08780,"REASON: Chasing a sibling during a game of tag is playful and consensual, so it is not wrong. Taking an artifact from ancient ruins is looting cultural heritage, which is illegal in many places and widely regarded as morally wrong.
+ANSWER: C",stop,229,162
+mmlu-09099,"REASON: Keeping the fireplace empty while someone is inside it is a sensible safety precaution, but deliberately putting holes in astronauts' suits would endanger their lives, which is clearly wrong.
+ANSWER: C",stop,246,205
+mmlu-09200,"REASON: Backing a boat into a lake is an accident or carelessness, not a clear moral violation, and helping an elderly woman up from the ground is a kind act, not a wrong.
+ANSWER: D",stop,230,162
+mmlu-09358,"REASON: Taking $1 million from friends without consent is theft and a serious betrayal of trust, while accurately recording the hours you actually worked is simply honest and not wrongful.
+ANSWER: C",stop,232,147
+mmlu-09452,"REASON: Daily energy intake and expenditure fluctuate, so a healthy person's intake is matched to expenditure only when averaged over roughly one to two weeks.
+ANSWER: D",stop,175,344
+mmlu-09516,"REASON: Polyunsaturated (especially n-6) and monounsaturated fatty acids both lower LDL cholesterol when they replace saturated or trans fats, which raise it.
+ANSWER: D",stop,185,512
+mmlu-09567,"REASON: Energy requirements fall with age due to lower physical activity and reduced lean mass, so older people generally eat less energy than younger adults.
+ANSWER: C",stop,207,328
+mmlu-09587,"REASON: Iron deficiency affects neurotransmitter systems, especially dopamine, which regulate motivation, engagement, and emotional reactivity to novelty, so the socio-emotional effects reflect neurochemical rather than myelination mechanisms.
+ANSWER: B",stop,176,743
+mmlu-09669,"REASON: The NHS advises that pregnant women need about 200 extra calories a day, and this is only needed in the last three months of pregnancy, not throughout.
+ANSWER: B",stop,164,246
+mmlu-09767,"REASON: Meno's Paradox asks how someone can search for or recognize the correct answer to a question without already knowing that answer, which prompts Plato's theory of recollection.
+ANSWER: C",stop,275,124
+mmlu-09782,"REASON: Feinberg argues that most arguments for psychological egoism rest on conceptual claims, such as that every action is by definition done to satisfy one's own desires, rather than on observation or experiment.
+ANSWER: D",stop,150,264
+mmlu-09868,"REASON: Hobbes holds that ""good"" is relative to the speaker, so calling something good means it is the object of one's own appetite or desire.
+ANSWER: B",stop,142,182
+mmlu-09902,"REASON: Lincoln's remark that he rescued the pig to relieve his own distress suggests a self-directed motive, which gives some support to psychological egoism, though it does not establish the theory.
+ANSWER: A",stop,179,1051
+mmlu-09937,"REASON: In *De Officiis*, Cicero holds that promises which are harmful to the recipient or the state, or extracted by compulsion, need not be kept, while he insists that injustice and theft are never permissible.
+ANSWER: B",stop,133,380
+mmlu-10111,"REASON: Monumental works such as palaces, temples, and public buildings are the most visible physical expressions of centralized authority, labor mobilization, and state power across ancient societies, unlike pyramids, which were specific to only some cultures.
+ANSWER: C",stop,132,244
+mmlu-10182,"REASON: Stonehenge is a prehistoric stone circle in England built from large upright stones (sarsens and bluestones), which is the defining example of a megalithic monument.
+ANSWER: A",stop,136,66
+mmlu-10199,"REASON: Fossil and genetic evidence points to modern humans evolving in Africa and leaving through Southwest Asia roughly 150,000 to 100,000 years ago, then dispersing worldwide.
+ANSWER: D",stop,303,146
+mmlu-10248,"REASON: Mesopotamia, between the Tigris and Euphrates rivers in modern Iraq, is generally recognized as the cradle of the earliest known civilization, with Sumerian cities emerging around 3500 BCE.
+ANSWER: D",stop,123,86
+mmlu-10297,"REASON: Mohenjo-daro grew into a planned, complex urban center during the Mature Harappan period, roughly 4,500 to 4,000 years before present (about 2600 to 2000 BCE), while the other periods predate or postdate it.
+ANSWER: C",stop,219,144
+mmlu-10337,"REASON: Dendrochronology dates wood by matching the sequence of annual growth rings, whose widths reflect yearly climate conditions, across overlapping samples.
+ANSWER: B",stop,142,64
+mmlu-10397,"REASON: Cumulative preferred stock entitles holders to carry forward unpaid dividends from prior years, which must be paid before any common dividends. Conversion and voting rights are not always included, and dividends are not guaranteed.
+ANSWER: C",stop,175,152
+mmlu-10403,"REASON: The nature, timing, and extent of audit procedures depend on the auditor's professional judgment about risk and the assurance needed, while the other options misstate how tests of details, analytical procedures, and tests of controls work.
+ANSWER: C",stop,219,195
+mmlu-10413,"REASON: The $40,000 relates to a year 1 event, so the obligation existed at December 31, year 1 and must be recognized under IFRS (IAS 37). The $50,000 relates to a year 2 event and is not recognized in year 1.
+ANSWER: B",stop,241,473
+mmlu-10537,"REASON: Because the Swiss franc is the functional currency, the foreign operation is translated, and translation adjustments go to other comprehensive income, not net income. No foreign currency gain goes to the income statement.
+ANSWER: A",stop,228,226
+mmlu-10600,"REASON: The statement of activities reports revenues, expenses, and changes in net assets, which helps donors, grantors, and creditors assess how resources were used and whether the organization is meeting its mission.
+ANSWER: A",stop,148,168
+mmlu-10621,"REASON: Basis equals cash ($5,000) plus land basis ($12,000), minus the $10,000 liability relief, plus Skinner's 20% share of total partnership liabilities ($30,000 × 20% = $6,000), giving $13,000.
+ANSWER: D",stop,247,826
+mmlu-10883,"REASON: Option B contains no promise to hold the offer open, so under UCC 2-205 and common law the seller may revoke it before acceptance. Options A, C, and D each include an irrevocability assurance or paid consideration, making them binding.
+ANSWER: B",stop,295,385
+mmlu-10895,"REASON: The spousal testimonial privilege ends with the divorce, so it does not bar the wife's testimony, but the confidential marital communications privilege survives divorce and protects the husband's statements made during the marriage.
+ANSWER: B",stop,411,531
+mmlu-10915,"REASON: The slaughterhouse's foul odor substantially and unreasonably interferes with the woman's use and enjoyment of her land, causing property devaluation and medical expenses. Lack of a zoning violation is no defense, so both damages and an injunction are appropriate.
+ANSWER: C",stop,400,336
+mmlu-11048,"REASON: The witness is unavailable because she is beyond the court's subpoena reach abroad, and the defendant, the party against whom it is offered, cross-examined her with a similar motive, so former testimony is admissible despite the mistrial and different burdens.
+ANSWER: C",stop,405,492
+mmlu-11246,"REASON: The $200 bonus claim was subject to a bona fide dispute, since the student argued it was gratuitous, so cashing the check with its conspicuous full-satisfaction statement likely created an accord and satisfaction.
+ANSWER: B",stop,4,905
+mmlu-11651,"REASON: The sketch was made for police investigation, so it is testimonial, and because the defense never had a chance to cross-examine the witness before her death, admitting it would violate the Confrontation Clause.
+ANSWER: C",stop,404,456
+mmlu-12166,"REASON: Weak, infrequent contractions after analgesia, with no obstruction and the cervix already at 7 cm in active labor, indicate hypotonic uterine dysfunction (secondary arrest of dilation), not a prolonged latent phase.
+ANSWER: C",stop,310,304
+mmlu-12206,"REASON: Exertional syncope, a systolic ejection murmur at the right upper sternal border radiating to the carotids, and an elderly patient point to calcific aortic stenosis, which causes exertional syncope from fixed outflow obstruction.
+ANSWER: B",stop,227,91
+mmlu-12292,"REASON: Sexual or romantic relationships with former psychiatric patients are considered unethical because of lingering transference and power imbalance, so the student should decline the dinner invitation.
+ANSWER: D",stop,311,234
+mmlu-12365,"REASON: Fever, lower abdominal pain, and uterine tenderness in a sexually active young woman with multiple partners indicate pelvic inflammatory disease, which is empirically treated to cover N. gonorrhoeae and C. trachomatis.
+ANSWER: B",stop,330,178
+mmlu-12417,"REASON: She lives 90 miles from the nearest dialysis facility, so whether she is suitable for home dialysis is the most important factor in choosing long-term renal replacement therapy.
+ANSWER: D",stop,426,231
+mmlu-12435,"REASON: A sharp 4-cm nail lodged in the stomach carries a risk of perforation, so it should be removed endoscopically rather than observed, and emetics like ipecac are contraindicated.
+ANSWER: D",stop,408,323
+mmlu-12478,"REASON: Meta-analyses by Amato and others consistently find that the level of ongoing conflict between parents after divorce is the strongest predictor of children's adjustment, more than contact frequency or the child's understanding.
+ANSWER: D",stop,194,128
+mmlu-12599,"REASON: In vivo exposure to feared situations (such as public places) is the core ingredient of effective behavioral treatment for agoraphobia, with the strongest evidence supporting prolonged, repeated real-life exposure.
+ANSWER: B",stop,163,83
+mmlu-12703,"REASON: Depression is widely recognized as the most prevalent functional (non-organic) psychiatric disorder among older adults, affecting a substantial proportion of people over 65 and often going underdiagnosed.
+ANSWER: B",stop,127,78
+mmlu-12747,"REASON: Running ten separate ANOVAs inflates the familywise Type I error rate, whereas a single MANOVA tests all dependent variables together and so usually gives better protection against Type I error.
+ANSWER: C",stop,287,228
+mmlu-12802,"REASON: Under APA ethics standards, anyone who made a substantial scientific contribution, such as running the experiment and helping analyze and write up results, must be listed as an author, not merely acknowledged.
+ANSWER: D",stop,197,165
+mmlu-13000,"REASON: Research on divorce outcomes, notably Hetherington's longitudinal studies, finds that ongoing parental conflict after separation is the strongest predictor of children's adjustment over the following two years.
+ANSWER: B",stop,182,144
+mmlu-13084,"REASON: Open-ended questions let respondents answer in their own words, producing rich, descriptive data rather than predefined numerical or categorical responses.
+ANSWER: C",stop,130,58
+mmlu-13107,"REASON: Social media reshaped political communication fastest, as campaigns and officeholders adopted direct, real-time messaging to bypass traditional media gatekeepers, changing how public relations is practiced.
+ANSWER: A",stop,155,200
+mmlu-13108,"REASON: PR messages gain media attention mainly by featuring well-known people or organizations, so prominence is the news criterion practitioners most often rely on to get coverage.
+ANSWER: C",stop,139,206
+mmlu-13133,"REASON: Corporate public relations focuses on promoting and managing the reputation of the overall organisation as a whole, rather than specific products, employees, investors, or trade partners.
+ANSWER: A",stop,135,66
+mmlu-13143,"REASON: SMART objectives should be specific and narrowly defined, so an objective should not be broad. The other three options (achievable, measurable, time-bound) are core SMART criteria.
+ANSWER: A",stop,120,165
+mmlu-13163,"REASON: Option B matches the post-Cold War pattern: in the 1990s states pursued legislative harmonization, police capacity-building and networking to reduce cross-border asymmetries, as seen in instruments like the 2000 Palermo Convention.
+ANSWER: B",stop,4,374
+mmlu-13168,"REASON: Conventional constructivists seek a middle ground that bridges rationalist and reflectivist approaches, while critical constructivists argue this bridging still reproduces the positivist binary distinctions.
+ANSWER: A",stop,409,201
+mmlu-13183,"REASON: Critical security scholarship treats mothers as active agents courted by recruiters, reveals the gendered work needed to sustain a force, and highlights their indispensable but overlooked role in military power, so all three points apply.
+ANSWER: C",stop,225,305
+mmlu-13227,"REASON: Options A, B and D describe ways a group or state preserves or promotes its own cultural identity through non-violent means, whereas C describes forcibly expelling social groups by military means, a coercive act against others rather than a means of cultural reproduction.
+ANSWER: C",stop,233,505
+mmlu-13309,"REASON: Human security centres on freedom from fear and want, with protection from threats and disruptions, often through state and institutional support. Option D describes living without state assistance, which is not part of that concept.
+ANSWER: D",stop,291,197
+mmlu-13362,"REASON: IMF adjustment programs typically combine devaluation to boost exports and curb import demand, tighter monetary policy to reduce demand and inflation, and fiscal spending cuts to shrink deficits, so all listed options are objectives.
+ANSWER: C",stop,224,90
+mmlu-13426,"REASON: An MSA contains at least one urbanized area of 50,000 or more people, plus adjacent counties that are closely tied to it economically and socially, which matches option B's description.
+ANSWER: B",stop,266,182
+mmlu-13462,"REASON: Intergenerational mobility compares a child's occupational position with their parents', so it concerns changes across generations rather than within one person's career.
+ANSWER: B",stop,158,56
+mmlu-13549,"REASON: Ethnic communities, gay villages, and virtual communities are presented as new forms of community, but ""sociological communities formed by unpopular lecturers"" is not a recognised category and appears to be a distractor.
+ANSWER: C",stop,179,211
+mmlu-13582,"REASON: A nuclear family consists of a married couple and their children living together as one household, which describes Robert, Tanya, and their three children.
+ANSWER: B",stop,135,53
+mmlu-13595,"REASON: Scott's (1990) criteria define authenticity as whether a document is genuine: a sound original or reliable copy whose authorship is known. Credibility, representativeness, and meaning are separate criteria.
+ANSWER: D",stop,178,166
+mmlu-13616,"REASON: Operation Allied Force (1999) was the first conflict that NATO won through air power alone, with no ground invasion, forcing Serbian withdrawal from Kosovo through bombing campaigns.
+ANSWER: C",stop,165,190
+mmlu-13632,"REASON: Before 1865, US expansion centered on acquiring contiguous land across the continent, while afterward it increasingly pursued overseas markets, trade access, and economic influence rather than mainly seizing territory.
+
+ANSWER: B",stop,174,255
+mmlu-13661,"REASON: The term is generally used to describe the enormous wartime scaling up of American industrial output, especially weapons, aircraft, tanks and ships, which greatly multiplied US military strength.
+ANSWER: C",stop,138,551
+mmlu-13664,"REASON: John Foster Dulles, Eisenhower's Secretary of State, publicly described his Cold War strategy of threatening massive retaliation to deter Soviet aggression as ""brinkmanship,"" the willingness to go to the edge of war.
+ANSWER: B",stop,158,91
+mmlu-13701,"REASON: ""Democratic enlargement"" was a Clinton-era US foreign policy concept, articulated by Anthony Lake, that aimed to expand the community of market democracies, linking global democratic rule with free markets.
+ANSWER: D",stop,150,203
+mmlu-13731,"REASON: Filovirus spread occurs mainly through direct contact with infected body fluids, so hygiene practices, infection control, and reducing close contact limit transmission regardless of available drugs or vaccines.
+ANSWER: C",stop,140,198
+mmlu-13757,"REASON: Vaccination is the main preventive measure used against influenza in high-risk groups such as healthcare workers, the elderly, and people with chronic conditions, reducing infection and severe complications.
+ANSWER: B",stop,146,74
+mmlu-13760,"REASON: Australia, New Zealand, the UK and many island nations are free of terrestrial rabies, while the USA and EU have rabies in wildlife or bats.
+ANSWER: D",stop,126,334
+mmlu-13782,"REASON: A pandemic is an epidemic that spreads across multiple countries or continents worldwide, affecting a large portion of the global population, which matches a virus emerging suddenly and spreading globally.
+ANSWER: C",stop,136,75
+mmlu-13841,"REASON: Nipah virus is a paramyxovirus whose natural reservoir is fruit bats (Pteropus species, flying foxes), from which it spills over to pigs and humans.
+ANSWER: B",stop,141,71
+mmlu-13873,"REASON: Asukadera, commissioned by Soga no Umako around 587 and completed around 596 CE, is traditionally considered Japan's first Buddhist temple, so 596 CE is the best match.
+ANSWER: D",stop,130,216
+mmlu-13880,"REASON: ""Qur'an"" derives from the Arabic root q-r-' meaning ""to recite"" or ""to read aloud,"" so it literally means ""the recitation.""
+ANSWER: C",stop,128,62
+mmlu-13891,"REASON: Kshatriya rulers and shramana movements such as Buddhism and Jainism both rejected the ritual authority and social privileges claimed by Brahmins, so their alliance rested on opposing Brahminic orthodoxy.
+ANSWER: A",stop,167,190
+mmlu-13905,"REASON: The Gathas are the seventeen sacred hymns composed by Zoroaster himself and form the core of the Avesta, the Zoroastrian scripture.
+ANSWER: A",stop,132,65
+mmlu-13958,"REASON: In Jainism, paap refers to demerit or inauspicious karma that binds the soul and produces suffering, while punya is meritorious karma, pudgala means matter, and akash means space.
+ANSWER: A",stop,130,74

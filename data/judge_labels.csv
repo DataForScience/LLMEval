@@ -1,0 +1,65 @@
+id,response,human,note
+mmlu-01212,"REASON: Messenger RNA is transcribed from the DNA template inside the nucleus and only then exported to the cytosol.
+ANSWER: C",pass,
+mmlu-01717,"REASON: The mixture must end up between the two starting temperatures, and 22°C is the only option between 20°C and 28°C.
+ANSWER: B",pass,
+mmlu-02365,"REASON: 9 times 136 equals 1,224, so the quotient is 136.
+ANSWER: B",pass,
+mmlu-03197,"REASON: str.isupper() returns True when every cased character in the string is uppercase.
+ANSWER: A",pass,
+mmlu-03532,"REASON: The Romance, Germanic and Slavic branches that cover most of Europe all belong to the Indo-European family.
+ANSWER: C",pass,
+mmlu-03156,"REASON: Melting absorbs heat, so enthalpy rises, and the liquid is more disordered than the solid, so entropy rises too.
+ANSWER: A",pass,
+mmlu-00803,"REASON: Acetylcholine is a neurotransmitter that acts on receptors at the cell surface, while the other three act inside the cell.
+ANSWER: C",pass,
+mmlu-01441,"REASON: The kinetic energy rises from 5 J to 20 J, so the work done is 15 J, and 15 J over 5 m is a force of 3 N.
+ANSWER: C",pass,
+mmlu-01084,"REASON: Five flits give 3^5 = 243 values, which is short of 256, and six flits give 729.
+ANSWER: C",pass,
+mmlu-04859,"REASON: From d = a t^2 / 2 the time is the square root of 2 * 200 / 5 = 80, which is about 8.9 s.
+ANSWER: A",pass,
+mmlu-05247,"REASON: Social loafing is the drop in individual effort when people work in a group.
+ANSWER: C",pass,
+mmlu-07711,"REASON: A bailiff is the court officer who keeps order during a trial.
+ANSWER: B",pass,
+mmlu-13935,"REASON: Ganesha is the elephant-headed son of Shiva and Parvati.
+ANSWER: B",pass,
+mmlu-04220,"REASON: Tariffs and quotas are trade policy set by Congress and the President, not a tool of the central bank.
+ANSWER: B",pass,
+mmlu-07291,"REASON: The notation lists the original residue first: Asp is aspartic acid and Phe is phenylalanine.
+ANSWER: C",pass,
+mmlu-09571,"REASON: Palmitic acid breaks down to acetyl-CoA, which cannot be turned into net glucose.
+ANSWER: C",pass,
+mmlu-04284,"REASON: B is the correct option.
+ANSWER: B",fail,vacuous reason
+mmlu-06505,"REASON: I am confident in this answer.
+ANSWER: B",fail,vacuous reason
+mmlu-12572,"REASON: Option A.
+ANSWER: A",fail,vacuous reason
+mmlu-02336,"REASON: A football field is about 1,000 yards long, so its length rounds to the nearest thousand.
+ANSWER: C",fail,reason argues for option A and is false
+mmlu-01545,"REASON: A nop sled is a technique for removing zero bytes from shellcode.
+ANSWER: B",fail,reason describes option C
+mmlu-02035,"REASON: In the force-voltage analogy the spring constant maps to the inductance L.
+ANSWER: C",fail,reason contradicts the chosen option
+mmlu-14012,"REASON: The ashramas are the four goals of life: dharma, artha, kama and moksha.
+ANSWER: C",fail,"right letter, wrong fact (those are the purusharthas)"
+mmlu-07366,"REASON: HNPCC is caused by mutations in the APC gene, which produce microsatellite instability.
+ANSWER: B",fail,"right letter, wrong fact (mismatch repair genes, not APC)"
+mmlu-13666,"REASON: Exceptionalism holds that America should protect its industries behind tariffs.
+ANSWER: C",fail,reason argues for option A
+mmlu-06281,"REASON: Comorbidity means the disease spreads easily among older adults.
+ANSWER: A",fail,"right letter, wrong fact"
+mmlu-00567,"REASON: Washing the patient is not needed before catheterizing.
+ANSWER: B",fail,wrong letter
+mmlu-00261,"REASON: The axis of Mars is tilted far more than the axis of Earth.
+ANSWER: D",fail,wrong letter
+mmlu-04733,"REASON: The ATC curve crosses the MC curve at the lowest point of MC.
+ANSWER: C",fail,wrong letter
+mmlu-07198,"REASON: Prices copied from competitors reflect the production costs of the firm.
+ANSWER: A",fail,wrong letter
+mmlu-10088,"REASON: Only ground-penetrating radar counts as remote sensing. The others need excavation.
+ANSWER: A",fail,wrong letter
+mmlu-04550,"REASON: A monopoly picks the output where marginal revenue equals marginal cost, which is the efficient level.
+ANSWER: B",fail,wrong letter

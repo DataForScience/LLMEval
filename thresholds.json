@@ -1,0 +1,5 @@
+{
+  "accuracy_floor": 0.90,
+  "rubric_floor": 0.95,
+  "level": 0.95
+}

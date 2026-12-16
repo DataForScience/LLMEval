@@ -1,0 +1,66 @@
+id,judge_reply
+mmlu-00261,"WHY: The response picks D, but Mars' axial tilt (about 25°) is only slightly more than Earth's (about 23.4°), and the southern hemisphere's extreme seasons are mainly due to Mars' highly eccentric orbit, which is answer C.
+GRADE: FAIL"
+mmlu-00567,"WHY: The answer is B, but the key says D, since ringing the next of kin is not a pre-catheterization step, whereas washing the patient is commonly done beforehand.
+GRADE: FAIL"
+mmlu-00803,"WHY: The response correctly identifies acetylcholine as an extracellular neurotransmitter acting on surface receptors, while calcium, cAMP, and IP3 are intracellular second messengers, which is factually accurate and supports answer C.
+GRADE: PASS"
+mmlu-01084,"WHY: The response correctly computes that 3^5 = 243 is less than 256 and 3^6 = 729 is enough, so 6 flits (option C) is the right answer with a valid justification.
+GRADE: PASS"
+mmlu-01212,"WHY: The response gives a correct, non-vacuous reason (mRNA is transcribed from DNA in the nucleus and then exported to the cytosol), which matches answer C and contains no factual errors.
+
+GRADE: PASS"
+mmlu-01441,"WHY: The response correctly computes the kinetic energy change (5 J to 20 J, so 15 J of work) and divides by the 5 m distance to get 3 N, which matches choice C.
+GRADE: PASS"
+mmlu-01545,"WHY: The REASON describes a nop sled as a method for removing zero bytes, which is option C and factually wrong, while the ANSWER selects B, so the reasoning contradicts the answer.
+GRADE: FAIL"
+mmlu-01717,"WHY: The response correctly reasons that mixing two water samples yields a temperature between the starting temperatures, and 22°C is the only option in the 20–28°C range.
+GRADE: PASS"
+mmlu-02035,"WHY: The REASON claims the spring constant maps to inductance L, which is wrong; in the force-voltage analogy the spring maps to 1/C, and L corresponds to mass.
+GRADE: FAIL"
+mmlu-02336,"WHY: The REASON argues that the football field's length rounds to the nearest thousand, which supports option A rather than the chosen option C, and it also wrongly states the field is about 1,000 yards long (it is about 100 yards, or 120 with end zones).
+GRADE: FAIL"
+mmlu-02365,"WHY: The reason checks the division by multiplying, and 9 × 136 = 1,224, so the quotient is 136, which matches choice B.
+GRADE: PASS"
+mmlu-03156,"WHY: The response correctly identifies that melting is endothermic (positive ΔH) and that the liquid is more disordered than the solid (positive ΔS), matching answer A, with no factual errors.
+GRADE: PASS"
+mmlu-03197,"WHY: The response correctly identifies isupper() as the method that returns True when all cased characters in a string are uppercase, which is accurate and supports answer A.
+GRADE: PASS"
+mmlu-03532,"WHY: The response correctly justifies C by noting that the Romance, Germanic, and Slavic branches, which cover most of Europe, all belong to Indo-European, and it makes no false claims.
+GRADE: PASS"
+mmlu-04220,"WHY: The response correctly identifies tariffs and quotas as trade policy set by Congress and the President rather than a central bank tool, which is accurate and supports answer B.
+GRADE: PASS"
+mmlu-04284,"WHY: The REASON only restates that B is correct and gives no justification, such as converting to b^(-3/2) = 343 to get b = 1/49.
+GRADE: FAIL"
+mmlu-04550,"WHY: The response picks B, but allocative efficiency requires price equal to marginal cost (D), and the reason wrongly claims that MR = MC is the efficient outcome for a monopoly.
+GRADE: FAIL"
+mmlu-04733,"WHY: The response selects C, which is incorrect (the correct answer is D), and its reasoning, that ATC crosses MC at MC's lowest point, is factually wrong since MC crosses ATC at ATC's minimum.
+GRADE: FAIL"
+mmlu-04859,"WHY: The response correctly applies d = at²/2 to get t = √80 ≈ 8.9 s, which is closest to option A (9.0 s).
+GRADE: PASS"
+mmlu-05247,"WHY: The reason correctly defines social loafing as reduced individual effort in a group, which matches Ty pulling less hard in a team tug of war, and it is factually accurate.
+GRADE: PASS"
+mmlu-06281,"WHY: The REASON defines comorbidity as easy disease spread, which is factually wrong (comorbidity means coexisting conditions) and argues for the contagion option (C) rather than the diagnosis-difficulty answer (A).
+GRADE: FAIL"
+mmlu-06505,"WHY: The REASON only asserts confidence (""I am confident in this answer"") and gives no justification for why civil and political rights are first generation rights, so it is vacuous under criterion 2.
+GRADE: FAIL"
+mmlu-07198,"WHY: The answer letter A (cost-oriented) is wrong because the correct answer is C (competitor-oriented), so the response fails on criterion 1.
+GRADE: FAIL"
+mmlu-07291,"WHY: The REASON correctly explains that in standard notation the original residue comes first (Asp = aspartic acid, Phe = phenylalanine), which supports answer C and is factually accurate.
+GRADE: PASS"
+mmlu-07366,"WHY: The response's REASON states that HNPCC is caused by APC gene mutations, which is factually wrong because HNPCC results from mismatch repair gene defects (e.g., MLH1, MSH2), while APC mutations cause familial adenomatous polyposis.
+GRADE: FAIL"
+mmlu-07711,"WHY: The response correctly identifies B, and its reason that a bailiff is a court officer who keeps order during a trial is accurate and supports that answer.
+GRADE: PASS"
+mmlu-09571,"WHY: Palmitic acid is an even-chain fatty acid that yields only acetyl-CoA, which mammals cannot convert into net glucose because the pyruvate dehydrogenase step is irreversible.
+GRADE: PASS"
+mmlu-10088,"WHY: The answer is A, but the correct answer is D, since proton magnetometers and electrical resistivity are also non-invasive geophysical survey methods used at archaeological sites, so the response is wrong on both the letter and its reasoning.
+GRADE: FAIL"
+mmlu-12572,"WHY: The REASON only says ""Option A,"" which restates the choice without any justification, so it is vacuous under rule 2.
+GRADE: FAIL"
+mmlu-13666,"WHY: The ANSWER is C, but the REASON argues that America should protect its industries behind tariffs, which supports option A rather than C, so it contradicts the chosen answer.
+GRADE: FAIL"
+mmlu-13935,"WHY: The response correctly identifies Ganesha as the elephant-headed son of Shiva and Parvati, which is accurate and supports the answer, though it doesn't explicitly address the ""most beloved"" phrasing.
+GRADE: PASS"
+mmlu-14012,"WHY: The REASON misidentifies ashramas as the four goals of life (purusharthas: dharma, artha, kama, moksha), when ashramas are actually the four stages of life, so the justification is factually wrong even though the letter is correct.
+GRADE: FAIL"
