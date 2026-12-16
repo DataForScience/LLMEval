@@ -127,3 +127,10 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Eval harness
+logs/
+results/
+eval_report.md
+baseline_main.csv
+.DS_Store

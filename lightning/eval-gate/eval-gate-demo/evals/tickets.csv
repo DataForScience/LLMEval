@@ -1,0 +1,61 @@
+ticket,label
+I was charged twice for my October subscription. Please refund one of the charges.,billing
+Our invoice shows 14 seats but we only have 11 active users.,billing
+Can you switch our plan from monthly to annual billing and apply the discount?,billing
+My card was declined at renewal but the bank says there is no problem on their side.,billing
+Where can I download a VAT invoice for last quarter?,billing
+We cancelled in August and you still billed us in September.,billing
+The price on the pricing page is $29 but I was charged $35.,billing
+Please update the billing contact on our account to finance@northwind.io.,billing
+Do you offer a nonprofit discount? We are a registered 501(c)(3).,billing
+The proration on my upgrade looks wrong. I paid for a full month after upgrading on the 28th.,billing
+I need a W-9 for our accounts payable team before they can pay your invoice.,billing
+Your trial converted to paid without warning. I want my money back.,billing
+The export to CSV button does nothing in Safari 18.,bug
+Dashboard charts show yesterday's data even after I hit refresh.,bug
+The mobile app crashes every time I open the settings tab on Android 15.,bug
+Search returns no results for any term with an apostrophe in it.,bug
+Uploading a PDF larger than 20 MB hangs at 99 percent.,bug
+Dates in the weekly report are off by one day for users in Sydney.,bug
+The dark mode toggle resets to light every time I log in.,bug
+Webhook deliveries started failing with a 500 error at 3 PM today.,bug
+Copy and paste from Excel into the table editor drops the last column.,bug
+Email notifications arrive twice for every new comment.,bug
+The API returns a 429 error even though we are far below our rate limit.,bug
+Page numbers on the printed invoice overlap the footer text.,bug
+I can't log in. The password reset email never arrives.,account_access
+My two-factor codes stopped working after I got a new phone.,account_access
+"Please remove a former employee, j.ortiz@acme.com, from our workspace.",account_access
+Our SSO login through Okta fails with an invalid SAML response error.,account_access
+I need to transfer workspace ownership to my colleague before I leave the company.,account_access
+My account is locked after too many login attempts. How long does the lock last?,account_access
+How do I change the email address I use to sign in?,account_access
+A teammate accepted the invite but still sees an access denied page.,account_access
+I want to merge my two accounts into one.,account_access
+The magic link in my login email has already expired by the time I click it.,account_access
+Can I give a contractor read-only access to one project only?,account_access
+Someone changed my password and it was not me.,account_access
+It would be great to schedule reports to send every Monday at 8 AM.,feature_request
+Please add a Gantt view to the project board.,feature_request
+Can you support exporting dashboards to PowerPoint?,feature_request
+We would love a native integration with Microsoft Teams.,feature_request
+Add keyboard shortcuts for moving cards between columns.,feature_request
+Is there a plan to support custom fields on tasks?,feature_request
+Please let admins set a default time zone for the whole workspace.,feature_request
+We need an audit log that shows who edited each record.,feature_request
+Could the API return results in pages of 500 instead of 100?,feature_request
+A dark theme for the mobile app would help our night shift.,feature_request
+Allow recurring tasks that repeat on the last business day of the month.,feature_request
+Let us pin important comments to the top of a thread.,feature_request
+"Under GDPR, I request a copy of all personal data you hold about me.",data_privacy
+Please delete my account and all associated data permanently.,data_privacy
+Where are your servers located? We need EU data residency.,data_privacy
+Do you have a signed DPA we can review before purchase?,data_privacy
+Which subprocessors have access to our customer records?,data_privacy
+We need to know your data retention period for deleted projects.,data_privacy
+Is customer data used to train any machine learning models?,data_privacy
+Our legal team needs your SOC 2 Type II report.,data_privacy
+A user in California submitted a CCPA opt-out request through us.,data_privacy
+How quickly do you notify customers after a data breach?,data_privacy
+Can we encrypt our data with our own keys?,data_privacy
+Please confirm that backups are purged within 30 days of deletion.,data_privacy

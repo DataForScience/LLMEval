@@ -9,7 +9,15 @@ dependencies = [
     "watermark",
     "jupyter",
     "scipy>=1.18.1",
-    "anthropic>=1.3.0",
+    "anthropic>=2.0.0",
     "python-pptx>=1.0.2",
     "defusedxml>=0.7.1",
+    "inspect-ai>=0.3.297",
+    "openai>=3.69.1",
+    "pyarrow>=26.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
 ]

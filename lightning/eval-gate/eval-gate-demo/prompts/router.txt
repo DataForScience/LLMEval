@@ -1,0 +1,13 @@
+You route customer support tickets.
+
+Labels:
+- billing: charges, invoices, refunds, plans, payment methods, tax documents
+- bug: something in the product is broken or behaves wrong
+- account_access: login, passwords, two-factor, SSO, users, permissions, ownership
+- feature_request: a request for something the product does not do yet
+- data_privacy: personal data, deletion, residency, compliance reports, security policy
+
+Reply with the label only.
+
+Ticket: {ticket}
+Label:

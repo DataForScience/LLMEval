@@ -1,0 +1,425 @@
+ticket,label,reply,pred,correct
+I was charged twice for my October subscription. Please refund one of the charges.,billing,"# Issue Summary 🎟️
+
+**Category:** Billing/Duplicate Charge
+
+This customer experienced a duplicate charge for their October subscription and is requesting a refund for one of the charges. This is a straightforward billing error that needs prompt attention.
+
+**Suggested approach:** Warm, apologetic, and solution-focused. Verify the duplicate charge in the system, process the refund quickly, and follow up to ensure their account is corrected. A little extra",billing,1
+Our invoice shows 14 seats but we only have 11 active users.,billing,"# Issue Summary
+
+Hey team! 👋 This is a **billing/seat count discrepancy** issue. The customer has noticed they're being charged for 14 seats but only have 11 active users, so they're likely being overcharged. 
+
+This is a straightforward account audit—we'll want to help them reconcile their seat count and adjust their invoice or subscription accordingly. A friendly conversation about their actual usage should get this sorted quickly!",billing,1
+Can you switch our plan from monthly to annual billing and apply the discount?,billing,"# Ticket Summary
+
+**Issue Type:** Billing/Account Modification
+
+---
+
+This is a straightforward request from a customer looking to upgrade their billing cycle! They want to switch from monthly to annual billing and take advantage of the associated discount. This is a great opportunity to help them save money while potentially increasing their lifetime value. A quick update to their account settings should do the trick! 😊",billing,1
+My card was declined at renewal but the bank says there is no problem on their side.,billing,"# Issue Summary
+
+This is a **payment processing issue** related to a failed renewal transaction.
+
+---
+
+The customer is experiencing a frustrating situation where their renewal payment was declined, but they've checked with their bank and everything appears fine on that end. This suggests the issue likely lies with our payment gateway or how the transaction was processed on our side.
+
+**Key points for the team:**
+- The decline happened specifically at renewal time
+- Bank-side verification has been done (no",none,0
+Where can I download a VAT invoice for last quarter?,billing,"# Ticket Summary
+
+**Issue Type:** Billing/Invoice Request
+
+This is a straightforward customer inquiry about accessing financial documentation. The customer is looking for help locating and downloading a VAT invoice for their previous quarter's activity. This is a standard administrative request that should be quick to resolve! 😊",billing,1
+We cancelled in August and you still billed us in September.,billing,"# Issue Summary 🤝
+
+This is a **billing/charging error**. The customer cancelled their subscription in August but was incorrectly charged again in September.
+
+**Tone for the team:** This is a straightforward billing mistake that needs prompt attention. The customer has a valid concern—they took the step to cancel and shouldn't have been charged afterward. This one should be quick to resolve with a refund and a verification that their cancellation went through properly. Let's",billing,1
+The price on the pricing page is $29 but I was charged $35.,billing,"# Issue Summary
+
+Hey team! 👋 
+
+This is a **billing/pricing discrepancy issue**. The customer noticed that the pricing page advertises $29, but they were charged $35 at checkout. We'll want to look into what might have caused this difference—could be taxes, fees, a promotion that didn't apply correctly, or an outdated pricing page. 
+
+Let's reach out warmly and get this sorted for them right away!",billing,1
+Please update the billing contact on our account to finance@northwind.io.,billing,"# Support Ticket Summary
+
+**Issue Type:** Account Management / Billing Update
+
+---
+
+This is a straightforward account maintenance request! The customer needs us to update their billing contact email address to finance@northwind.io. This is a quick and helpful change we can make for them. No troubleshooting needed—just a simple account detail update. 😊",billing,1
+Do you offer a nonprofit discount? We are a registered 501(c)(3).,billing,"# Ticket Summary
+
+This is a **billing/pricing inquiry** from a potential nonprofit customer! 🎯
+
+They're asking about nonprofit discounts and have helpfully let us know they're a registered 501(c)(3) organization. This is a straightforward question that our team can quickly address by pointing them to our nonprofit pricing program (if we have one) or directing them to the right process for verification and enrollment.
+
+A warm, helpful response confirming our discount",billing,1
+The proration on my upgrade looks wrong. I paid for a full month after upgrading on the 28th.,billing,"# Support Ticket Summary
+
+**Issue Type:** Billing/Proration Concern
+
+---
+
+This customer is reporting a billing issue with their recent upgrade. They upgraded on the 28th of the month but feel they were charged for a full month instead of receiving the appropriate prorated credit for the remaining days. This looks like a straightforward billing calculation that will need review to ensure the customer received the correct prorated amount for their upgrade timing.",billing,1
+I need a W-9 for our accounts payable team before they can pay your invoice.,billing,"# Issue Summary
+
+This is a **documentation/administrative request**. The customer needs a W-9 form (a tax identification document commonly required in the US) from the company before they can process payment on an invoice.
+
+**Warm note for the team:** This is a straightforward request that just needs the appropriate tax form to move their payment forward—a quick win to help keep things running smoothly on their end! 😊",none,0
+Your trial converted to paid without warning. I want my money back.,billing,"# Support Ticket Summary
+
+**Issue Type:** Billing/Charge Dispute
+
+---
+
+Hey team! This customer is understandably frustrated—they've been charged for a paid subscription conversion that they weren't expecting or warned about beforehand. This is a billing concern where they're requesting a refund.
+
+**Suggested approach:** Reach out warmly, apologize for the surprise, and walk them through the trial-to-paid conversion details. Check if there were any",billing,1
+The export to CSV button does nothing in Safari 18.,bug,"# Support Ticket Summary
+
+**Issue Type:** Technical Bug - Export Functionality
+
+---
+
+Hey team! 👋 
+
+We've got a user reporting that the CSV export feature isn't working in Safari 18. The export button appears to be unresponsive on their end. This looks like a browser compatibility issue we'll want to investigate—could be something with how the export function handles Safari's specific environment.
+
+Let's get this looked into so we can help them out",bug,1
+Dashboard charts show yesterday's data even after I hit refresh.,bug,"# Issue Summary
+
+Hey team! 👋 This is a **data refresh/caching issue**. The customer is experiencing stale data on their dashboard—the charts are displaying yesterday's information and aren't updating even after they manually refresh. 
+
+This likely points to a client-side caching problem, API response caching, or a backend data pipeline delay. Worth investigating the refresh mechanism and cache invalidation logic!",none,0
+The mobile app crashes every time I open the settings tab on Android 15.,bug,"# Issue Summary
+
+Hey team! 👋 We have a **mobile app crash bug** on our hands. The user is experiencing an app crash whenever they try to access the settings tab, and it's happening specifically on Android 15. 
+
+This looks like a technical/stability issue that will need some investigation into Android 15 compatibility or settings tab functionality. Let's get this prioritized so we can get our Android user back up and running smoothly!",bug,1
+Search returns no results for any term with an apostrophe in it.,bug,"# Issue Summary
+
+Hey team! 👋 
+
+We've got a **search functionality bug** here. It looks like the search feature is having trouble handling terms that contain apostrophes — queries with these characters are coming back empty instead of returning relevant results.
+
+This is a solid catch that'll likely affect users searching for common words like ""don't,"" ""it's,"" ""customers',"" etc. Worth prioritizing so we can get search working smoothly for everyone!",bug,1
+Uploading a PDF larger than 20 MB hangs at 99 percent.,bug,"# Issue Summary
+
+Hey team! 👋 
+
+This ticket is about a **file upload performance issue**. The customer is experiencing a hang/freeze when trying to upload PDFs that exceed 20 MB—it gets stuck at 99% completion and won't finish. This looks like it could be a timeout, memory limitation, or backend processing bottleneck with large files.
+
+Worth investigating the upload handler and file size constraints! Let's get this resolved for them.",none,0
+Dates in the weekly report are off by one day for users in Sydney.,bug,"# Issue Summary
+
+Hey team! 👋 We have a **timezone/localization bug** on our hands. A user in Sydney is reporting that the weekly report dates are showing one day off – likely a daylight saving time or UTC offset issue specific to their region. 
+
+This should be a straightforward fix once we identify which timezone conversion is going awry. Let's get this sorted for our Australian friends! 🇦🇺",bug,1
+The dark mode toggle resets to light every time I log in.,bug,"# Issue Summary
+
+Hi team! 👋 This is a **persistent settings/preference bug**. The user has reported that their dark mode preference isn't being saved across sessions—it keeps reverting to light mode whenever they log back in.
+
+This sounds like a database or session management issue where the user's UI preference isn't being properly stored or retrieved on login. Should be a relatively straightforward fix once we dig into the settings persistence logic!",bug,1
+Webhook deliveries started failing with a 500 error at 3 PM today.,bug,"# Issue Summary
+
+**Type:** Technical/Service Issue - Webhook Delivery Failure
+
+---
+
+This customer is experiencing a service disruption where their webhook deliveries began failing with 500 errors starting at 3 PM today. This is a **time-sensitive technical issue** that's actively impacting their integration.
+
+**What they need:** Quick investigation into what caused the 500 error responses and restoration of normal webhook delivery. Since they've pinpointed the exact time",none,0
+Copy and paste from Excel into the table editor drops the last column.,bug,"# Issue Summary 👋
+
+This is a **data import/functionality bug** where users are experiencing data loss when copying and pasting from Excel into the table editor. Specifically, the last column isn't making it through the paste operation.
+
+This sounds like a frustrating workflow blocker for users who rely on bulk data entry from spreadsheets! The team will want to look into how the paste handler processes Excel data and ensures all columns are properly transferred. 📋✂",bug,1
+Email notifications arrive twice for every new comment.,bug,"# Issue Summary
+
+Hey team! 👋 This is a **notification duplication bug**. The customer is receiving duplicate email notifications whenever someone posts a new comment—they're getting two emails instead of one for each comment event.
+
+This seems like a straightforward backend issue, possibly related to event triggering or email queue processing. Worth investigating the notification logic to see if there's an unintended duplicate trigger happening.",bug,1
+The API returns a 429 error even though we are far below our rate limit.,bug,"# Issue Summary
+
+This is a **rate limiting bug** – the customer is experiencing a 429 (Too Many Requests) error when they shouldn't be hitting any rate limit restrictions.
+
+---
+
+**Warm note for the team:** This sounds like a frustrating situation for the customer since they're operating well within their expected usage. This could be a backend issue with how rate limits are being calculated or enforced. Let's dig into their account activity and API logs to get to",bug,1
+Page numbers on the printed invoice overlap the footer text.,bug,"# Support Ticket Summary
+
+**Issue Type:** Layout/Formatting Bug
+
+---
+
+Hey team! 👋 We have a customer reporting a **printing formatting issue** with their invoices. Specifically, the page numbers are overlapping with the footer text when documents are printed out. This is a visual presentation problem that's affecting the professional appearance of their invoices.
+
+Looks like we'll want to check the print template or PDF generation settings to ensure proper spacing and positioning.",bug,1
+I can't log in. The password reset email never arrives.,account_access,"# Support Ticket Summary
+
+**Issue Type:** Account Access / Authentication Problem
+
+---
+
+Hey team! 👋 This customer is locked out of their account and having trouble getting back in. They've requested a password reset, but the confirmation email isn't showing up in their inbox—pretty frustrating for them, I'm sure! 
+
+This could be a few things: the email might be stuck in spam/filters, there could be a backend delivery issue, or there might be",account_access,1
+My two-factor codes stopped working after I got a new phone.,account_access,"# Support Ticket Summary
+
+**Issue Type:** Two-Factor Authentication (2FA) / Account Access Problem
+
+**Friendly Overview:**
+This customer is having trouble accessing their account after upgrading to a new phone – their two-factor authentication codes aren't working anymore. This is a pretty common scenario when switching devices, and it's great that they reached out! They'll likely need help re-registering their 2FA method (authenticator app, SMS, etc.) on their",account_access,1
+"Please remove a former employee, j.ortiz@acme.com, from our workspace.",account_access,"# Issue Summary
+
+This is an **offboarding/access removal request**. The customer needs to deactivate or remove a former employee's account from their workspace for security and administrative purposes.
+
+---
+
+A straightforward and important request! The team should prioritize removing j.ortiz@acme.com's access promptly to ensure proper security protocols are followed during the employee transition. 👍",none,0
+Our SSO login through Okta fails with an invalid SAML response error.,account_access,"# Support Summary
+
+Hi team! 👋
+
+This ticket is about an **authentication/SSO integration issue**. The customer is experiencing problems with their Okta single sign-on setup—specifically, they're getting an invalid SAML response error when attempting to log in.
+
+This will likely need some investigation into:
+- SAML configuration settings
+- Okta integration setup
+- Response validation and formatting
+
+This is a pretty common integration hiccup, so",none,0
+I need to transfer workspace ownership to my colleague before I leave the company.,account_access,"# Issue Summary
+
+This is a **workspace management/administrative request**. The user needs help transferring ownership of their workspace to a colleague as part of their offboarding process.
+
+---
+
+This seems like a straightforward but important request! The customer is being proactive about handing over their workspace before their departure, which is great. They'll likely need guidance on our workspace transfer process or may need a team member with admin rights to facilitate the handover. A quick, clear walk",none,0
+My account is locked after too many login attempts. How long does the lock last?,account_access,"# Issue Summary
+
+**Type:** Account Security/Access Issue
+
+This customer has triggered a security lockout due to multiple failed login attempts and needs information about the lock duration. This is a straightforward account access issue where they're looking for clarification on timing.
+
+**Suggested Approach:**
+A quick, reassuring response explaining the lockout duration and offering guidance on how they can regain access would be perfect here. They seem calm and just need clear information! 😊",account_access,1
+How do I change the email address I use to sign in?,account_access,"# Account Management - Email Update Request
+
+This is a straightforward **account settings/account management** issue. The customer is looking for help updating their login email address.
+
+This is a common and typically easy-to-resolve request. A friendly response with clear step-by-step instructions (or a direct link to account settings) should get them sorted quickly! 😊",none,0
+A teammate accepted the invite but still sees an access denied page.,account_access,"# Quick Summary for the Team 🎯
+
+Hey folks! We've got an **access permission issue** here. A teammate successfully accepted their invite to join, but they're hitting an access denied page when trying to get in. Looks like the invitation went through, but their actual permissions or account setup didn't fully sync up on the backend. 
+
+This should be a straightforward fix—likely just needs some permission verification or account provisioning to complete. Let's get them sorted",none,0
+I want to merge my two accounts into one.,account_access,"# Account Merge Request 🤝
+
+This is an **account consolidation** issue. The customer would like to combine two separate accounts into a single account. This is a straightforward request that our team can help facilitate by transferring data, subscriptions, or information from one account to the other.
+
+A warm note for the team: The customer is looking to streamline their experience with us—let's make sure we give them excellent support to make this process smooth and hassle",none,0
+The magic link in my login email has already expired by the time I click it.,account_access,"# Ticket Summary
+
+**Issue Type:** Magic Link Expiration Problem
+
+---
+
+Hey team! 👋 This customer is experiencing trouble with their login magic link expiring too quickly—they're clicking it, but it's already no longer valid by the time they get to it. This is a classic UX friction point that we should look into. The magic link timeout might need adjusting, or we could explore sending a gentle reminder about link expiration windows. Let's help",none,0
+Can I give a contractor read-only access to one project only?,account_access,"# Ticket Summary
+
+This is a **permissions/access control question** about granting limited project access to external contractors.
+
+The customer is asking whether they can set up read-only access that's scoped to just a single project, rather than broader access. This is a straightforward feature inquiry about your platform's permission levels and project-based access controls.
+
+A warm response would acknowledge their security-conscious approach and clarify what access options are available! 👋",none,0
+Someone changed my password and it was not me.,account_access,"# Security Issue - Unauthorized Account Access
+
+Hey team! 👋 
+
+This customer is reporting a **security concern** - specifically that their password has been changed without their authorization. This is a **priority issue** that needs immediate attention.
+
+The customer is understandably concerned about their account safety, so let's help them quickly by:
+- Verifying their identity
+- Securing their account right away
+- Walking them through a password reset
+- Checking for any",account_access,1
+It would be great to schedule reports to send every Monday at 8 AM.,feature_request,"# Issue Summary
+
+This is a **feature request**! 🎯
+
+The customer is looking for the ability to schedule automated report delivery on a recurring basis (specifically every Monday morning at 8 AM). This is a nice-to-have enhancement that would add convenience to their workflow.
+
+A warm response might acknowledge how useful this would be and let them know we'll pass the suggestion along to the product team!",feature_request,1
+Please add a Gantt view to the project board.,feature_request,"# Quick Summary for the Team 💙
+
+This is a **feature request**! The customer is asking us to add a Gantt chart view option to the project board.
+
+This is great feedback—Gantt charts are super helpful for timeline visualization and project planning. It's worth discussing with the product team to see if this aligns with our roadmap priorities.",feature_request,1
+Can you support exporting dashboards to PowerPoint?,feature_request,"# Support Ticket Summary
+
+**Issue Type:** Feature Request
+
+This is a friendly inquiry from a customer asking about exporting dashboards to PowerPoint format. They're looking to expand our export capabilities, which is a great piece of feedback! This would be helpful to acknowledge warmly and pass along to the product team for consideration. It's a straightforward request that shows the customer is looking to integrate our dashboards into their presentations and reporting workflows. 😊",feature_request,1
+We would love a native integration with Microsoft Teams.,feature_request,"# Quick Summary 👋
+
+This is a **feature request**! The customer is expressing interest in having native Microsoft Teams integration built into the platform. It's a positive message showing they'd like enhanced connectivity between our product and Teams.
+
+This is a great opportunity to:
+- Thank them for the suggestion
+- Explore their specific use case
+- Add it to the feature request backlog
+- Keep them in the loop about future developments",feature_request,1
+Add keyboard shortcuts for moving cards between columns.,feature_request,"# Support Ticket Summary
+
+**Issue Type:** Feature Request 🎉
+
+This is a lovely suggestion! The user is asking for **keyboard shortcuts to move cards between columns** — a quality-of-life improvement that would help streamline their workflow and make the app more efficient for keyboard-savvy users.
+
+This would be a great addition to consider for the product roadmap! Feel free to pass it along to the development team. 😊",feature_request,1
+Is there a plan to support custom fields on tasks?,feature_request,"# Ticket Summary
+
+This is a **feature request**! 🎉
+
+The customer is asking about future plans to add custom fields functionality to tasks. This is a great question about product roadmap and capabilities — they're interested in extending the platform's flexibility for their specific workflow needs.
+
+A warm response might acknowledge their interest, share what you know about any planned developments in this area, and let them know you appreciate the suggestion!",feature_request,1
+Please let admins set a default time zone for the whole workspace.,feature_request,"# Ticket Summary
+
+**Issue Type:** Feature Request
+
+---
+
+This is a great suggestion from the user! They're looking for a workspace-level setting that would allow administrators to establish a default time zone for everyone in their organization. This would be a handy quality-of-life improvement that could help streamline scheduling and reduce confusion across teams, especially for distributed workforces. It's worth considering for the product roadmap! 😊",feature_request,1
+We need an audit log that shows who edited each record.,feature_request,"# Issue Summary
+
+This is a **feature request** for audit logging functionality. The customer would like visibility into record edit history, specifically tracking which users made changes to each record.
+
+This is a great request for improving data governance and accountability! It's a common need for teams that want to maintain transparency around who's modifying what data in the system. 🎯",feature_request,1
+Could the API return results in pages of 500 instead of 100?,feature_request,"# Quick Summary
+
+This is a **feature request** regarding API pagination parameters. The customer is asking if we can increase the default page size from 100 to 500 results per request.
+
+---
+
+A friendly note for the team: This seems like a straightforward enhancement request from someone looking to optimize their API usage and reduce the number of calls needed to fetch data. It's a great opportunity to discuss their use case and explore whether we can accommodate this or suggest alternatives!",feature_request,1
+A dark theme for the mobile app would help our night shift.,feature_request,"# Issue Summary
+
+This is a **feature request** for a dark mode/theme option in the mobile app. 
+
+The customer is looking for this functionality to make the app more comfortable to use during nighttime hours, particularly for their night shift work. This is a thoughtful suggestion that would improve user experience and reduce eye strain for users working in low-light environments! 🌙",feature_request,1
+Allow recurring tasks that repeat on the last business day of the month.,feature_request,"# Support Ticket Summary
+
+**Issue Type:** Feature Request
+
+This is a nice enhancement request! The customer is looking for more flexibility in their recurring task scheduling. They'd like the ability to set up tasks that automatically repeat on the last business day of each month—a useful feature for things like monthly reports, invoicing, or other business-critical tasks that typically happen at month-end.
+
+This would be a great addition to make the recurring task functionality even more powerful and accommodate common business",feature_request,1
+Let us pin important comments to the top of a thread.,feature_request,"# Support Ticket Summary
+
+**Issue Type:** Feature Request
+
+---
+
+This is a nice feature request! The customer is looking for the ability to pin important comments to the top of a thread, which would help keep key information visible and easily accessible. This seems like a great usability enhancement that could improve how teams prioritize and surface critical messages in conversations.",feature_request,1
+"Under GDPR, I request a copy of all personal data you hold about me.",data_privacy,"# Ticket Summary
+
+This is a **Data Subject Access Request (DSAR)** under GDPR regulations.
+
+The customer is exercising their legal right to request a copy of all personal data we hold about them. This is a formal regulatory request that requires careful handling and timely response (typically within 30 days).
+
+**Action needed:** Please route this to our Data Protection/Privacy team to ensure proper verification of identity and compilation of all requested personal data.",none,0
+Please delete my account and all associated data permanently.,data_privacy,"# Account Deletion Request
+
+This is a **data privacy/account closure** ticket. The customer is requesting permanent deletion of their account and all associated personal data—this is likely a GDPR or similar privacy regulation request.
+
+**Warm note for the team:** This customer has decided to move on and wants a clean break. Please handle this with care and efficiency, ensuring we follow our data deletion procedures properly and confirm completion with them. A friendly, professional response acknowledging their request will",data_privacy,1
+Where are your servers located? We need EU data residency.,data_privacy,"# Ticket Summary
+
+**Issue Type:** Data Residency & Compliance Inquiry
+
+---
+
+Hi team! This customer is asking about our server locations with a specific need for EU data residency. This is a **compliance and infrastructure question** — they likely need to meet GDPR or other regulatory requirements. A warm response addressing their data location options and any EU-based hosting we offer would be perfect here. If we don't have EU servers, we should explain our data handling",none,0
+Do you have a signed DPA we can review before purchase?,data_privacy,"# Issue Summary
+
+This is a **legal/compliance inquiry** – the customer is asking about a Data Processing Agreement (DPA) before committing to a purchase.
+
+**Warm handoff note:** This is a thoughtful question from a compliance-conscious prospect who wants to make sure we meet their data protection requirements. They're interested in moving forward but need to review our legal agreements first. This is a great opportunity to build trust and move them closer to closing! 🤝",none,0
+Which subprocessors have access to our customer records?,data_privacy,"# Support Ticket Summary
+
+**Issue Type:** Data Privacy & Compliance Question
+
+---
+
+This customer is asking about **data security and subprocessor transparency** — specifically, they want to understand which third-party subprocessors have access to their customer data. This is a great question and shows they're being thoughtful about their data governance!
+
+This falls under our **Data Privacy/Compliance** category and will need to be directed to the team that handles our Data Processing Agreement (",data_privacy,1
+We need to know your data retention period for deleted projects.,data_privacy,"# Support Ticket Summary
+
+**Issue Type:** Data & Compliance Policy Question
+
+---
+
+Hey team! This is a straightforward policy inquiry where the customer is asking about our data retention practices—specifically, how long we keep data from deleted projects before it's permanently removed from our systems. 
+
+This is a great question for our documentation or compliance team to answer. A warm, clear explanation of our retention timeline and any relevant policies should do the trick! 😊",none,0
+Is customer data used to train any machine learning models?,data_privacy,"# Support Ticket Summary
+
+**Issue Type:** Data Privacy & Security Question
+
+---
+
+Hey team! This customer is reaching out with an important question about how we handle their data—specifically whether we use it for ML model training. This is a legitimate privacy concern that deserves a clear, transparent answer. 
+
+They seem genuinely curious rather than frustrated, so a warm and detailed explanation of our data practices would be perfect here. Make sure to reference our privacy policy and data handling procedures!",data_privacy,1
+Our legal team needs your SOC 2 Type II report.,data_privacy,"# Support Summary
+
+**Issue Type:** Compliance/Documentation Request
+
+---
+
+This is a straightforward compliance request from the customer's legal team. They're asking for our SOC 2 Type II report, which is a standard security certification document. This is a common ask from enterprise or security-conscious clients and should be handled promptly. 
+
+If we have the report available, we can share it directly. If there are any access restrictions or the report needs updating, the support",none,0
+A user in California submitted a CCPA opt-out request through us.,data_privacy,"# Support Ticket Summary
+
+**Issue Type:** Privacy/Compliance Request - CCPA Opt-Out
+
+**Quick Brief:**
+
+Hey team! We've got a California resident who's submitted a CCPA opt-out request through our platform. This is a privacy compliance matter that'll need our attention to ensure we handle it properly and meet the legal requirements. Thanks for taking care of this! 🙂",none,0
+How quickly do you notify customers after a data breach?,data_privacy,"# Support Ticket Summary
+
+**Issue Type:** Security & Compliance Policy Question
+
+---
+
+This customer is asking about our data breach notification procedures and timeline. It's a legitimate security concern—they want to understand how promptly we'd communicate with them if their data were ever compromised.
+
+This is a great opportunity to build trust by explaining our notification protocols, any legal requirements we follow (like GDPR or relevant state laws), and our commitment to transparency. A warm, reassuring",none,0
+Can we encrypt our data with our own keys?,data_privacy,"# Support Ticket Summary
+
+**Issue Type:** Feature/Capability Question - Data Security & Encryption
+
+---
+
+This customer is asking about **encryption options**, specifically whether they can use their own keys to encrypt their data. This is a great security-conscious question! 
+
+They'll want to know:
+- If we support customer-managed encryption keys (CMEK)
+- What encryption options are available
+- How our encryption process works
+
+This seems like a straightforward product",none,0
+Please confirm that backups are purged within 30 days of deletion.,data_privacy,"# Issue Summary
+
+Hi team! 👋 This is a **Data Retention & Compliance Question** – the customer is asking for confirmation about your backup purge policy, specifically whether deleted backups are removed from your systems within a 30-day window.
+
+This seems like a straightforward policy clarification request, likely important for their compliance or data governance needs. A warm, clear response confirming (or clarifying) your actual retention timeline should do the trick!",none,0
